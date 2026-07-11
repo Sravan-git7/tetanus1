@@ -1,0 +1,54 @@
+# Local environment files
+.env
+.env.local
+.env.*
+!.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+
+# Node & frontend build files
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+.svelte-kit/
+
+# Editors & IDEs
+.vscode/
+.idea/
+.project
+.classpath
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Other temp / generated files
+scratch/
+temp/
+tmp/
+*.tmp

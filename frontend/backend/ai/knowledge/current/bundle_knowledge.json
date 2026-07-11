@@ -1,0 +1,390 @@
+[
+    {
+        "bundle_name": "Dorm Starter Kit",
+        "mission": "Hostel Setup",
+        "priority": "HIGH",
+        "products": [
+            "Shining star Women Black Hand-held Bag",
+            "Mahek Fashion Self Design Georgette Stitched Flared/A-line Gown (Pink)",
+            "Om Bhakti Rakhi Set (1 Rakhi)",
+            "Hirengoti Solid Cotton Blend Stitched Flared/A-line Gown (Maroon)"
+        ]
+    },
+    {
+        "bundle_name": "Home Starter Pack",
+        "mission": "New Home Setup",
+        "priority": "HIGH",
+        "products": [
+            "Ladyland Pack of 3 Women Hipster Multicolor Panty",
+            "BERSACHE Formal Shoes, Slip On Office Shoe, Wedding Shoe, Party Shoe, Trendy Shoe, Lace Up Shoe, Derby Shoe, New Look Leather Shoe, Top Rated, Best Rates,Light Weight Comfortable Shoe For Men'S/Boy'S Slip On For Men (Black)",
+            "Pisara Woven Banarasi Cotton Silk Saree (Grey)",
+            "AVOLT Pack of 2 Men Solid, Printed Black, Blue Track Pants",
+            "A-Okay Dyed/Washed Women Denim Blue Hotpants"
+        ]
+    },
+    {
+        "bundle_name": "Ergonomic WFH Setup",
+        "mission": "Work From Home",
+        "priority": "HIGH",
+        "products": [
+            "Fire-Boltt Hurricane Smartwatch (Pink Gold Strap, Free Size)",
+            "CASIO D200 (B650WC-5ADF) Vintage Digital Watch - For Men & Women",
+            "FOSSIL FS4662 MACHINE Watch - For Men & Women",
+            "BLACK EAGLE Full Rim Oval, Round Anti Glare & Blue Cut Computer Glass For Women (48 mm)",
+            "MMTC-PAMP India Pvt Ltd Ganesh 24 (9999) K 2 g Gold Coin"
+        ]
+    },
+    {
+        "bundle_name": "Pro Gamer Gear",
+        "mission": "Gaming Setup",
+        "priority": "HIGH",
+        "products": [
+            "Titan 1862SL01 Analog Watch - For Men",
+            "KISNA Pack of 2 - 24 (999) K 5 g Gold Coin (Pack of 2)",
+            "boAt Wave Neo with 1.69 inch , 2.5D Curved Display & Multiple Sports Modes Smartwatch (Black Strap, Free Size)"
+        ]
+    },
+    {
+        "bundle_name": "Explorer Pack",
+        "mission": "Travel Essentials",
+        "priority": "NORMAL",
+        "products": [
+            "beauty Women Robe (Maroon)",
+            "EUME Medium 28 L Backpack Alexis 31 L Backpack for Office & Travel Use Fit Up to 15.6' Laptop (Grey)",
+            "Hammonds Flycatcher Men Formal, Trendy, Casual, Travel, Evening/Party Black Genuine Leather RFID Wallet - Mini (6 Card Slots)",
+            "NASHER MILES Small Cabin Suitcase (55 cm) - Fifth Avenue Hard-Side Polycarbonate Cabin Luggage Bag Rose Gold 20 Inch | 55CM Trolley Bag - Pink",
+            "Park Avenue Long Lasting Body Fragrance-Alexander Perfume - 150 ml (25% Extra in Pack) (For Men)"
+        ]
+    },
+    {
+        "bundle_name": "Newborn Care Pack",
+        "mission": "Baby Essentials",
+        "priority": "HIGH",
+        "products": [
+            "Amirtha Fashion Boys Festive & Party Dhoti, Shawl and Shirt Set (Maroon Pack of 1)",
+            "Ariel Vest For Boys Cotton (White, Pack of 5)",
+            "Paragon Women Tan Flats Sandal",
+            "BLUE TYGA Sling Back Flats For Girls (Orange)"
+        ]
+    },
+    {
+        "bundle_name": "Pet Care Starter Pack",
+        "mission": "Pet Starter Kit",
+        "priority": "NORMAL",
+        "products": [
+            "Nestle Ceregrow Multigrain Cereal with Milk and Fruits Cereal (300 g, 24+ Months)",
+            "KARADDI Loafers For Men (Tan)",
+            "HARINAND EXPORT Round Neck Women Blouse"
+        ]
+    },
+    {
+        "bundle_name": "Shutterbug Essentials",
+        "mission": "Photography Kit",
+        "priority": "NORMAL",
+        "products": [
+            "MMTC-PAMP India Pvt Ltd Love Forever 24 (9999) K 10 g Gold Coin",
+            "NIKON D7500 DSLR Camera Body with 18-140 mm Lens (Black)",
+            "Bangalore Refinery 2 g Bar 24 (9999) K 2 g Gold Bar"
+        ]
+    },
+    {
+        "bundle_name": "Chef's Culinary Set",
+        "mission": "Kitchen Setup",
+        "priority": "NORMAL",
+        "products": [
+            "A-Okay Dyed/Washed Women Denim Dark Blue Hotpants",
+            "RapidBox Sneakers For Men (Blue)",
+            "Tokyo Talkies Women Solid Blue Track Pants"
+        ]
+    },
+    {
+        "bundle_name": "Desk Essentials Pack",
+        "mission": "Office Setup",
+        "priority": "HIGH",
+        "products": [
+            "Redex Half Rim Rectangle Frame For Men (52 mm)",
+            "Bangalore Refinery Brpl 100 Gram Silver Bar S 999 100 g Silver Bar",
+            "BLACK EAGLE Full Rim Oval, Round Anti Glare & Blue Cut Computer Glass For Women (48 mm)",
+            "SCUBE DESIGNS Women Solid Pencil Purple Skirt",
+            "Admyra Full Rim Wayfarer Frame For Men (55 mm)"
+        ]
+    },
+    {
+        "bundle_name": "Sparkling Clean Box",
+        "mission": "Cleaning Supplies",
+        "priority": "LOW",
+        "products": [
+            "Fena Superwash Rose and Chandan (4 kg)",
+            "Zandu Balm (25 ml)",
+            "Harpic Bathroom Cleaner Lemon (1 L)",
+            "V Wash Plus (100 ml)"
+        ]
+    },
+    {
+        "bundle_name": "Festival Celebration Gift Box",
+        "mission": "Festival Shopping",
+        "priority": "HIGH",
+        "products": [
+            "Almo Men Full Sleeve Solid Hooded Sweatshirt",
+            "Bella vita organic GrowBrow - Eye Brows EyeLash Hair Growth & Volume Serum 12 ml (Transparent)",
+            "LEVI'S Women Full Sleeve Graphic Print Hooded Sweatshirt"
+        ]
+    },
+    {
+        "bundle_name": "Party Celebration Kit",
+        "mission": "Birthday Party",
+        "priority": "NORMAL",
+        "products": [
+            "Ruprekha Fashion Women Slim Fit, Tapered Dark Blue Pure Cotton Trousers",
+            "Bose Frames Rondo (Smart Glasses, Black)",
+            "style hive Women Flared Purple Viscose Rayon Trousers",
+            "Mahek Fashion Self Design Georgette Stitched Flared/A-line Gown (Maroon)"
+        ]
+    },
+    {
+        "bundle_name": "Couch Potato Snack Set",
+        "mission": "Movie Night",
+        "priority": "LOW",
+        "products": [
+            "KARADDI Loafers For Men (Black)",
+            "Shining star Women Black Hand-held Bag",
+            "KARADDI Loafers For Men (Blue)",
+            "Dub Men Regular Mid Rise Blue Jeans",
+            "Varsha Fab Women Kurta and Palazzo Set Pure Cotton"
+        ]
+    },
+    {
+        "bundle_name": "Survival Emergency Box",
+        "mission": "Emergency Kit",
+        "priority": "HIGH",
+        "products": [
+            "asian Oxygen-01 white Running shoes dual capsule technology for boys | sports shoes for men | Latest Stylish Casual sneakers for men | Lace up lightweight shoes for running, walking, gym, trekking, hiking & party Running Shoes For Men (White)",
+            "PROVOGUE Medium 25 L Backpack DAYPACK Small Bags Backpack for daily use library office outdoor hiking Backpack (Multicolor)",
+            "Siya Shine Hanging Scale, LCD Screen 50kg Portable Electronic Digital weight scale KK34 Weighing Scale (Black)",
+            "Bright Luggage 60 Liters Unisex Hiking/Backpack/Camping/Trekking Travel Rucksacks Bag Rucksack - 60 L (Orange)",
+            "IMPULSE Rucksack bag travel bag for men tourist bag backpack for hiking trekking camping Rucksack - 60 L (Blue)"
+        ]
+    },
+    {
+        "bundle_name": "Gym Fit Pro Kit",
+        "mission": "Gym Setup",
+        "priority": "NORMAL",
+        "products": [
+            "CASIO ED417 Edifice ( EF-130D-1A2VDF ) Analog Watch - For Men",
+            "INDICLUB Solid Men Black Sports Shorts",
+            "boAt Storm call 1.69 inch HD display with bluetooth calling and 550 nits brightness Smartwatch (Green Strap, Free Size)",
+            "mars by GHC Delay Spray for Men Lubricant (20 g)",
+            "FOSSIL BQ2403 Fenmore Midsize Analog Watch - For Men"
+        ]
+    },
+    {
+        "bundle_name": "Back to School Essentials",
+        "mission": "College Starter Kit",
+        "priority": "NORMAL",
+        "products": [
+            "GoodsBazaar 2pc Combo Plastic Body Digital Vernier Caliper Thickness Carbon Fiber Ruler Tool Micrometer Screw Gauge",
+            "Big Fashion Woven Kanjivaram Cotton Silk Saree (Yellow)",
+            "brado jewellery Combo Of 21 Gram Gold plated Chain For Boys and Man Gold-plated, Silver Plated Alloy, Stainless Steel Chain",
+            "thermomate Digital LCD Pocket Pen type pH Meter for water purity testing ph meter Digital pH Meter"
+        ]
+    },
+    {
+        "bundle_name": "Highway Roadtrip Essentials",
+        "mission": "Road Trip",
+        "priority": "NORMAL",
+        "products": [
+            "URBAN FOREST Men Casual, Formal, Trendy, Travel Brown Genuine Leather RFID Wallet (6 Card Slots)",
+            "Baggit Women Casual Tan Artificial Leather Wallet - Regular Size (12 Card Slots)",
+            "ARISTOCRAT Medium Check-in Suitcase (69 cm) - Brezza 4W Strolly (E) 69 Black - Black"
+        ]
+    },
+    {
+        "bundle_name": "Household Essentials Pack",
+        "mission": "Daily Essentials",
+        "priority": "HIGH",
+        "products": [
+            "PRASUNS Men Pyjama",
+            "BEING HUMAN Men Full Sleeve Striped Hooded Sweatshirt",
+            "Fabcoast Women Regular Fit White Pure Cotton Trousers"
+        ]
+    },
+    {
+        "bundle_name": "Grillmaster Backyard Set",
+        "mission": "Outdoor BBQ",
+        "priority": "NORMAL",
+        "products": [
+            "aadi Synthetic Leather |Lightweight|Comfort|Summer|Trendy|Walking|Outdoor|Daily Use Sneakers For Men (White, Black, Red)",
+            "aadi Mesh| Ultralightweight| Premiun| Comfort| Summer Tendy| Outdoor| Walking Shoes For Women (Grey)",
+            "SOMVATI Woven Jamdani Jacquard Saree (Yellow)",
+            "LUX Pack of 4 Women Hipster Multicolor Panty",
+            "KANSAL Pack of 5 Women Hipster Multicolor Panty"
+        ]
+    },
+    {
+        "bundle_name": "Smart Connected Living Kit",
+        "mission": "Smart Home",
+        "priority": "NORMAL",
+        "products": [
+            "Joyalukkas Leaf Design 22 K 4 g Gold Coin",
+            "FOSSIL FS5839 The Minimalist Solar Analog Watch - For Men",
+            "MMTC-PAMP India Pvt Ltd Cast Bar S 999 1000 g Silver Bar"
+        ]
+    },
+    {
+        "bundle_name": "Espresso Lovers Set",
+        "mission": "Coffee Corner",
+        "priority": "LOW",
+        "products": [
+            "Nimmi Pack of 6 Women Hipster Multicolor Panty",
+            "Bodywise Ayurvedic PCOS Balance Capsules 60 No | Natural Period Pain Relief Patches 5 No Combo (60)",
+            "A-Okay Dyed/Washed Women Denim Light Blue Hotpants",
+            "Enfamil A Plus Follow-up Formula Stage 3 (400 g, 12+ Months)",
+            "METRONAUT By Flipkart Solid Women Black Track Pants"
+        ]
+    },
+    {
+        "bundle_name": "Reader's Cozy Nook",
+        "mission": "Home Library",
+        "priority": "LOW",
+        "products": [
+            "DEAL24U Online Study Multi Angle Mobile and tablet Stand Phone Holder blue color Mobile Holder",
+            "TATA AGRICO SCS001 Socket Set",
+            "HK CREATION 210 cm (6.89 ft) Polyester Semi Transparent Door Curtain (Pack Of 2) (Printed, Blue)",
+            "haus & kinder Cotton 500 GSM Bath Towel Set (Pack of 6)"
+        ]
+    },
+    {
+        "bundle_name": "Green Thumb Starter Set",
+        "mission": "Backyard Gardening",
+        "priority": "LOW",
+        "products": [
+            "Feriado Gardening Reusable Rubber Hand Gloves for Washing Rubber Safety Gloves (3)",
+            "Sollobell Men & Women Full Sleeve Solid Hooded Sweatshirt",
+            "Gusto Foods Himalayan Apple Cider with Mother Vinegar | Apple Cider Vinegar to Boost Immunity & Weight loss (500ml) and Lemon Juice Concentrate, Instant Ready To Use (200ml) Health Drink Combo (Apple Cider Vinegar - 500ml, Lemon Juice Concentrate - 200ml)"
+        ]
+    },
+    {
+        "bundle_name": "Basecamp Outdoor Kit",
+        "mission": "Weekend Camping",
+        "priority": "NORMAL",
+        "products": [
+            "ATARC Counter Strike Survival Tactical Knife Survival Campers Knife Yellow Throwing Knife, Survival Knife, Pocket Saw, Fixed Blade Knife (Yellow)",
+            "COLEMAN 52 QT, 3-Day Ice Retention, 2-Way Handle, Space Blue Ice Box (Space Blue, 49.2 L)",
+            "SAFARI Small Cabin Suitcase (57 cm) - STAR 55 4W BLACK - Black",
+            "Homecute Foldable Popup Kids Play Tent House for 1 year to 12 years 110 x 110 x 120 cm (Multicolor)",
+            "ZCRAFT Medium 25 L Backpack DAYPACK Bags Backpack for daily use library office outdoor hiking (Red)"
+        ]
+    },
+    {
+        "bundle_name": "Family Wellness First-Aid",
+        "mission": "First Aid Box",
+        "priority": "HIGH",
+        "products": [
+            "Dettol Jasmine Soap (Combo Pack 4 1 Free, 125 g each) (4 x 125 g)",
+            "L'Oreal Paris Excellence Creme Hair Color (Burgundy 316)",
+            "Biotique Saffron Youth Dew Ageless Moisturizer (50 g)",
+            "Cadbury Bournvita Health (500 g)",
+            "Siya Shine Hanging Scale, LCD Screen 50kg Portable Electronic Digital weight scale KK34 Weighing Scale (Black)"
+        ]
+    },
+    {
+        "bundle_name": "Showroom Car Shine Kit",
+        "mission": "Car Care Kit",
+        "priority": "LOW",
+        "products": [
+            "Lotus Herbals Whiteglow Oatmeal & Yogurt Skin Whitening Scrub (100 g)",
+            "RANCARD Solid Men Raincoat",
+            "BLIVE Men Cargos"
+        ]
+    },
+    {
+        "bundle_name": "Radiant Beauty Routine Glow",
+        "mission": "Beauty Routine",
+        "priority": "NORMAL",
+        "products": [
+            "KamaSutra Dotted Condom (12S)",
+            "beatXP Actifit Flare Weight Machine with 6mm Thick Tempered Glass for Human Body Weighing Scale (Black)",
+            "Control D Premium USB BP Monitor BP Machine Blood Pressure Monitor Machine Automatic Digital Electronic Blood Pressure Monitor Bp Monitor (White, Blue)",
+            "Neutrogena Ultra Sheer Sunblock Cream - SPF 50+ PA+++ (88 ml)",
+            "Dettol Cool Shaving Cream (60 g)"
+        ]
+    },
+    {
+        "bundle_name": "Audiophile Studio Upgrade Set",
+        "mission": "Audio Upgrade",
+        "priority": "NORMAL",
+        "products": [
+            "Airtel Xstream Only Set Top Box | 1 Month Hindi Premium Family HD Pack | 3 Months Amazon Prime and Xstream Premium ( Includes Sony LIV, Eros now, Lionsgate & 14 other apps)",
+            "FOSSIL FS5268I GRANT SPOR Analog Watch - For Men",
+            "Airtel Digital TV Only HD Set Top Box |6 Month FTA Pack | Multi TV Use For Existing Airtel DTH Users ( Only South India )",
+            "Fastrack 6247NM01 Analog Watch - For Women",
+            "Dish TV HD DTH Set Top Box with 12 Month Budget Hindi Pack + Fast Delivery & Installation"
+        ]
+    },
+    {
+        "bundle_name": "Power User Upgrades Pack",
+        "mission": "PC Upgrade",
+        "priority": "NORMAL",
+        "products": [
+            "Bangalore Refinery Brpl 100 Gram Silver Bar S 999 100 g Silver Bar",
+            "SanDisk Dual Drive Go 32 GB OTG Drive (Blue, Type A to Type C)",
+            "vogue Full Rim Rectangle Frame For Women (52 mm)",
+            "Bhima Jewellers 1 g Goddess Lakshmi 22 (916.7) K 1 g Yellow Gold Coin"
+        ]
+    },
+    {
+        "bundle_name": "Feline Friends Kit",
+        "mission": "Cat Starter Pack",
+        "priority": "NORMAL",
+        "products": [
+            "KARADDI Loafers For Men (Black)",
+            "Yourspex Full Rim Cat-eyed Blue Cut Computer Glass For Women (45 mm)",
+            "Gansta Full Rim Cat-eyed Frame For Women (53 mm)",
+            "LAVIE Women Brown Tote",
+            "Varsha Fab Women Kurta and Palazzo Set Pure Cotton"
+        ]
+    },
+    {
+        "bundle_name": "Canine Companion Set",
+        "mission": "Dog Starter Pack",
+        "priority": "NORMAL",
+        "products": [
+            "Bodywise Ayurvedic PCOS Balance Capsules 60 No | Natural Period Pain Relief Patches 5 No Combo (60)",
+            "BIRDE Lace Running Shoes For Boys (White)",
+            "StyleAone Women Bodycon Black Dress"
+        ]
+    },
+    {
+        "bundle_name": "Newborn Welcoming Basket",
+        "mission": "Newborn Welcome Kit",
+        "priority": "HIGH",
+        "products": [
+            "Allen Solly Boys Solid Casual Jacket",
+            "Freshee Cocktail White Napkins (50 Sheets)",
+            "Mojua Boys Striped Cotton Blend T Shirt (Orange, Pack of 2)",
+            "Sheetal Associates Women Bodycon Purple Dress",
+            "Dchica Pack of 2 Girls Training/Beginners Non Padded Bra (Black, White)"
+        ]
+    },
+    {
+        "bundle_name": "Battlestation Bedroom Setup",
+        "mission": "Gamer Bedroom",
+        "priority": "NORMAL",
+        "products": [
+            "LA VERNE Floral Double Mink Blanket for Heavy Winter (Woollen Blend, Multicolor)",
+            "Freshee Premium Kitchen Towels (2 Ply, 60 Sheets)",
+            "Meetion MT-PD015 Gaming Mousepad (Black)"
+        ]
+    },
+    {
+        "bundle_name": "Scholar Dorm Desk Essentials",
+        "mission": "Student Dorm Desk",
+        "priority": "NORMAL",
+        "products": [
+            "Fastrack 6248NM01 Analog Watch - For Women",
+            "Sikkawala 24kt (995) Gold Coin 10 gm BIS Hallmark (HUID) 24 (995) K 10 g Gold Coin",
+            "Soul Hub Mirrored, Riding Glasses, UV Protection Aviator Sunglasses (62) (For Men & Women, Black)",
+            "CASIO FX-CG50 Graphical Calculator (12 Digit)"
+        ]
+    }
+]

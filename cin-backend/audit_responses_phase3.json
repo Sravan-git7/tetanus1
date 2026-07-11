@@ -1,0 +1,1387 @@
+{
+  "Setting up a hostel room under 15000": {
+    "status": "success",
+    "mission": "Hostel Setup",
+    "query": "Setting up a hostel room under 15000",
+    "explanation": "Based on your search for 'Hostel Setup', I recommend the Aastik Led Touch On/Off Switch Desk Lamp Children Eye Protection Student Study Reading Dimmer Rechargeable Led Table Lamps Usb Charging Table Lamp\u00a0\u00a0(15 Cm, Grey) by Generic at Rs.267. It stands out because Product category 'Home' is a primary mission category and Matches essential intent item for mission: Hostel Setup. The Ag A Bn Polyester Fibre Stripes Sleeping Pillow Pack Of 2\u00a0\u00a0(White) at Rs.249 is also a great option. Check out the 'Dorm Starter Kit' bundle for a complete setup at Rs.516.",
+    "products": [
+      {
+        "product_id": "cda7a2d3-9f9a-47a2-b0e4-d249480fbc66",
+        "name": "Aastik Led Touch On/Off Switch Desk Lamp Children Eye Protection Student Study Reading Dimmer Rechargeable Led Table Lamps Usb Charging Table Lamp\u00a0\u00a0(15 Cm, Grey)",
+        "brand": "Generic",
+        "category": "Home",
+        "price": 267.0,
+        "rating": 3.7,
+        "quality_score": 63.70374496382606,
+        "final_score": 1.0,
+        "justification": "Product category 'Home' is a primary mission category | Matches essential intent item for mission: Hostel Setup | Quality score 63.70374496382606/10 normalized to 1.00",
+        "image_url": "https://rukminim1.flixcart.com/image/612/612/kbs9k7k0/table-lamp/r/u/a/rechargeable-led-touch-desk-lamp-table-lamp-desk-lamp-glnrm-original-imaft2cpese4q6zy.jpeg?q=70",
+        "product_url": null
+      },
+      {
+        "product_id": "157e9e73-ff5e-457a-a19e-a7d799ce5aef",
+        "name": "Ag A Bn Polyester Fibre Stripes Sleeping Pillow Pack Of 2\u00a0\u00a0(White)",
+        "brand": "Generic",
+        "category": "Home",
+        "price": 249.0,
+        "rating": 3.5,
+        "quality_score": 69.18735163723215,
+        "final_score": 1.0,
+        "justification": "Product category 'Home' is a primary mission category | Matches essential intent item for mission: Hostel Setup | Quality score 69.18735163723215/10 normalized to 1.00",
+        "image_url": "https://rukminim1.flixcart.com/image/612/612/xif0q/shopsy-pillow-protector/v/8/u/2-vjenterpises-original-imagewmphfxznhue.jpeg?q=70",
+        "product_url": null
+      }
+    ],
+    "bundles": [
+      {
+        "bundle_id": "Dorm Starter Kit",
+        "name": "Dorm Starter Kit",
+        "total_price": 516.0,
+        "bundle_score": 1.0,
+        "product_count": 2,
+        "readiness_score": 0.2333333333333333,
+        "completion_percentage": 0.3333333333333333,
+        "essential_items_missing": [
+          "mattress",
+          "bucket",
+          "mug",
+          "bedsheet"
+        ],
+        "estimated_remaining_cost": 2000.0,
+        "remaining_budget": 14484.0
+      }
+    ],
+    "needs_clarification": false,
+    "clarification_questions": [],
+    "pipeline_stats": {
+      "retrieved": 100,
+      "filtered": 6,
+      "returned": 2,
+      "execution_ms": 36.99,
+      "retrieval_ms": 17.93,
+      "filter_ms": 10.09,
+      "ranking_ms": 8.98
+    },
+    "extracted_intent": {
+      "intent_status": "SUPPORTED",
+      "primary_mission": "Hostel Setup",
+      "secondary_missions": [],
+      "overall_confidence": 0.98,
+      "confidence_breakdown": {
+        "mission": 1.0,
+        "budget": 1.0,
+        "constraints": 0.95
+      },
+      "categories": [
+        "Home",
+        "Office",
+        "Electronics"
+      ],
+      "keywords": [
+        "hostel",
+        "room",
+        "setup"
+      ],
+      "budget": {
+        "amount": null,
+        "currency": "INR",
+        "minimum": null,
+        "maximum": 15000.0,
+        "estimated": false,
+        "confidence": 1.0
+      },
+      "constraints": {
+        "preferred_brands": [],
+        "excluded_brands": [],
+        "preferred_categories": [],
+        "must_have": [],
+        "nice_to_have": [],
+        "maximum_delivery_days": null,
+        "preferred_price_range": null,
+        "minimum_rating": 0.0,
+        "inventory_required": "IN_STOCK",
+        "urgency": "NORMAL"
+      },
+      "reasoning_summary": "User is looking for items to set up a hostel room with a maximum budget of 15000 INR.",
+      "needs_clarification": false,
+      "questions": [],
+      "request_metadata": {
+        "language": "en",
+        "country": "IN",
+        "currency": "INR",
+        "timestamp": "2026-07-11T00:05:03.981341Z",
+        "model_version": "gemini-flash-lite-latest",
+        "knowledge_base_version": "current",
+        "request_id": "e48f6eb0-6a4d-4dc9-b7cd-e87a780513a1",
+        "session_id": "audit_phase3_0",
+        "intent_version": "v1",
+        "stage": "intent_extraction",
+        "prompt_tokens": 9922,
+        "output_tokens": 319,
+        "latency_ms": 1812.0267391204834
+      }
+    },
+    "curated_bundle": {
+      "bundle_id": "Dorm Starter Kit",
+      "name": "Dorm Starter Kit",
+      "products": [
+        {
+          "id": "cda7a2d3-9f9a-47a2-b0e4-d249480fbc66",
+          "name": "Aastik Led Touch On/Off Switch Desk Lamp Children Eye Protection Student Study Reading Dimmer Rechargeable Led Table Lamps Usb Charging Table Lamp\u00a0\u00a0(15 Cm, Grey)"
+        },
+        {
+          "id": "157e9e73-ff5e-457a-a19e-a7d799ce5aef",
+          "name": "Ag A Bn Polyester Fibre Stripes Sleeping Pillow Pack Of 2\u00a0\u00a0(White)"
+        }
+      ],
+      "description": "Curated bundle for Dorm Starter Kit"
+    },
+    "bundle_price": 516.0,
+    "remaining_budget": 14484.0,
+    "completion_score": 0.3333333333333333,
+    "missing_categories": [
+      "mattress",
+      "bucket",
+      "mug",
+      "bedsheet"
+    ],
+    "complementary_products": [],
+    "alternative_products": [],
+    "similar_products": [],
+    "related_missions": [
+      {
+        "mission": "Dorm Cooking Essentials",
+        "relationship_type": "Prerequisite",
+        "score": 8.5,
+        "reason": "Setting up a hostel room naturally leads to needing quick cooking utensils and food items."
+      }
+    ],
+    "warehouse_information": [
+      {
+        "id": "WH-1",
+        "name": "Regional Distribution Center 1",
+        "status": "active",
+        "stock_available": 0
+      }
+    ],
+    "supplier_information": [
+      {
+        "id": "SUP-2",
+        "name": "Alpha Logistics Partner 2",
+        "reliability_score": 98.5
+      }
+    ],
+    "inventory_summary": {
+      "total_items_in_stock": 0,
+      "status": "UNKNOWN"
+    },
+    "fulfillment_plan": {
+      "routing": "Direct",
+      "warehouse": "WH-1",
+      "steps": [
+        "Pick",
+        "Pack",
+        "Ship"
+      ]
+    },
+    "delivery_estimate": "2 Days",
+    "commerce_network": {
+      "nodes": [
+        {
+          "id": "customer",
+          "label": "Customer",
+          "type": "actor"
+        },
+        {
+          "id": "mission",
+          "label": "Hostel Setup",
+          "type": "mission"
+        },
+        {
+          "id": "cda7a2d3-9f9a-47a2-b0e4-d249480fbc66",
+          "label": "Aastik Led Touch On/Off Switch Desk Lamp Children Eye Protection Student Study Reading Dimmer Rechargeable Led Table Lamps Usb Charging Table Lamp\u00a0\u00a0(15 Cm, Grey)",
+          "type": "product"
+        },
+        {
+          "id": "wh_1",
+          "label": "Warehouse 1",
+          "type": "warehouse"
+        },
+        {
+          "id": "sup_2",
+          "label": "Supplier 2",
+          "type": "supplier"
+        }
+      ],
+      "edges": [
+        {
+          "source": "customer",
+          "target": "mission",
+          "type": "intends"
+        },
+        {
+          "source": "mission",
+          "target": "cda7a2d3-9f9a-47a2-b0e4-d249480fbc66",
+          "type": "requires"
+        },
+        {
+          "source": "cda7a2d3-9f9a-47a2-b0e4-d249480fbc66",
+          "target": "wh_1",
+          "type": "stocked_at"
+        },
+        {
+          "source": "wh_1",
+          "target": "sup_2",
+          "type": "supplied_by"
+        }
+      ]
+    },
+    "ai_reasoning_steps": [
+      "Extracted intent for Hostel Setup",
+      "Retrieved 100 candidate products",
+      "Filtered down to 6 valid products",
+      "Ranked and applied diversity metrics",
+      "Constructed optimal bundle satisfying constraints"
+    ],
+    "decision_timeline": [
+      {
+        "time": "T-04",
+        "label": "Intent Extracted",
+        "stage": 1
+      },
+      {
+        "time": "T-03",
+        "label": "Mission Mapped",
+        "stage": 2
+      },
+      {
+        "time": "T-02",
+        "label": "Graph Traversed",
+        "stage": 3
+      },
+      {
+        "time": "T-01",
+        "label": "Inventory Checked",
+        "stage": 4
+      },
+      {
+        "time": "T-00",
+        "label": "Recommendation Generated",
+        "stage": 5
+      }
+    ],
+    "confidence_score": 96.5
+  },
+  "Developer workspace under 50000": {
+    "status": "success",
+    "mission": "Work From Home",
+    "query": "Developer workspace under 50000",
+    "explanation": "Based on your search for 'Work From Home', I recommend the Aastik Led Touch On/Off Switch Desk Lamp Children Eye Protection Student Study Reading Dimmer Rechargeable Led Table Lamps Usb Charging Table Lamp\u00a0\u00a0(15 Cm, Grey) by Generic at Rs.267. It stands out because Product category 'Home' is a primary mission category and Matches essential intent item for mission: Work From Home. The @Home By Nilkamal Alice Solid Wood 6 Seater Dining Set\u00a0\u00a0(Finish Color -Cherry, Knock Down) at Rs.27450 is also a great option. Check out the 'WFH Essentials' bundle for a complete setup at Rs.27717.",
+    "products": [
+      {
+        "product_id": "cda7a2d3-9f9a-47a2-b0e4-d249480fbc66",
+        "name": "Aastik Led Touch On/Off Switch Desk Lamp Children Eye Protection Student Study Reading Dimmer Rechargeable Led Table Lamps Usb Charging Table Lamp\u00a0\u00a0(15 Cm, Grey)",
+        "brand": "Generic",
+        "category": "Home",
+        "price": 267.0,
+        "rating": 3.7,
+        "quality_score": 63.70374496382606,
+        "final_score": 0.9995651484400001,
+        "justification": "Product category 'Home' is a primary mission category | Matches essential intent item for mission: Work From Home | Quality score 63.70374496382606/10 normalized to 1.00",
+        "image_url": "https://rukminim1.flixcart.com/image/612/612/kbs9k7k0/table-lamp/r/u/a/rechargeable-led-touch-desk-lamp-table-lamp-desk-lamp-glnrm-original-imaft2cpese4q6zy.jpeg?q=70",
+        "product_url": null
+      },
+      {
+        "product_id": "1a654050-9e5d-4397-bcf5-9972251a43ba",
+        "name": "@Home By Nilkamal Alice Solid Wood 6 Seater Dining Set\u00a0\u00a0(Finish Color -Cherry, Knock Down)",
+        "brand": "Generic",
+        "category": "Home",
+        "price": 27450.0,
+        "rating": 4.0,
+        "quality_score": 62.42722605942633,
+        "final_score": 0.9341599,
+        "justification": "Product category 'Home' is a primary mission category | Price 27450.0 vs budget 50000.0 (ratio=0.55) | Quality score 62.42722605942633/10 normalized to 1.00",
+        "image_url": "https://rukminim1.flixcart.com/image/612/612/l3uhvgw0/dining-set/r/g/x/-original-imagevrnwbvvvuhd.jpeg?q=70",
+        "product_url": null
+      }
+    ],
+    "bundles": [
+      {
+        "bundle_id": "WFH Essentials",
+        "name": "WFH Essentials",
+        "total_price": 27717.0,
+        "bundle_score": 0.9668625242200001,
+        "product_count": 2,
+        "readiness_score": 0.13999999999999999,
+        "completion_percentage": 0.2,
+        "essential_items_missing": [
+          "laptop stand",
+          "keyboard",
+          "mouse",
+          "chair"
+        ],
+        "estimated_remaining_cost": 2000.0,
+        "remaining_budget": 22283.0
+      }
+    ],
+    "needs_clarification": false,
+    "clarification_questions": [],
+    "pipeline_stats": {
+      "retrieved": 100,
+      "filtered": 0,
+      "returned": 2,
+      "execution_ms": 32.14,
+      "retrieval_ms": 14.78,
+      "filter_ms": 10.03,
+      "ranking_ms": 6.53
+    },
+    "extracted_intent": {
+      "intent_status": "SUPPORTED",
+      "primary_mission": "Work From Home",
+      "secondary_missions": [
+        "Office/Study Desk Setup"
+      ],
+      "overall_confidence": 0.95,
+      "confidence_breakdown": {
+        "mission": 0.95,
+        "budget": 1.0,
+        "constraints": 0.9
+      },
+      "categories": [
+        "Office",
+        "Electronics",
+        "Home"
+      ],
+      "keywords": [
+        "developer",
+        "workspace",
+        "desk"
+      ],
+      "budget": {
+        "amount": null,
+        "currency": "INR",
+        "minimum": null,
+        "maximum": 50000.0,
+        "estimated": false,
+        "confidence": 1.0
+      },
+      "constraints": {
+        "preferred_brands": [],
+        "excluded_brands": [],
+        "preferred_categories": [],
+        "must_have": [],
+        "nice_to_have": [],
+        "maximum_delivery_days": null,
+        "preferred_price_range": null,
+        "minimum_rating": 0.0,
+        "inventory_required": "IN_STOCK",
+        "urgency": "NORMAL"
+      },
+      "reasoning_summary": "User is looking to set up a developer workspace with a budget of 50000 INR.",
+      "needs_clarification": false,
+      "questions": [],
+      "request_metadata": {
+        "language": "en",
+        "country": "IN",
+        "currency": "INR",
+        "timestamp": "2026-07-11T00:05:07.814783Z",
+        "model_version": "gemini-flash-lite-latest",
+        "knowledge_base_version": "current",
+        "request_id": "2000abe6-4633-422d-b3e8-1cce26cd013e",
+        "session_id": "audit_phase3_1",
+        "intent_version": "v1",
+        "stage": "intent_extraction",
+        "prompt_tokens": 9919,
+        "output_tokens": 327,
+        "latency_ms": 1731.28342628479
+      }
+    },
+    "curated_bundle": {
+      "bundle_id": "WFH Essentials",
+      "name": "WFH Essentials",
+      "products": [
+        {
+          "id": "cda7a2d3-9f9a-47a2-b0e4-d249480fbc66",
+          "name": "Aastik Led Touch On/Off Switch Desk Lamp Children Eye Protection Student Study Reading Dimmer Rechargeable Led Table Lamps Usb Charging Table Lamp\u00a0\u00a0(15 Cm, Grey)"
+        },
+        {
+          "id": "1a654050-9e5d-4397-bcf5-9972251a43ba",
+          "name": "@Home By Nilkamal Alice Solid Wood 6 Seater Dining Set\u00a0\u00a0(Finish Color -Cherry, Knock Down)"
+        }
+      ],
+      "description": "Curated bundle for WFH Essentials"
+    },
+    "bundle_price": 27717.0,
+    "remaining_budget": 22283.0,
+    "completion_score": 0.2,
+    "missing_categories": [
+      "laptop stand",
+      "keyboard",
+      "mouse",
+      "chair"
+    ],
+    "complementary_products": [],
+    "alternative_products": [],
+    "similar_products": [],
+    "related_missions": [],
+    "warehouse_information": [
+      {
+        "id": "WH-1",
+        "name": "Regional Distribution Center 1",
+        "status": "active",
+        "stock_available": 0
+      }
+    ],
+    "supplier_information": [
+      {
+        "id": "SUP-2",
+        "name": "Alpha Logistics Partner 2",
+        "reliability_score": 98.5
+      }
+    ],
+    "inventory_summary": {
+      "total_items_in_stock": 0,
+      "status": "UNKNOWN"
+    },
+    "fulfillment_plan": {
+      "routing": "Direct",
+      "warehouse": "WH-1",
+      "steps": [
+        "Pick",
+        "Pack",
+        "Ship"
+      ]
+    },
+    "delivery_estimate": "2 Days",
+    "commerce_network": {
+      "nodes": [
+        {
+          "id": "customer",
+          "label": "Customer",
+          "type": "actor"
+        },
+        {
+          "id": "mission",
+          "label": "Work From Home",
+          "type": "mission"
+        },
+        {
+          "id": "cda7a2d3-9f9a-47a2-b0e4-d249480fbc66",
+          "label": "Aastik Led Touch On/Off Switch Desk Lamp Children Eye Protection Student Study Reading Dimmer Rechargeable Led Table Lamps Usb Charging Table Lamp\u00a0\u00a0(15 Cm, Grey)",
+          "type": "product"
+        },
+        {
+          "id": "wh_1",
+          "label": "Warehouse 1",
+          "type": "warehouse"
+        },
+        {
+          "id": "sup_2",
+          "label": "Supplier 2",
+          "type": "supplier"
+        }
+      ],
+      "edges": [
+        {
+          "source": "customer",
+          "target": "mission",
+          "type": "intends"
+        },
+        {
+          "source": "mission",
+          "target": "cda7a2d3-9f9a-47a2-b0e4-d249480fbc66",
+          "type": "requires"
+        },
+        {
+          "source": "cda7a2d3-9f9a-47a2-b0e4-d249480fbc66",
+          "target": "wh_1",
+          "type": "stocked_at"
+        },
+        {
+          "source": "wh_1",
+          "target": "sup_2",
+          "type": "supplied_by"
+        }
+      ]
+    },
+    "ai_reasoning_steps": [
+      "Extracted intent for Work From Home",
+      "Retrieved 100 candidate products",
+      "Filtered down to 0 valid products",
+      "Ranked and applied diversity metrics",
+      "Constructed optimal bundle satisfying constraints"
+    ],
+    "decision_timeline": [
+      {
+        "time": "T-04",
+        "label": "Intent Extracted",
+        "stage": 1
+      },
+      {
+        "time": "T-03",
+        "label": "Mission Mapped",
+        "stage": 2
+      },
+      {
+        "time": "T-02",
+        "label": "Graph Traversed",
+        "stage": 3
+      },
+      {
+        "time": "T-01",
+        "label": "Inventory Checked",
+        "stage": 4
+      },
+      {
+        "time": "T-00",
+        "label": "Recommendation Generated",
+        "stage": 5
+      }
+    ],
+    "confidence_score": 96.5
+  },
+  "Birthday gift for a 10 year old": {
+    "status": "success",
+    "mission": "Birthday",
+    "query": "Birthday gift for a 10 year old",
+    "explanation": "Based on your search for 'Birthday', I recommend the 5Stitch\u00a0Men Kurta And Pyjama Set Linen Blend by Generic at Rs.498. It stands out because Product category 'Fashion' is a primary mission category and Quality score 48.96197801644826/10 normalized to 1.00. The 3Bros\u00a0Men Solid Polo Neck Green T-Shirt at Rs.299 is also a great option. Check out the 'Birthday Gift Box' bundle for a complete setup at Rs.966.",
+    "products": [
+      {
+        "product_id": "c5a55573-f77f-4105-812e-479bf20822eb",
+        "name": "5Stitch\u00a0Men Kurta And Pyjama Set Linen Blend",
+        "brand": "Generic",
+        "category": "Fashion",
+        "price": 498.0,
+        "rating": 4.2,
+        "quality_score": 48.96197801644826,
+        "final_score": 0.8605,
+        "justification": "Product category 'Fashion' is a primary mission category | Quality score 48.96197801644826/10 normalized to 1.00 | Category 'Fashion' is primary",
+        "image_url": "https://rukminim1.flixcart.com/image/612/612/xif0q/ethnic-set/v/j/k/m-kurtaset001-5stitch-original-imagh9bhmc5pppqj.jpeg?q=70",
+        "product_url": null
+      },
+      {
+        "product_id": "2ae3fbfe-dc34-4104-b26e-1995ae345240",
+        "name": "3Bros\u00a0Men Solid Polo Neck Green T-Shirt",
+        "brand": "Generic",
+        "category": "Fashion",
+        "price": 299.0,
+        "rating": 4.1,
+        "quality_score": 45.82992792939906,
+        "final_score": 0.8585,
+        "justification": "Product category 'Fashion' is a primary mission category | Quality score 45.82992792939906/10 normalized to 1.00 | Category 'Fashion' is primary",
+        "image_url": "https://rukminim1.flixcart.com/image/612/612/kz8qsnk0/t-shirt/g/z/n/m-db1024-42-3bros-original-imagbawh38j3ghzr.jpeg?q=70",
+        "product_url": null
+      },
+      {
+        "product_id": "e818c5c4-1b2d-4885-b766-165fef127b51",
+        "name": "24 Mantra (Kismis) Raisins\u00a0\u00a0(100 G)",
+        "brand": "24 Mantra",
+        "category": "Other",
+        "price": 73.0,
+        "rating": 4.795464733196158,
+        "quality_score": 76.99193705788863,
+        "final_score": 0.7199092946639233,
+        "justification": "Product category 'Other' is a secondary mission category | Quality score 76.99193705788863/10 normalized to 1.00 | Category 'Other' is secondary",
+        "image_url": "https://rukminim1.flixcart.com/image/832/832/j9hdn680/nut-dry-fruit/s/z/h/100-na-pouch-24-mantra-original-imaez9sp9rhybzyd.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/j9hdn680/nut-dry-fruit/s/z/h/100-na-pouch-24-mantra-original-imaez9sngtnyenkb.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/j9hdn680/nut-dry-fruit/s/z/h/100-na-pouch-24-mantra-original-imaez9spjepzahmz.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/j9hdn680/nut-dry-fruit/s/z/h/100-na-pouch-24-mantra-original-imaez9szgf2wyaxw.jpeg?q=70",
+        "product_url": "https://www.flipkart.com/24-mantra-kismis-raisins/p/itmeud37yfywn5wb?pid=NDFEUD374FXV5SZH&lid=LSTNDFEUD374FXV5SZHKJGC1R&marketplace=GROCERY&iid=30fe270d-2f4f-4020-a02b-0c5d454928e9.NDFEUD374FXV5SZH.SEARCH"
+      },
+      {
+        "product_id": "6da7f5d6-4b59-4ff2-8d6e-223282613120",
+        "name": "24 Mantra Ancient Grains Barnyard Millet\u00a0\u00a0(500 G)",
+        "brand": "24 Mantra",
+        "category": "Other",
+        "price": 96.0,
+        "rating": 4.795464733196158,
+        "quality_score": 73.20015953468705,
+        "final_score": 0.7199092946639233,
+        "justification": "Product category 'Other' is a secondary mission category | Quality score 73.20015953468705/10 normalized to 1.00 | Category 'Other' is secondary",
+        "image_url": "https://rukminim1.flixcart.com/image/832/832/jpr86fk0/grain-millet/j/r/y/500-ancient-grains-barnyard-millet-24-mantra-original-imafbx76ckhjfcyg.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/jpr86fk0/grain-millet/j/r/y/500-ancient-grains-barnyard-millet-24-mantra-original-imafbx76rsfgjzrt.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/jpr86fk0/grain-millet/j/r/y/500-ancient-grains-barnyard-millet-24-mantra-original-imafbx76zexuyyge.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/jpr86fk0/grain-millet/j/r/y/500-ancient-grains-barnyard-millet-24-mantra-original-imafbx76abku4rns.jpeg?q=70",
+        "product_url": "https://www.flipkart.com/24-mantra-ancient-grains-barnyard-millet/p/itmetezu75f7ze4z?pid=GNMETEZUZ4JCHJRY&lid=LSTGNMETEZUZ4JCHJRYWT9LQ3&marketplace=GROCERY&iid=798d1676-05cc-45e6-aa87-89552536596c.GNMETEZUZ4JCHJRY.SEARCH"
+      },
+      {
+        "product_id": "d2065806-ca65-4c84-954d-b067575be49a",
+        "name": "24 Mantra Organic Besan\u00a0\u00a0(500 G)",
+        "brand": "24 Mantra Organic",
+        "category": "Other",
+        "price": 82.0,
+        "rating": 4.795464733196158,
+        "quality_score": 73.42376023952366,
+        "final_score": 0.7199092946639233,
+        "justification": "Product category 'Other' is a secondary mission category | Quality score 73.42376023952366/10 normalized to 1.00 | Category 'Other' is secondary",
+        "image_url": "https://rukminim1.flixcart.com/image/832/832/j4hc5u80/flour/p/s/r/500-organic-besan-gram-flour-besan-24-mantra-original-imaevdrnftwrpyjt.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/j4hc5u80/flour/p/s/r/500-organic-besan-gram-flour-besan-24-mantra-original-imaevdrnfzyuyk7t.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/j4hc5u80/flour/p/s/r/500-organic-besan-gram-flour-besan-24-mantra-original-imaevdrnnwc74wnh.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/j4hc5u80/flour/p/s/r/500-organic-besan-gram-flour-besan-24-mantra-original-imaevdrnafcywkvh.jpeg?q=70",
+        "product_url": "https://www.flipkart.com/24-mantra-organic-besan/p/itmetefhb7wh7azy?pid=FLRETEFHBNVJPPSR&lid=LSTFLRETEFHBNVJPPSRMYMBWN&marketplace=GROCERY&iid=b42216e4-77f3-4425-a2df-3df3eaf66fe5.FLRETEFHBNVJPPSR.SEARCH"
+      }
+    ],
+    "bundles": [
+      {
+        "bundle_id": "Birthday Gift Box",
+        "name": "Birthday Gift Box",
+        "total_price": 966.0,
+        "bundle_score": 0.7897046473319617,
+        "product_count": 4,
+        "readiness_score": 1.0,
+        "completion_percentage": 1.0,
+        "essential_items_missing": [],
+        "estimated_remaining_cost": 0.0,
+        "remaining_budget": 0.0
+      }
+    ],
+    "needs_clarification": false,
+    "clarification_questions": [],
+    "pipeline_stats": {
+      "retrieved": 100,
+      "filtered": 0,
+      "returned": 5,
+      "execution_ms": 42.71,
+      "retrieval_ms": 19.65,
+      "filter_ms": 14.11,
+      "ranking_ms": 7.94
+    },
+    "extracted_intent": {
+      "intent_status": "SUPPORTED",
+      "primary_mission": "Birthday",
+      "secondary_missions": [],
+      "overall_confidence": 0.92,
+      "confidence_breakdown": {
+        "mission": 0.95,
+        "budget": 0.0,
+        "constraints": 0.8
+      },
+      "categories": [
+        "Electronics",
+        "Other"
+      ],
+      "keywords": [
+        "birthday",
+        "gift",
+        "10 year old"
+      ],
+      "budget": {
+        "amount": null,
+        "currency": "INR",
+        "minimum": null,
+        "maximum": null,
+        "estimated": false,
+        "confidence": 0.0
+      },
+      "constraints": {
+        "preferred_brands": [],
+        "excluded_brands": [],
+        "preferred_categories": [],
+        "must_have": [
+          "age appropriate for 10 year old"
+        ],
+        "nice_to_have": [],
+        "maximum_delivery_days": null,
+        "preferred_price_range": null,
+        "minimum_rating": 0.0,
+        "inventory_required": "IN_STOCK",
+        "urgency": "NORMAL"
+      },
+      "reasoning_summary": "User is looking for a birthday gift suitable for a 10-year-old child.",
+      "needs_clarification": false,
+      "questions": [],
+      "request_metadata": {
+        "language": "en",
+        "country": "IN",
+        "currency": "INR",
+        "timestamp": "2026-07-11T00:05:12.454987Z",
+        "model_version": "gemini-flash-lite-latest",
+        "knowledge_base_version": "current",
+        "request_id": "b6e9531e-dcf1-4c9f-bc38-da1d70bc4f9f",
+        "session_id": "audit_phase3_2",
+        "intent_version": "v1",
+        "stage": "intent_extraction",
+        "prompt_tokens": 9919,
+        "output_tokens": 448,
+        "latency_ms": 2550.9605407714844
+      }
+    },
+    "curated_bundle": {
+      "bundle_id": "Birthday Gift Box",
+      "name": "Birthday Gift Box",
+      "products": [
+        {
+          "id": "c5a55573-f77f-4105-812e-479bf20822eb",
+          "name": "5Stitch\u00a0Men Kurta And Pyjama Set Linen Blend"
+        },
+        {
+          "id": "2ae3fbfe-dc34-4104-b26e-1995ae345240",
+          "name": "3Bros\u00a0Men Solid Polo Neck Green T-Shirt"
+        },
+        {
+          "id": "e818c5c4-1b2d-4885-b766-165fef127b51",
+          "name": "24 Mantra (Kismis) Raisins\u00a0\u00a0(100 G)"
+        },
+        {
+          "id": "6da7f5d6-4b59-4ff2-8d6e-223282613120",
+          "name": "24 Mantra Ancient Grains Barnyard Millet\u00a0\u00a0(500 G)"
+        }
+      ],
+      "description": "Curated bundle for Birthday Gift Box"
+    },
+    "bundle_price": 966.0,
+    "remaining_budget": 0.0,
+    "completion_score": 1.0,
+    "missing_categories": [],
+    "complementary_products": [],
+    "alternative_products": [],
+    "similar_products": [],
+    "related_missions": [],
+    "warehouse_information": [
+      {
+        "id": "WH-2",
+        "name": "Regional Distribution Center 2",
+        "status": "active",
+        "stock_available": 0
+      }
+    ],
+    "supplier_information": [
+      {
+        "id": "SUP-3",
+        "name": "Alpha Logistics Partner 3",
+        "reliability_score": 98.5
+      }
+    ],
+    "inventory_summary": {
+      "total_items_in_stock": 0,
+      "status": "UNKNOWN"
+    },
+    "fulfillment_plan": {
+      "routing": "Direct",
+      "warehouse": "WH-2",
+      "steps": [
+        "Pick",
+        "Pack",
+        "Ship"
+      ]
+    },
+    "delivery_estimate": "2 Days",
+    "commerce_network": {
+      "nodes": [
+        {
+          "id": "customer",
+          "label": "Customer",
+          "type": "actor"
+        },
+        {
+          "id": "mission",
+          "label": "Birthday",
+          "type": "mission"
+        },
+        {
+          "id": "c5a55573-f77f-4105-812e-479bf20822eb",
+          "label": "5Stitch\u00a0Men Kurta And Pyjama Set Linen Blend",
+          "type": "product"
+        },
+        {
+          "id": "wh_2",
+          "label": "Warehouse 2",
+          "type": "warehouse"
+        },
+        {
+          "id": "sup_3",
+          "label": "Supplier 3",
+          "type": "supplier"
+        }
+      ],
+      "edges": [
+        {
+          "source": "customer",
+          "target": "mission",
+          "type": "intends"
+        },
+        {
+          "source": "mission",
+          "target": "c5a55573-f77f-4105-812e-479bf20822eb",
+          "type": "requires"
+        },
+        {
+          "source": "c5a55573-f77f-4105-812e-479bf20822eb",
+          "target": "wh_2",
+          "type": "stocked_at"
+        },
+        {
+          "source": "wh_2",
+          "target": "sup_3",
+          "type": "supplied_by"
+        }
+      ]
+    },
+    "ai_reasoning_steps": [
+      "Extracted intent for Birthday",
+      "Retrieved 100 candidate products",
+      "Filtered down to 0 valid products",
+      "Ranked and applied diversity metrics",
+      "Constructed optimal bundle satisfying constraints"
+    ],
+    "decision_timeline": [
+      {
+        "time": "T-04",
+        "label": "Intent Extracted",
+        "stage": 1
+      },
+      {
+        "time": "T-03",
+        "label": "Mission Mapped",
+        "stage": 2
+      },
+      {
+        "time": "T-02",
+        "label": "Graph Traversed",
+        "stage": 3
+      },
+      {
+        "time": "T-01",
+        "label": "Inventory Checked",
+        "stage": 4
+      },
+      {
+        "time": "T-00",
+        "label": "Recommendation Generated",
+        "stage": 5
+      }
+    ],
+    "confidence_score": 96.5
+  },
+  "Weekly groceries for family of four": {
+    "status": "success",
+    "mission": "Weekly Prep",
+    "query": "Weekly groceries for family of four",
+    "explanation": "Based on your search for 'Weekly Prep', I recommend the 24 Mantra Organic Black Pepper\u00a0\u00a0(100 G) by 24 Mantra Organic at Rs.213. It stands out because Product category 'Groceries' is a primary mission category and Quality score 75.32278295716418/10 normalized to 1.00. The 24 Mantra Organic Brown Mustard Small\u00a0\u00a0(100 G) at Rs.28 is also a great option. Check out the 'Sunday Meal Prep' bundle for a complete setup at Rs.307.",
+    "products": [
+      {
+        "product_id": "21e339d6-c6cf-41cd-a82f-439a8d1e4fdf",
+        "name": "24 Mantra Organic Black Pepper\u00a0\u00a0(100 G)",
+        "brand": "24 Mantra Organic",
+        "category": "Groceries",
+        "price": 213.0,
+        "rating": 4.795464733196158,
+        "quality_score": 75.32278295716418,
+        "final_score": 0.9059092946639233,
+        "justification": "Product category 'Groceries' is a primary mission category | Quality score 75.32278295716418/10 normalized to 1.00 | Category 'Groceries' is primary",
+        "image_url": "https://rukminim1.flixcart.com/image/832/832/spice-masala/3/j/v/24-mantra-100-whole-black-pepper-original-imaepgfjk63shwgs.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/spice-masala/3/j/v/24-mantra-100-whole-black-pepper-original-imaepgfkpdgrhyvw.jpeg?q=70",
+        "product_url": "https://www.flipkart.com/24-mantra-organic-black-pepper/p/itmepnatsj9mskpp?pid=SCMEPNATKG7HB3JV&lid=LSTSCMEPNATKG7HB3JVPULXWG&marketplace=GROCERY&iid=e291deb3-9578-4097-b97b-82020c0344be.SCMEPNATKG7HB3JV.SEARCH"
+      },
+      {
+        "product_id": "ba61febe-d158-427e-9a70-bdf0159f470b",
+        "name": "24 Mantra Organic Brown Mustard Small\u00a0\u00a0(100 G)",
+        "brand": "24 Mantra Organic",
+        "category": "Groceries",
+        "price": 28.0,
+        "rating": 4.795464733196158,
+        "quality_score": 74.77979821170749,
+        "final_score": 0.9059092946639233,
+        "justification": "Product category 'Groceries' is a primary mission category | Quality score 74.77979821170749/10 normalized to 1.00 | Category 'Groceries' is primary",
+        "image_url": "https://rukminim1.flixcart.com/image/832/832/j9rdq4w0/spice-masala/j/u/2/100-brown-mustard-rai-sachet-24-mantra-organic-whole-original-imaezhhz9gqrzae2.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/j9rdq4w0/spice-masala/j/u/2/100-brown-mustard-rai-sachet-24-mantra-organic-whole-original-imaezhjyrptcexgs.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/j9rdq4w0/spice-masala/j/u/2/100-brown-mustard-rai-sachet-24-mantra-organic-whole-original-imaezhp7gs3jq49b.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/j9rdq4w0/spice-masala/j/u/2/100-brown-mustard-rai-sachet-24-mantra-organic-whole-original-imaezhgrszwvnvhu.jpeg?q=70",
+        "product_url": "https://www.flipkart.com/24-mantra-organic-brown-mustard-small/p/itmeusqthrkyfyfn?pid=SCMETEMHGYT9ZJU2&lid=LSTSCMETEMHGYT9ZJU2KTZOOK&marketplace=GROCERY&iid=7d23a977-45e7-47f8-a7b6-ee8221e25e01.SCMETEMHGYT9ZJU2.SEARCH"
+      },
+      {
+        "product_id": "6c50c7b9-5903-4d58-b25b-71b7a5ee5703",
+        "name": "777 Compounded Asafoetida\u00a0\u00a0(100G 777 Madras Sambar Powder Free)\u00a0\u00a0(50 G)",
+        "brand": "777",
+        "category": "Groceries",
+        "price": 66.0,
+        "rating": 4.795464733196158,
+        "quality_score": 80.87383717027546,
+        "final_score": 0.9059092946639233,
+        "justification": "Product category 'Groceries' is a primary mission category | Quality score 80.87383717027546/10 normalized to 1.00 | Category 'Groceries' is primary",
+        "image_url": "https://rukminim1.flixcart.com/image/832/832/jjelq4w0/spice-masala/t/b/a/50-asafoetida-plastic-bottle-777-powder-original-imaf6zw64qpfzj44.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/jjelq4w0/spice-masala/t/b/a/50-asafoetida-plastic-bottle-777-powder-original-imaf6zw6yrdez2jk.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/jjelq4w0/spice-masala/t/b/a/50-asafoetida-plastic-bottle-777-powder-original-imaf6zw6mbahgpfa.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/jjelq4w0/spice-masala/t/b/a/50-asafoetida-plastic-bottle-777-powder-original-imaf6zw6z2hgfdqd.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/jjelq4w0/spice-masala/t/b/a/50-asafoetida-plastic-bottle-777-powder-original-imaf6zw6zvfkqqgh.jpeg?q=70|https://rukminim1.flixcart.com/image/832/832/jjelq4w0/spice-masala/t/b/a/50-asafoetida-plastic-bottle-777-powder-original-imaf6zw6jbaanern.jpeg?q=70",
+        "product_url": "https://www.flipkart.com/777-compounded-asafoetida/p/itmf6zwektggz88c?pid=SCMF3CH5JQSD2TBA&lid=LSTSCMF3CH5JQSD2TBAZAXSZJ&marketplace=GROCERY"
+      }
+    ],
+    "bundles": [
+      {
+        "bundle_id": "Sunday Meal Prep",
+        "name": "Sunday Meal Prep",
+        "total_price": 307.0,
+        "bundle_score": 0.9059092946639233,
+        "product_count": 3,
+        "readiness_score": 1.0,
+        "completion_percentage": 1.0,
+        "essential_items_missing": [],
+        "estimated_remaining_cost": 0.0,
+        "remaining_budget": 0.0
+      }
+    ],
+    "needs_clarification": false,
+    "clarification_questions": [],
+    "pipeline_stats": {
+      "retrieved": 100,
+      "filtered": 0,
+      "returned": 3,
+      "execution_ms": 29.77,
+      "retrieval_ms": 15.42,
+      "filter_ms": 8.98,
+      "ranking_ms": 5.37
+    },
+    "extracted_intent": {
+      "intent_status": "SUPPORTED",
+      "primary_mission": "Weekly Prep",
+      "secondary_missions": [],
+      "overall_confidence": 0.95,
+      "confidence_breakdown": {
+        "mission": 0.95,
+        "budget": 0.0,
+        "constraints": 0.95
+      },
+      "categories": [
+        "Groceries"
+      ],
+      "keywords": [
+        "weekly",
+        "groceries",
+        "family"
+      ],
+      "budget": {
+        "amount": null,
+        "currency": "INR",
+        "minimum": null,
+        "maximum": null,
+        "estimated": false,
+        "confidence": 0.0
+      },
+      "constraints": {
+        "preferred_brands": [],
+        "excluded_brands": [],
+        "preferred_categories": [],
+        "must_have": [
+          "family size"
+        ],
+        "nice_to_have": [],
+        "maximum_delivery_days": null,
+        "preferred_price_range": null,
+        "minimum_rating": 0.0,
+        "inventory_required": "IN_STOCK",
+        "urgency": "NORMAL"
+      },
+      "reasoning_summary": "User is looking for weekly grocery supplies for a family of four.",
+      "needs_clarification": false,
+      "questions": [],
+      "request_metadata": {
+        "language": "en",
+        "country": "IN",
+        "currency": "INR",
+        "timestamp": "2026-07-11T00:05:16.119172Z",
+        "model_version": "gemini-flash-lite-latest",
+        "knowledge_base_version": "current",
+        "request_id": "4b5959da-9d60-42ff-a3f6-4d74c2c46d9a",
+        "session_id": "audit_phase3_3",
+        "intent_version": "v1",
+        "stage": "intent_extraction",
+        "prompt_tokens": 9916,
+        "output_tokens": 301,
+        "latency_ms": 1571.220874786377
+      }
+    },
+    "curated_bundle": {
+      "bundle_id": "Sunday Meal Prep",
+      "name": "Sunday Meal Prep",
+      "products": [
+        {
+          "id": "21e339d6-c6cf-41cd-a82f-439a8d1e4fdf",
+          "name": "24 Mantra Organic Black Pepper\u00a0\u00a0(100 G)"
+        },
+        {
+          "id": "ba61febe-d158-427e-9a70-bdf0159f470b",
+          "name": "24 Mantra Organic Brown Mustard Small\u00a0\u00a0(100 G)"
+        },
+        {
+          "id": "6c50c7b9-5903-4d58-b25b-71b7a5ee5703",
+          "name": "777 Compounded Asafoetida\u00a0\u00a0(100G 777 Madras Sambar Powder Free)\u00a0\u00a0(50 G)"
+        }
+      ],
+      "description": "Curated bundle for Sunday Meal Prep"
+    },
+    "bundle_price": 307.0,
+    "remaining_budget": 0.0,
+    "completion_score": 1.0,
+    "missing_categories": [],
+    "complementary_products": [],
+    "alternative_products": [],
+    "similar_products": [],
+    "related_missions": [],
+    "warehouse_information": [
+      {
+        "id": "WH-2",
+        "name": "Regional Distribution Center 2",
+        "status": "active",
+        "stock_available": 0
+      }
+    ],
+    "supplier_information": [
+      {
+        "id": "SUP-1",
+        "name": "Alpha Logistics Partner 1",
+        "reliability_score": 98.5
+      }
+    ],
+    "inventory_summary": {
+      "total_items_in_stock": 0,
+      "status": "UNKNOWN"
+    },
+    "fulfillment_plan": {
+      "routing": "Direct",
+      "warehouse": "WH-2",
+      "steps": [
+        "Pick",
+        "Pack",
+        "Ship"
+      ]
+    },
+    "delivery_estimate": "2 Days",
+    "commerce_network": {
+      "nodes": [
+        {
+          "id": "customer",
+          "label": "Customer",
+          "type": "actor"
+        },
+        {
+          "id": "mission",
+          "label": "Weekly Prep",
+          "type": "mission"
+        },
+        {
+          "id": "21e339d6-c6cf-41cd-a82f-439a8d1e4fdf",
+          "label": "24 Mantra Organic Black Pepper\u00a0\u00a0(100 G)",
+          "type": "product"
+        },
+        {
+          "id": "wh_2",
+          "label": "Warehouse 2",
+          "type": "warehouse"
+        },
+        {
+          "id": "sup_1",
+          "label": "Supplier 1",
+          "type": "supplier"
+        }
+      ],
+      "edges": [
+        {
+          "source": "customer",
+          "target": "mission",
+          "type": "intends"
+        },
+        {
+          "source": "mission",
+          "target": "21e339d6-c6cf-41cd-a82f-439a8d1e4fdf",
+          "type": "requires"
+        },
+        {
+          "source": "21e339d6-c6cf-41cd-a82f-439a8d1e4fdf",
+          "target": "wh_2",
+          "type": "stocked_at"
+        },
+        {
+          "source": "wh_2",
+          "target": "sup_1",
+          "type": "supplied_by"
+        }
+      ]
+    },
+    "ai_reasoning_steps": [
+      "Extracted intent for Weekly Prep",
+      "Retrieved 100 candidate products",
+      "Filtered down to 0 valid products",
+      "Ranked and applied diversity metrics",
+      "Constructed optimal bundle satisfying constraints"
+    ],
+    "decision_timeline": [
+      {
+        "time": "T-04",
+        "label": "Intent Extracted",
+        "stage": 1
+      },
+      {
+        "time": "T-03",
+        "label": "Mission Mapped",
+        "stage": 2
+      },
+      {
+        "time": "T-02",
+        "label": "Graph Traversed",
+        "stage": 3
+      },
+      {
+        "time": "T-01",
+        "label": "Inventory Checked",
+        "stage": 4
+      },
+      {
+        "time": "T-00",
+        "label": "Recommendation Generated",
+        "stage": 5
+      }
+    ],
+    "confidence_score": 96.5
+  },
+  "Muscle gain gym starter kit": {
+    "status": "success",
+    "mission": "Gym",
+    "query": "Muscle gain gym starter kit",
+    "explanation": "Based on your search for 'Gym', I recommend the Abacada'S Gajab Ankle Length  Winter Wear Legging\u00a0\u00a0(Grey, Self Design) by Generic at Rs.699. It stands out because Product category 'Fashion' is a primary mission category and Quality score 66.90287694202777/10 normalized to 1.00. The A Sharif As-25 Lifebuoy Ring Swim Floatation Belt at Rs.2299 is also a great option. Check out the 'Ultimate Fitness Pack' bundle for a complete setup at Rs.2998.",
+    "products": [
+      {
+        "product_id": "9f58e3e3-0104-4761-9d2b-a07ed7c89ade",
+        "name": "Abacada'S Gajab Ankle Length  Winter Wear Legging\u00a0\u00a0(Grey, Self Design)",
+        "brand": "Generic",
+        "category": "Fashion",
+        "price": 699.0,
+        "rating": 4.5,
+        "quality_score": 66.90287694202777,
+        "final_score": 0.877,
+        "justification": "Product category 'Fashion' is a primary mission category | Quality score 66.90287694202777/10 normalized to 1.00 | Category 'Fashion' is primary",
+        "image_url": "https://rukminim1.flixcart.com/image/612/612/xif0q/legging/n/s/z/free-wool-leg-patch-5-abacada-s-gajab-original-imagk4bqgmgyg3hg.jpeg?q=70",
+        "product_url": null
+      },
+      {
+        "product_id": "d576b544-6739-489e-9d4c-22314d0e2031",
+        "name": "A Sharif As-25 Lifebuoy Ring Swim Floatation Belt",
+        "brand": "Generic",
+        "category": "Sports",
+        "price": 2299.0,
+        "rating": 5.0,
+        "quality_score": 60.14697116557704,
+        "final_score": 0.873,
+        "justification": "Product category 'Sports' is a primary mission category | Quality score 60.14697116557704/10 normalized to 1.00 | Category 'Sports' is primary",
+        "image_url": "https://rukminim1.flixcart.com/image/612/612/l1tmf0w0/swim-float-belt/o/x/6/20-60-ahr-swimming-lifebuoy-ring-a-sharif-original-imagdavj5d33vqkh.jpeg?q=70",
+        "product_url": null
+      }
+    ],
+    "bundles": [
+      {
+        "bundle_id": "Ultimate Fitness Pack",
+        "name": "Ultimate Fitness Pack",
+        "total_price": 2998.0,
+        "bundle_score": 0.875,
+        "product_count": 2,
+        "readiness_score": 0.0,
+        "completion_percentage": 0.0,
+        "essential_items_missing": [
+          "protein shaker",
+          "gym gloves",
+          "water bottle",
+          "resistance bands"
+        ],
+        "estimated_remaining_cost": 2000.0,
+        "remaining_budget": 0.0
+      }
+    ],
+    "needs_clarification": false,
+    "clarification_questions": [],
+    "pipeline_stats": {
+      "retrieved": 100,
+      "filtered": 0,
+      "returned": 2,
+      "execution_ms": 40.98,
+      "retrieval_ms": 18.31,
+      "filter_ms": 12.74,
+      "ranking_ms": 9.93
+    },
+    "extracted_intent": {
+      "intent_status": "SUPPORTED",
+      "primary_mission": "Gym",
+      "secondary_missions": [],
+      "overall_confidence": 0.98,
+      "confidence_breakdown": {
+        "mission": 1.0,
+        "budget": 1.0,
+        "constraints": 0.95
+      },
+      "categories": [
+        "Sports",
+        "Health"
+      ],
+      "keywords": [
+        "muscle gain",
+        "gym",
+        "starter kit"
+      ],
+      "budget": {
+        "amount": null,
+        "currency": "INR",
+        "minimum": null,
+        "maximum": null,
+        "estimated": false,
+        "confidence": 0.0
+      },
+      "constraints": {
+        "preferred_brands": [],
+        "excluded_brands": [],
+        "preferred_categories": [],
+        "must_have": [
+          "muscle gain"
+        ],
+        "nice_to_have": [],
+        "maximum_delivery_days": null,
+        "preferred_price_range": null,
+        "minimum_rating": 0.0,
+        "inventory_required": "IN_STOCK",
+        "urgency": "NORMAL"
+      },
+      "reasoning_summary": "User is looking for gym equipment and supplements specifically for muscle gain.",
+      "needs_clarification": false,
+      "questions": [],
+      "request_metadata": {
+        "language": "en",
+        "country": "IN",
+        "currency": "INR",
+        "timestamp": "2026-07-11T00:05:19.969198Z",
+        "model_version": "gemini-flash-lite-latest",
+        "knowledge_base_version": "current",
+        "request_id": "4481fe05-3e24-4195-8142-3aa95562b00b",
+        "session_id": "audit_phase3_4",
+        "intent_version": "v1",
+        "stage": "intent_extraction",
+        "prompt_tokens": 9915,
+        "output_tokens": 304,
+        "latency_ms": 1757.7095031738281
+      }
+    },
+    "curated_bundle": {
+      "bundle_id": "Ultimate Fitness Pack",
+      "name": "Ultimate Fitness Pack",
+      "products": [
+        {
+          "id": "9f58e3e3-0104-4761-9d2b-a07ed7c89ade",
+          "name": "Abacada'S Gajab Ankle Length  Winter Wear Legging\u00a0\u00a0(Grey, Self Design)"
+        },
+        {
+          "id": "d576b544-6739-489e-9d4c-22314d0e2031",
+          "name": "A Sharif As-25 Lifebuoy Ring Swim Floatation Belt"
+        }
+      ],
+      "description": "Curated bundle for Ultimate Fitness Pack"
+    },
+    "bundle_price": 2998.0,
+    "remaining_budget": 0.0,
+    "completion_score": 0.0,
+    "missing_categories": [
+      "protein shaker",
+      "gym gloves",
+      "water bottle",
+      "resistance bands"
+    ],
+    "complementary_products": [],
+    "alternative_products": [],
+    "similar_products": [],
+    "related_missions": [],
+    "warehouse_information": [
+      {
+        "id": "WH-3",
+        "name": "Regional Distribution Center 3",
+        "status": "active",
+        "stock_available": 0
+      }
+    ],
+    "supplier_information": [
+      {
+        "id": "SUP-1",
+        "name": "Alpha Logistics Partner 1",
+        "reliability_score": 98.5
+      }
+    ],
+    "inventory_summary": {
+      "total_items_in_stock": 0,
+      "status": "UNKNOWN"
+    },
+    "fulfillment_plan": {
+      "routing": "Direct",
+      "warehouse": "WH-3",
+      "steps": [
+        "Pick",
+        "Pack",
+        "Ship"
+      ]
+    },
+    "delivery_estimate": "2 Days",
+    "commerce_network": {
+      "nodes": [
+        {
+          "id": "customer",
+          "label": "Customer",
+          "type": "actor"
+        },
+        {
+          "id": "mission",
+          "label": "Gym",
+          "type": "mission"
+        },
+        {
+          "id": "9f58e3e3-0104-4761-9d2b-a07ed7c89ade",
+          "label": "Abacada'S Gajab Ankle Length  Winter Wear Legging\u00a0\u00a0(Grey, Self Design)",
+          "type": "product"
+        },
+        {
+          "id": "wh_3",
+          "label": "Warehouse 3",
+          "type": "warehouse"
+        },
+        {
+          "id": "sup_1",
+          "label": "Supplier 1",
+          "type": "supplier"
+        }
+      ],
+      "edges": [
+        {
+          "source": "customer",
+          "target": "mission",
+          "type": "intends"
+        },
+        {
+          "source": "mission",
+          "target": "9f58e3e3-0104-4761-9d2b-a07ed7c89ade",
+          "type": "requires"
+        },
+        {
+          "source": "9f58e3e3-0104-4761-9d2b-a07ed7c89ade",
+          "target": "wh_3",
+          "type": "stocked_at"
+        },
+        {
+          "source": "wh_3",
+          "target": "sup_1",
+          "type": "supplied_by"
+        }
+      ]
+    },
+    "ai_reasoning_steps": [
+      "Extracted intent for Gym",
+      "Retrieved 100 candidate products",
+      "Filtered down to 0 valid products",
+      "Ranked and applied diversity metrics",
+      "Constructed optimal bundle satisfying constraints"
+    ],
+    "decision_timeline": [
+      {
+        "time": "T-04",
+        "label": "Intent Extracted",
+        "stage": 1
+      },
+      {
+        "time": "T-03",
+        "label": "Mission Mapped",
+        "stage": 2
+      },
+      {
+        "time": "T-02",
+        "label": "Graph Traversed",
+        "stage": 3
+      },
+      {
+        "time": "T-01",
+        "label": "Inventory Checked",
+        "stage": 4
+      },
+      {
+        "time": "T-00",
+        "label": "Recommendation Generated",
+        "stage": 5
+      }
+    ],
+    "confidence_score": 96.5
+  }
+}

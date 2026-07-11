@@ -1,0 +1,1932 @@
+[
+  {
+    "mission": "I'm moving into my first hostel",
+    "status": "SUCCESS",
+    "time": 12.40262770652771,
+    "checks": {
+      "intent_extraction": false,
+      "mission_mapping": false,
+      "bundle": true,
+      "analytics": true,
+      "recommendations": true
+    },
+    "response": {
+      "mission": {
+        "mission": "I'm moving into my first hostel",
+        "budget": 12000.0,
+        "keywords": [
+          "moving",
+          "college",
+          "student",
+          "living",
+          "dorm",
+          "room",
+          "hostel"
+        ],
+        "categories": [
+          "Electronics",
+          "other",
+          "Other",
+          "home",
+          "electronics"
+        ],
+        "constraints": {
+          "timeframe": "next week"
+        }
+      },
+      "recommendations": [
+        {
+          "product_id": "b7a75e34-6cc5-41cd-8bbc-80eb963c3b46",
+          "name": "@Home By Nilkamal Walton Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Classic Walnut, Knock Down)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 8.571428571428571,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 67.2,
+            "quality": 80.56,
+            "final": 41.91885714285715
+          },
+          "rank": 1
+        },
+        {
+          "product_id": "d3d8c53c-99d4-4b11-b723-bd204a1953c7",
+          "name": "Fresh Up Engineered Wood Tv Entertainment Unit Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Walnut Brown, Diy(Do-It-Yourself))",
+          "scores": {
+            "essential": 0.0,
+            "mission": 8.571428571428571,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 79.77,
+            "final": 41.679857142857145
+          },
+          "rank": 2
+        },
+        {
+          "product_id": "ec8d6fb1-180a-4a75-b261-db370c09da73",
+          "name": "Odonil Lavender Mist Spray\u00a0\u00a0(240 Ml)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 4.285714285714286,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 87.62,
+            "final": 41.07342857142857
+          },
+          "rank": 3
+        },
+        {
+          "product_id": "63531f5e-e902-4a8c-975c-7e5794bdd7fe",
+          "name": "Vanish Oxy Action Stain Remover Fresh Liquid Detergent\u00a0\u00a0(800 Ml)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 4.285714285714286,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 87.44,
+            "final": 41.05542857142857
+          },
+          "rank": 4
+        },
+        {
+          "product_id": "1e756df5-f025-4eba-8cc0-15ad42f84f99",
+          "name": "Sparrow World Microfiber 600 Gsm Bath, Face, Hand, Sport, Beach, Hair Towel",
+          "scores": {
+            "essential": 0.0,
+            "mission": 4.285714285714286,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 79.87,
+            "final": 40.61842857142857
+          },
+          "rank": 5
+        },
+        {
+          "product_id": "9b0e3625-1b04-4825-8683-08fff6da5986",
+          "name": "Furnifry Wooden Wall Mounted Tv Stand/Tv Entertainment Unit/Tv Cabinet With Utility Shelves For Set-Top Box & Decorative Objects/Set-Top Box Stand/Ideal For Up To 42\"- Accessories Included Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Black And B",
+          "scores": {
+            "essential": 0.0,
+            "mission": 4.285714285714286,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 79.92,
+            "final": 40.30342857142857
+          },
+          "rank": 6
+        }
+      ],
+      "bundle": {
+        "bundle_name": "Hostel Starter Kit",
+        "estimated_cost": 14065.0,
+        "readiness_score": 0.0,
+        "selected_products": [
+          {
+            "product_id": "b7a75e34-6cc5-41cd-8bbc-80eb963c3b46",
+            "name": "@Home By Nilkamal Walton Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Classic Walnut, Knock Down)",
+            "price": 10116.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "d3d8c53c-99d4-4b11-b723-bd204a1953c7",
+            "name": "Fresh Up Engineered Wood Tv Entertainment Unit Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Walnut Brown, Diy(Do-It-Yourself))",
+            "price": 3815.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "ec8d6fb1-180a-4a75-b261-db370c09da73",
+            "name": "Odonil Lavender Mist Spray\u00a0\u00a0(240 Ml)",
+            "price": 134.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          }
+        ],
+        "missing_items": [
+          "mattress",
+          "water bottle",
+          "pillow",
+          "study lamp",
+          "bucket",
+          "mug",
+          "bedsheet",
+          "chair"
+        ],
+        "savings": 0.0,
+        "explanation": "This bundle covers the essential products required for your mission while staying within your budget."
+      },
+      "analytics": {
+        "mission_name": "I'm moving into my first hostel",
+        "bundle_name": "Hostel Starter Kit",
+        "readiness_score": 0.0,
+        "estimated_budget": 12000.0,
+        "estimated_cost": 14065.0,
+        "budget_remaining": 0.0,
+        "essential_items_found": 3,
+        "essential_items_total": 11,
+        "confidence_score": 50.5,
+        "inventory_health": "Excellent",
+        "top_categories": [
+          "Electronics",
+          "other",
+          "Other",
+          "home",
+          "electronics"
+        ],
+        "shopping_strategy": [
+          "Buy top recommendation first because it is the highest priority.",
+          "Purchase electronics later after securing your main essentials.",
+          "You still need: mattress, water bottle, pillow and more."
+        ]
+      },
+      "summary": "These products were carefully selected to match your mission and budget constraints. They are highly rated and currently in stock. If any of these items become unavailable, we will automatically suggest the best alternatives for you.",
+      "shopping_tips": [
+        "Always double-check product dimensions before purchasing to ensure a perfect fit.",
+        "Review the warranty policy for more expensive items.",
+        "Compare delivery timelines to ensure the products arrive exactly when you need them."
+      ]
+    }
+  },
+  {
+    "mission": "I'm moving into my first apartment",
+    "status": "SUCCESS",
+    "time": 5.348587989807129,
+    "checks": {
+      "intent_extraction": false,
+      "mission_mapping": false,
+      "bundle": true,
+      "analytics": true,
+      "recommendations": true
+    },
+    "response": {
+      "mission": {
+        "mission": "I'm moving into my first apartment",
+        "budget": 12000.0,
+        "keywords": [
+          "moving",
+          "apartment",
+          "clean",
+          "home",
+          "room"
+        ],
+        "categories": [
+          "home"
+        ],
+        "constraints": {}
+      },
+      "recommendations": [
+        {
+          "product_id": "9b0e3625-1b04-4825-8683-08fff6da5986",
+          "name": "Furnifry Wooden Wall Mounted Tv Stand/Tv Entertainment Unit/Tv Cabinet With Utility Shelves For Set-Top Box & Decorative Objects/Set-Top Box Stand/Ideal For Up To 42\"- Accessories Included Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Black And B",
+          "scores": {
+            "essential": 0.0,
+            "mission": 18.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 79.92,
+            "final": 43.732
+          },
+          "rank": 1
+        },
+        {
+          "product_id": "b7a75e34-6cc5-41cd-8bbc-80eb963c3b46",
+          "name": "@Home By Nilkamal Walton Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Classic Walnut, Knock Down)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 12.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 67.2,
+            "quality": 80.56,
+            "final": 42.775999999999996
+          },
+          "rank": 2
+        },
+        {
+          "product_id": "1e756df5-f025-4eba-8cc0-15ad42f84f99",
+          "name": "Sparrow World Microfiber 600 Gsm Bath, Face, Hand, Sport, Beach, Hair Towel",
+          "scores": {
+            "essential": 0.0,
+            "mission": 12.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 79.87,
+            "final": 42.547000000000004
+          },
+          "rank": 3
+        },
+        {
+          "product_id": "adb6e0b5-8361-4418-b079-c07649189237",
+          "name": "Furniselan It'S A Rough Mango Wood Collection. Solid Wood Tv Unit Mango Wood Collection. Solid Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Brown, Diy(Do-It-Yourself))",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 75.2,
+            "quality": 80.1,
+            "final": 42.03
+          },
+          "rank": 4
+        },
+        {
+          "product_id": "44603ec6-814c-48fb-9849-fbe93e1d0387",
+          "name": "Milton Pack Of 3 Serve Casserole Set\u00a0\u00a0(450 Ml, 850 Ml, 1350 Ml)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 70.4,
+            "quality": 80.98,
+            "final": 41.638
+          },
+          "rank": 5
+        },
+        {
+          "product_id": "d3d8c53c-99d4-4b11-b723-bd204a1953c7",
+          "name": "Fresh Up Engineered Wood Tv Entertainment Unit Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Walnut Brown, Diy(Do-It-Yourself))",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 79.77,
+            "final": 41.037000000000006
+          },
+          "rank": 6
+        },
+        {
+          "product_id": "afa7c2dc-fa90-4b36-95ad-57cad3f4e6f8",
+          "name": "Flipkart Smartbuy Hot Chef (530 Ml, 1000 Ml, 1900 Ml) White Pack Of 3 Thermoware Casserole Set\u00a0\u00a0(530 Ml, 1000 Ml, 1900 Ml)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 80.01,
+            "final": 40.900999999999996
+          },
+          "rank": 7
+        },
+        {
+          "product_id": "d959b1d7-bee0-4425-b731-f6d0eadcc1d9",
+          "name": "Fadman Basic Complete Part Type-12 Soldering Iron Kit | Wire Cutter | Stand | Solder Wire | Tweezer | Soldering Flux | Soldering Bit | Tester| Desoldering Pump | Magnifying Glass | Electric Tape | 2In1 Screw Driver | Soldering Iron 25 W Simple\u00a0\u00a0(Flat Tip)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 79.95,
+            "final": 40.894999999999996
+          },
+          "rank": 8
+        },
+        {
+          "product_id": "3e993652-ce24-41eb-af10-1d06b9f3188c",
+          "name": "Daily Needs Shop Chargeable 60 Led High Bright Led Light For Home 6 Hrs Lantern Emergency Light\u00a0\u00a0(Green)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 79.61,
+            "final": 40.861
+          },
+          "rank": 9
+        },
+        {
+          "product_id": "26300fd9-9a88-4e7e-9e44-fb69666917c8",
+          "name": "Ismart Service Wireless Door/Window Sensor Smart Door Lock",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 79.84,
+            "final": 40.724000000000004
+          },
+          "rank": 10
+        }
+      ],
+      "bundle": {
+        "bundle_name": "Starter Kit",
+        "estimated_cost": 13264.0,
+        "readiness_score": 100.0,
+        "selected_products": [
+          {
+            "product_id": "9b0e3625-1b04-4825-8683-08fff6da5986",
+            "name": "Furnifry Wooden Wall Mounted Tv Stand/Tv Entertainment Unit/Tv Cabinet With Utility Shelves For Set-Top Box & Decorative Objects/Set-Top Box Stand/Ideal For Up To 42\"- Accessories Included Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Black And B",
+            "price": 2969.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "b7a75e34-6cc5-41cd-8bbc-80eb963c3b46",
+            "name": "@Home By Nilkamal Walton Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Classic Walnut, Knock Down)",
+            "price": 10116.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "1e756df5-f025-4eba-8cc0-15ad42f84f99",
+            "name": "Sparrow World Microfiber 600 Gsm Bath, Face, Hand, Sport, Beach, Hair Towel",
+            "price": 179.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          }
+        ],
+        "missing_items": [],
+        "savings": 0.0,
+        "explanation": "This bundle covers the essential products required for your mission while staying within your budget."
+      },
+      "analytics": {
+        "mission_name": "I'm moving into my first apartment",
+        "bundle_name": "Starter Kit",
+        "readiness_score": 100.0,
+        "estimated_budget": 12000.0,
+        "estimated_cost": 13264.0,
+        "budget_remaining": 0.0,
+        "essential_items_found": 3,
+        "essential_items_total": 3,
+        "confidence_score": 70.91,
+        "inventory_health": "Excellent",
+        "top_categories": [
+          "home"
+        ],
+        "shopping_strategy": [
+          "Buy top recommendation first because it is the highest priority.",
+          "Secure your top-ranked essential products before looking at accessories."
+        ]
+      },
+      "summary": "These products were carefully selected to match your mission and budget constraints. They are highly rated and currently in stock. If any of these items become unavailable, we will automatically suggest the best alternatives for you.",
+      "shopping_tips": [
+        "Always double-check product dimensions before purchasing to ensure a perfect fit.",
+        "Review the warranty policy for more expensive items.",
+        "Compare delivery timelines to ensure the products arrive exactly when you need them."
+      ]
+    }
+  },
+  {
+    "mission": "I want to start running",
+    "status": "SUCCESS",
+    "time": 6.322290897369385,
+    "checks": {
+      "intent_extraction": false,
+      "mission_mapping": false,
+      "bundle": true,
+      "analytics": true,
+      "recommendations": true
+    },
+    "response": {
+      "mission": {
+        "mission": "I want to start running",
+        "budget": 12000.0,
+        "keywords": [
+          "fitness",
+          "running",
+          "sports",
+          "exercise",
+          "workout",
+          "sportswear",
+          "gym",
+          "training"
+        ],
+        "categories": [
+          "Sports",
+          "fashion",
+          "sports"
+        ],
+        "constraints": {}
+      },
+      "recommendations": [
+        {
+          "product_id": "463f51d9-095f-434e-82cd-939d64002862",
+          "name": "Bon Iso Whey 100% Protein Isolate For Muscle Strength And Bone Health Whey Protein\u00a0\u00a0(1 Kg, Irish Chocolate)",
+          "scores": {
+            "essential": 100.0,
+            "mission": 31.25,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 80.0,
+            "quality": 80.55,
+            "final": 78.8675
+          },
+          "rank": 1
+        },
+        {
+          "product_id": "9287717b-4459-4dc4-a0fb-007d7ba7cb28",
+          "name": "Durafit Champion 2.5 Hp (5.0 Hp Peak) Ac Motorized Treadmill",
+          "scores": {
+            "essential": 100.0,
+            "mission": 51.25,
+            "budget": 0.0,
+            "inventory": 100.0,
+            "rating": 75.2,
+            "quality": 80.66,
+            "final": 68.3985
+          },
+          "rank": 2
+        },
+        {
+          "product_id": "a3030745-3844-41c1-84f4-c7835ae0cdbe",
+          "name": "Dumpfit Men, Women, Unisex Shapewear",
+          "scores": {
+            "essential": 0.0,
+            "mission": 7.5,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 54.39999999999999,
+            "quality": 77.16,
+            "final": 40.031
+          },
+          "rank": 3
+        },
+        {
+          "product_id": "507d5cf9-15bc-4744-9a3b-65dc42d9bfeb",
+          "name": "Radhekunj Fitness Men, Women Shapewear",
+          "scores": {
+            "essential": 0.0,
+            "mission": 3.75,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 57.599999999999994,
+            "quality": 78.04,
+            "final": 39.5015
+          },
+          "rank": 4
+        }
+      ],
+      "bundle": {
+        "bundle_name": "Running Starter Kit",
+        "estimated_cost": 69498.0,
+        "readiness_score": 16.67,
+        "selected_products": [
+          {
+            "product_id": "463f51d9-095f-434e-82cd-939d64002862",
+            "name": "Bon Iso Whey 100% Protein Isolate For Muscle Strength And Bone Health Whey Protein\u00a0\u00a0(1 Kg, Irish Chocolate)",
+            "price": 3499.0,
+            "covered_items": [
+              "protein"
+            ]
+          },
+          {
+            "product_id": "9287717b-4459-4dc4-a0fb-007d7ba7cb28",
+            "name": "Durafit Champion 2.5 Hp (5.0 Hp Peak) Ac Motorized Treadmill",
+            "price": 65999.0,
+            "covered_items": [
+              "monitor"
+            ]
+          }
+        ],
+        "missing_items": [
+          "sports bottle",
+          "keyboard",
+          "fitness tracker",
+          "socks",
+          "mouse",
+          "shorts",
+          "desk",
+          "webcam",
+          "running shoes",
+          "office chair"
+        ],
+        "savings": 0.0,
+        "explanation": "This bundle covers the essential products required for your mission while staying within your budget."
+      },
+      "analytics": {
+        "mission_name": "I want to start running",
+        "bundle_name": "Running Starter Kit",
+        "readiness_score": 16.67,
+        "estimated_budget": 12000.0,
+        "estimated_cost": 69498.0,
+        "budget_remaining": 0.0,
+        "essential_items_found": 2,
+        "essential_items_total": 12,
+        "confidence_score": 57.2,
+        "inventory_health": "Excellent",
+        "top_categories": [
+          "Sports",
+          "fashion",
+          "sports"
+        ],
+        "shopping_strategy": [
+          "Buy protein first because it is the highest priority.",
+          "Secure your top-ranked essential products before looking at accessories.",
+          "You still need: sports bottle, keyboard, fitness tracker and more."
+        ]
+      },
+      "summary": "These products were carefully selected to match your mission and budget constraints. They are highly rated and currently in stock. If any of these items become unavailable, we will automatically suggest the best alternatives for you.",
+      "shopping_tips": [
+        "Always double-check product dimensions before purchasing to ensure a perfect fit.",
+        "Review the warranty policy for more expensive items.",
+        "Compare delivery timelines to ensure the products arrive exactly when you need them."
+      ]
+    }
+  },
+  {
+    "mission": "I want to set up a work from home office",
+    "status": "SUCCESS",
+    "time": 5.669348239898682,
+    "checks": {
+      "intent_extraction": false,
+      "mission_mapping": false,
+      "bundle": true,
+      "analytics": true,
+      "recommendations": true
+    },
+    "response": {
+      "mission": {
+        "mission": "I want to set up a work from home office",
+        "budget": 12000.0,
+        "keywords": [
+          "moving",
+          "apartment",
+          "clean",
+          "home",
+          "room"
+        ],
+        "categories": [
+          "home"
+        ],
+        "constraints": {}
+      },
+      "recommendations": [
+        {
+          "product_id": "9b0e3625-1b04-4825-8683-08fff6da5986",
+          "name": "Furnifry Wooden Wall Mounted Tv Stand/Tv Entertainment Unit/Tv Cabinet With Utility Shelves For Set-Top Box & Decorative Objects/Set-Top Box Stand/Ideal For Up To 42\"- Accessories Included Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Black And B",
+          "scores": {
+            "essential": 0.0,
+            "mission": 18.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 79.92,
+            "final": 43.732
+          },
+          "rank": 1
+        },
+        {
+          "product_id": "b7a75e34-6cc5-41cd-8bbc-80eb963c3b46",
+          "name": "@Home By Nilkamal Walton Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Classic Walnut, Knock Down)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 12.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 67.2,
+            "quality": 80.56,
+            "final": 42.775999999999996
+          },
+          "rank": 2
+        },
+        {
+          "product_id": "1e756df5-f025-4eba-8cc0-15ad42f84f99",
+          "name": "Sparrow World Microfiber 600 Gsm Bath, Face, Hand, Sport, Beach, Hair Towel",
+          "scores": {
+            "essential": 0.0,
+            "mission": 12.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 79.87,
+            "final": 42.547000000000004
+          },
+          "rank": 3
+        },
+        {
+          "product_id": "adb6e0b5-8361-4418-b079-c07649189237",
+          "name": "Furniselan It'S A Rough Mango Wood Collection. Solid Wood Tv Unit Mango Wood Collection. Solid Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Brown, Diy(Do-It-Yourself))",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 75.2,
+            "quality": 80.1,
+            "final": 42.03
+          },
+          "rank": 4
+        },
+        {
+          "product_id": "44603ec6-814c-48fb-9849-fbe93e1d0387",
+          "name": "Milton Pack Of 3 Serve Casserole Set\u00a0\u00a0(450 Ml, 850 Ml, 1350 Ml)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 70.4,
+            "quality": 80.98,
+            "final": 41.638
+          },
+          "rank": 5
+        },
+        {
+          "product_id": "d3d8c53c-99d4-4b11-b723-bd204a1953c7",
+          "name": "Fresh Up Engineered Wood Tv Entertainment Unit Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Walnut Brown, Diy(Do-It-Yourself))",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 79.77,
+            "final": 41.037000000000006
+          },
+          "rank": 6
+        },
+        {
+          "product_id": "afa7c2dc-fa90-4b36-95ad-57cad3f4e6f8",
+          "name": "Flipkart Smartbuy Hot Chef (530 Ml, 1000 Ml, 1900 Ml) White Pack Of 3 Thermoware Casserole Set\u00a0\u00a0(530 Ml, 1000 Ml, 1900 Ml)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 80.01,
+            "final": 40.900999999999996
+          },
+          "rank": 7
+        },
+        {
+          "product_id": "d959b1d7-bee0-4425-b731-f6d0eadcc1d9",
+          "name": "Fadman Basic Complete Part Type-12 Soldering Iron Kit | Wire Cutter | Stand | Solder Wire | Tweezer | Soldering Flux | Soldering Bit | Tester| Desoldering Pump | Magnifying Glass | Electric Tape | 2In1 Screw Driver | Soldering Iron 25 W Simple\u00a0\u00a0(Flat Tip)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 79.95,
+            "final": 40.894999999999996
+          },
+          "rank": 8
+        },
+        {
+          "product_id": "3e993652-ce24-41eb-af10-1d06b9f3188c",
+          "name": "Daily Needs Shop Chargeable 60 Led High Bright Led Light For Home 6 Hrs Lantern Emergency Light\u00a0\u00a0(Green)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 79.61,
+            "final": 40.861
+          },
+          "rank": 9
+        },
+        {
+          "product_id": "26300fd9-9a88-4e7e-9e44-fb69666917c8",
+          "name": "Ismart Service Wireless Door/Window Sensor Smart Door Lock",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 79.84,
+            "final": 40.724000000000004
+          },
+          "rank": 10
+        }
+      ],
+      "bundle": {
+        "bundle_name": "Starter Kit",
+        "estimated_cost": 13264.0,
+        "readiness_score": 100.0,
+        "selected_products": [
+          {
+            "product_id": "9b0e3625-1b04-4825-8683-08fff6da5986",
+            "name": "Furnifry Wooden Wall Mounted Tv Stand/Tv Entertainment Unit/Tv Cabinet With Utility Shelves For Set-Top Box & Decorative Objects/Set-Top Box Stand/Ideal For Up To 42\"- Accessories Included Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Black And B",
+            "price": 2969.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "b7a75e34-6cc5-41cd-8bbc-80eb963c3b46",
+            "name": "@Home By Nilkamal Walton Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Classic Walnut, Knock Down)",
+            "price": 10116.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "1e756df5-f025-4eba-8cc0-15ad42f84f99",
+            "name": "Sparrow World Microfiber 600 Gsm Bath, Face, Hand, Sport, Beach, Hair Towel",
+            "price": 179.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          }
+        ],
+        "missing_items": [],
+        "savings": 0.0,
+        "explanation": "This bundle covers the essential products required for your mission while staying within your budget."
+      },
+      "analytics": {
+        "mission_name": "I want to set up a work from home office",
+        "bundle_name": "Starter Kit",
+        "readiness_score": 100.0,
+        "estimated_budget": 12000.0,
+        "estimated_cost": 13264.0,
+        "budget_remaining": 0.0,
+        "essential_items_found": 3,
+        "essential_items_total": 3,
+        "confidence_score": 70.91,
+        "inventory_health": "Excellent",
+        "top_categories": [
+          "home"
+        ],
+        "shopping_strategy": [
+          "Buy top recommendation first because it is the highest priority.",
+          "Secure your top-ranked essential products before looking at accessories."
+        ]
+      },
+      "summary": "These products were carefully selected to match your mission and budget constraints. They are highly rated and currently in stock. If any of these items become unavailable, we will automatically suggest the best alternatives for you.",
+      "shopping_tips": [
+        "Always double-check product dimensions before purchasing to ensure a perfect fit.",
+        "Review the warranty policy for more expensive items.",
+        "Compare delivery timelines to ensure the products arrive exactly when you need them."
+      ]
+    }
+  },
+  {
+    "mission": "Weekly grocery shopping",
+    "status": "SUCCESS",
+    "time": 5.247318744659424,
+    "checks": {
+      "intent_extraction": false,
+      "mission_mapping": false,
+      "bundle": true,
+      "analytics": true,
+      "recommendations": true
+    },
+    "response": {
+      "mission": {
+        "mission": "Weekly grocery shopping",
+        "budget": 12000.0,
+        "keywords": [
+          "grocery",
+          "food"
+        ],
+        "categories": [
+          "Groceries",
+          "groceries"
+        ],
+        "constraints": {}
+      },
+      "recommendations": [
+        {
+          "product_id": "7235ad6c-4f35-47c7-8c57-d72cc27a985e",
+          "name": "Whiskas Kitten (2-12 Months) Fish 1.1 Kg Dry Cat Food",
+          "scores": {
+            "essential": 0.0,
+            "mission": 15.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 87.72,
+            "final": 43.762
+          },
+          "rank": 1
+        },
+        {
+          "product_id": "da04a060-34bb-473c-9f4d-5e7ab82a1fdb",
+          "name": "Kohinoor Jammu Rajma Masala\u00a0\u00a0(15 G)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 15.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 87.31,
+            "final": 43.721000000000004
+          },
+          "rank": 2
+        },
+        {
+          "product_id": "c89e6aa1-94e8-4e2f-aa50-3c469fa520de",
+          "name": "Flipkart Supermart Select Cumin Seeds (Jeera)\u00a0\u00a0(100 G)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 15.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 87.07,
+            "final": 43.697
+          },
+          "rank": 3
+        },
+        {
+          "product_id": "ef0eb78b-4c66-4960-ba85-eea3fd81f6ef",
+          "name": "Similac Iq Plus Infant Formula (Stage 1)\u00a0\u00a0(400 G, Upto 6 Months)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 15.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 86.42,
+            "final": 43.632000000000005
+          },
+          "rank": 4
+        },
+        {
+          "product_id": "b4a107ae-be10-4bbe-99c5-7ab4810157ca",
+          "name": "Pedigree Gravy Chicken Chunks For Puppy Chicken 1.2 Kg Wet Dog Food\u00a0\u00a0(Pack Of 15)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 15.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 86.28,
+            "final": 43.618
+          },
+          "rank": 5
+        }
+      ],
+      "bundle": {
+        "bundle_name": "Starter Kit",
+        "estimated_cost": 371.0,
+        "readiness_score": 100.0,
+        "selected_products": [
+          {
+            "product_id": "7235ad6c-4f35-47c7-8c57-d72cc27a985e",
+            "name": "Whiskas Kitten (2-12 Months) Fish 1.1 Kg Dry Cat Food",
+            "price": 323.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "da04a060-34bb-473c-9f4d-5e7ab82a1fdb",
+            "name": "Kohinoor Jammu Rajma Masala\u00a0\u00a0(15 G)",
+            "price": 14.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "c89e6aa1-94e8-4e2f-aa50-3c469fa520de",
+            "name": "Flipkart Supermart Select Cumin Seeds (Jeera)\u00a0\u00a0(100 G)",
+            "price": 34.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          }
+        ],
+        "missing_items": [],
+        "savings": 0.0,
+        "explanation": "This bundle covers the essential products required for your mission while staying within your budget."
+      },
+      "analytics": {
+        "mission_name": "Weekly grocery shopping",
+        "bundle_name": "Starter Kit",
+        "readiness_score": 100.0,
+        "estimated_budget": 12000.0,
+        "estimated_cost": 371.0,
+        "budget_remaining": 11629.0,
+        "essential_items_found": 3,
+        "essential_items_total": 3,
+        "confidence_score": 72.87,
+        "inventory_health": "Excellent",
+        "top_categories": [
+          "Groceries",
+          "groceries"
+        ],
+        "shopping_strategy": [
+          "Buy top recommendation first because it is the highest priority.",
+          "Secure your top-ranked essential products before looking at accessories."
+        ]
+      },
+      "summary": "These products were carefully selected to match your mission and budget constraints. They are highly rated and currently in stock. If any of these items become unavailable, we will automatically suggest the best alternatives for you.",
+      "shopping_tips": [
+        "Always double-check product dimensions before purchasing to ensure a perfect fit.",
+        "Review the warranty policy for more expensive items.",
+        "Compare delivery timelines to ensure the products arrive exactly when you need them."
+      ]
+    }
+  },
+  {
+    "mission": "Monthly grocery shopping",
+    "status": "SUCCESS",
+    "time": 5.570942401885986,
+    "checks": {
+      "intent_extraction": false,
+      "mission_mapping": false,
+      "bundle": true,
+      "analytics": true,
+      "recommendations": true
+    },
+    "response": {
+      "mission": {
+        "mission": "Monthly grocery shopping",
+        "budget": 12000.0,
+        "keywords": [
+          "grocery",
+          "food"
+        ],
+        "categories": [
+          "Groceries",
+          "groceries"
+        ],
+        "constraints": {}
+      },
+      "recommendations": [
+        {
+          "product_id": "7235ad6c-4f35-47c7-8c57-d72cc27a985e",
+          "name": "Whiskas Kitten (2-12 Months) Fish 1.1 Kg Dry Cat Food",
+          "scores": {
+            "essential": 0.0,
+            "mission": 15.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 87.72,
+            "final": 43.762
+          },
+          "rank": 1
+        },
+        {
+          "product_id": "da04a060-34bb-473c-9f4d-5e7ab82a1fdb",
+          "name": "Kohinoor Jammu Rajma Masala\u00a0\u00a0(15 G)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 15.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 87.31,
+            "final": 43.721000000000004
+          },
+          "rank": 2
+        },
+        {
+          "product_id": "c89e6aa1-94e8-4e2f-aa50-3c469fa520de",
+          "name": "Flipkart Supermart Select Cumin Seeds (Jeera)\u00a0\u00a0(100 G)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 15.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 87.07,
+            "final": 43.697
+          },
+          "rank": 3
+        },
+        {
+          "product_id": "ef0eb78b-4c66-4960-ba85-eea3fd81f6ef",
+          "name": "Similac Iq Plus Infant Formula (Stage 1)\u00a0\u00a0(400 G, Upto 6 Months)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 15.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 86.42,
+            "final": 43.632000000000005
+          },
+          "rank": 4
+        },
+        {
+          "product_id": "b4a107ae-be10-4bbe-99c5-7ab4810157ca",
+          "name": "Pedigree Gravy Chicken Chunks For Puppy Chicken 1.2 Kg Wet Dog Food\u00a0\u00a0(Pack Of 15)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 15.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 86.28,
+            "final": 43.618
+          },
+          "rank": 5
+        }
+      ],
+      "bundle": {
+        "bundle_name": "Starter Kit",
+        "estimated_cost": 371.0,
+        "readiness_score": 100.0,
+        "selected_products": [
+          {
+            "product_id": "7235ad6c-4f35-47c7-8c57-d72cc27a985e",
+            "name": "Whiskas Kitten (2-12 Months) Fish 1.1 Kg Dry Cat Food",
+            "price": 323.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "da04a060-34bb-473c-9f4d-5e7ab82a1fdb",
+            "name": "Kohinoor Jammu Rajma Masala\u00a0\u00a0(15 G)",
+            "price": 14.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "c89e6aa1-94e8-4e2f-aa50-3c469fa520de",
+            "name": "Flipkart Supermart Select Cumin Seeds (Jeera)\u00a0\u00a0(100 G)",
+            "price": 34.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          }
+        ],
+        "missing_items": [],
+        "savings": 0.0,
+        "explanation": "This bundle covers the essential products required for your mission while staying within your budget."
+      },
+      "analytics": {
+        "mission_name": "Monthly grocery shopping",
+        "bundle_name": "Starter Kit",
+        "readiness_score": 100.0,
+        "estimated_budget": 12000.0,
+        "estimated_cost": 371.0,
+        "budget_remaining": 11629.0,
+        "essential_items_found": 3,
+        "essential_items_total": 3,
+        "confidence_score": 72.87,
+        "inventory_health": "Excellent",
+        "top_categories": [
+          "Groceries",
+          "groceries"
+        ],
+        "shopping_strategy": [
+          "Buy top recommendation first because it is the highest priority.",
+          "Secure your top-ranked essential products before looking at accessories."
+        ]
+      },
+      "summary": "These products were carefully selected to match your mission and budget constraints. They are highly rated and currently in stock. If any of these items become unavailable, we will automatically suggest the best alternatives for you.",
+      "shopping_tips": [
+        "Always double-check product dimensions before purchasing to ensure a perfect fit.",
+        "Review the warranty policy for more expensive items.",
+        "Compare delivery timelines to ensure the products arrive exactly when you need them."
+      ]
+    }
+  },
+  {
+    "mission": "I need study essentials",
+    "status": "SUCCESS",
+    "time": 6.313115119934082,
+    "checks": {
+      "intent_extraction": false,
+      "mission_mapping": false,
+      "bundle": true,
+      "analytics": true,
+      "recommendations": true
+    },
+    "response": {
+      "mission": {
+        "mission": "I need study essentials",
+        "budget": 12000.0,
+        "keywords": [
+          "exam",
+          "study",
+          "wfh",
+          "desk",
+          "work",
+          "office"
+        ],
+        "categories": [
+          "Office",
+          "electronics",
+          "office",
+          "Electronics"
+        ],
+        "constraints": {}
+      },
+      "recommendations": [
+        {
+          "product_id": "d485431c-208e-4026-accc-22572e8f9f70",
+          "name": "Mi 10000 Mah Power Bank (22.5 W, Fast Charging)\u00a0\u00a0(Black, Lithium Polymer)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 4.999999999999999,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 68.8,
+            "quality": 78.94,
+            "final": 41.024
+          },
+          "rank": 1
+        },
+        {
+          "product_id": "f53a1723-c3a5-4181-b944-bd1075da57db",
+          "name": "Yongnuo Yn 50Mm F/1.8 For Nikon F  Lens\u00a0\u00a0(Black, 50 Mm)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 4.999999999999999,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 67.2,
+            "quality": 79.22,
+            "final": 40.891999999999996
+          },
+          "rank": 2
+        },
+        {
+          "product_id": "64c16a86-c6d4-47b8-b09f-c7f138a47556",
+          "name": "Kelo Luggage Weight Scale- 50Kg Portable Hanging Luggage Weighing Machine Digital For Weighing Household Items I.E. Waste Newspaper, Disposal ,Gas Cylinder,Weight Scale /126/Ukac Weighing Scale\u00a0\u00a0(Multicolor)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 4.999999999999999,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 80.26,
+            "final": 40.836000000000006
+          },
+          "rank": 3
+        },
+        {
+          "product_id": "cd1d8414-80e4-442b-b557-813b0bae1c59",
+          "name": "Prodart Micro Usb Cable 3 A 1 M 15W Micro Usb Cable For Super Fast Charge\u00a0\u00a0(Compatible With Realme/Oppo/Vivo, Nokia/Moto/Redmi/Poco, White, One Cable)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 4.999999999999999,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 79.13,
+            "final": 40.723
+          },
+          "rank": 4
+        },
+        {
+          "product_id": "34067099-d4c5-4b93-9b18-dce40a30ec1c",
+          "name": "Syska 20000 Mah Power Bank (18 W, Fast Charging)\u00a0\u00a0(Pearl Black, Lithium Polymer)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 4.999999999999999,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 78.48,
+            "final": 40.658
+          },
+          "rank": 5
+        },
+        {
+          "product_id": "f91dd09e-1944-4f2b-b771-53cc84781fdd",
+          "name": "Pozub Top Selling Pzbl03 Selfie Stick Tripod With Fill Light +Dustproof Bag Wireless Bluetooth Detachable Remote, 360\u00b0Rotation, Selfie Stick And Stand R1S With Flash Light And Remote Control Selfie Stick Extendable Stick Mini Tripod With Detachable Remote",
+          "scores": {
+            "essential": 0.0,
+            "mission": 4.999999999999999,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 79.84,
+            "final": 40.474000000000004
+          },
+          "rank": 6
+        },
+        {
+          "product_id": "56686d42-78ce-4642-a478-744972d0dc15",
+          "name": "Dell Inspiron Core I5 11Th Gen - (8 Gb/512 Gb Ssd/Windows 11 Home/4 Gb Graphics/Nvidia Geforce Rtx 3050) G15-5511 Gaming Laptop\u00a0\u00a0(15.6 Inch, Specter Green With Speckles, 2.65 Kg, With Ms Office)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 4.999999999999999,
+            "budget": 0.0,
+            "inventory": 100.0,
+            "rating": 76.8,
+            "quality": 80.18,
+            "final": 26.948
+          },
+          "rank": 7
+        }
+      ],
+      "bundle": {
+        "bundle_name": "Work From Home Setup",
+        "estimated_cost": 10910.0,
+        "readiness_score": 0.0,
+        "selected_products": [
+          {
+            "product_id": "d485431c-208e-4026-accc-22572e8f9f70",
+            "name": "Mi 10000 Mah Power Bank (22.5 W, Fast Charging)\u00a0\u00a0(Black, Lithium Polymer)",
+            "price": 1599.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "f53a1723-c3a5-4181-b944-bd1075da57db",
+            "name": "Yongnuo Yn 50Mm F/1.8 For Nikon F  Lens\u00a0\u00a0(Black, 50 Mm)",
+            "price": 8999.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "64c16a86-c6d4-47b8-b09f-c7f138a47556",
+            "name": "Kelo Luggage Weight Scale- 50Kg Portable Hanging Luggage Weighing Machine Digital For Weighing Household Items I.E. Waste Newspaper, Disposal ,Gas Cylinder,Weight Scale /126/Ukac Weighing Scale\u00a0\u00a0(Multicolor)",
+            "price": 312.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          }
+        ],
+        "missing_items": [
+          "monitor",
+          "keyboard",
+          "mouse",
+          "desk",
+          "webcam",
+          "office chair"
+        ],
+        "savings": 0.0,
+        "explanation": "This bundle covers the essential products required for your mission while staying within your budget."
+      },
+      "analytics": {
+        "mission_name": "I need study essentials",
+        "bundle_name": "Work From Home Setup",
+        "readiness_score": 0.0,
+        "estimated_budget": 12000.0,
+        "estimated_cost": 10910.0,
+        "budget_remaining": 1090.0,
+        "essential_items_found": 3,
+        "essential_items_total": 9,
+        "confidence_score": 50.37,
+        "inventory_health": "Excellent",
+        "top_categories": [
+          "Office",
+          "electronics",
+          "office",
+          "Electronics"
+        ],
+        "shopping_strategy": [
+          "Buy top recommendation first because it is the highest priority.",
+          "Purchase electronics later after securing your main essentials.",
+          "You still need: monitor, keyboard, mouse and more."
+        ]
+      },
+      "summary": "These products were carefully selected to match your mission and budget constraints. They are highly rated and currently in stock. If any of these items become unavailable, we will automatically suggest the best alternatives for you.",
+      "shopping_tips": [
+        "Always double-check product dimensions before purchasing to ensure a perfect fit.",
+        "Review the warranty policy for more expensive items.",
+        "Compare delivery timelines to ensure the products arrive exactly when you need them."
+      ]
+    }
+  },
+  {
+    "mission": "I need electronics for my home",
+    "status": "SUCCESS",
+    "time": 5.813687562942505,
+    "checks": {
+      "intent_extraction": false,
+      "mission_mapping": false,
+      "bundle": true,
+      "analytics": true,
+      "recommendations": true
+    },
+    "response": {
+      "mission": {
+        "mission": "I need electronics for my home",
+        "budget": 12000.0,
+        "keywords": [
+          "moving",
+          "apartment",
+          "clean",
+          "home",
+          "room"
+        ],
+        "categories": [
+          "home"
+        ],
+        "constraints": {}
+      },
+      "recommendations": [
+        {
+          "product_id": "9b0e3625-1b04-4825-8683-08fff6da5986",
+          "name": "Furnifry Wooden Wall Mounted Tv Stand/Tv Entertainment Unit/Tv Cabinet With Utility Shelves For Set-Top Box & Decorative Objects/Set-Top Box Stand/Ideal For Up To 42\"- Accessories Included Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Black And B",
+          "scores": {
+            "essential": 0.0,
+            "mission": 18.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 79.92,
+            "final": 43.732
+          },
+          "rank": 1
+        },
+        {
+          "product_id": "b7a75e34-6cc5-41cd-8bbc-80eb963c3b46",
+          "name": "@Home By Nilkamal Walton Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Classic Walnut, Knock Down)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 12.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 67.2,
+            "quality": 80.56,
+            "final": 42.775999999999996
+          },
+          "rank": 2
+        },
+        {
+          "product_id": "1e756df5-f025-4eba-8cc0-15ad42f84f99",
+          "name": "Sparrow World Microfiber 600 Gsm Bath, Face, Hand, Sport, Beach, Hair Towel",
+          "scores": {
+            "essential": 0.0,
+            "mission": 12.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 79.87,
+            "final": 42.547000000000004
+          },
+          "rank": 3
+        },
+        {
+          "product_id": "adb6e0b5-8361-4418-b079-c07649189237",
+          "name": "Furniselan It'S A Rough Mango Wood Collection. Solid Wood Tv Unit Mango Wood Collection. Solid Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Brown, Diy(Do-It-Yourself))",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 75.2,
+            "quality": 80.1,
+            "final": 42.03
+          },
+          "rank": 4
+        },
+        {
+          "product_id": "44603ec6-814c-48fb-9849-fbe93e1d0387",
+          "name": "Milton Pack Of 3 Serve Casserole Set\u00a0\u00a0(450 Ml, 850 Ml, 1350 Ml)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 70.4,
+            "quality": 80.98,
+            "final": 41.638
+          },
+          "rank": 5
+        },
+        {
+          "product_id": "d3d8c53c-99d4-4b11-b723-bd204a1953c7",
+          "name": "Fresh Up Engineered Wood Tv Entertainment Unit Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Walnut Brown, Diy(Do-It-Yourself))",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 79.77,
+            "final": 41.037000000000006
+          },
+          "rank": 6
+        },
+        {
+          "product_id": "afa7c2dc-fa90-4b36-95ad-57cad3f4e6f8",
+          "name": "Flipkart Smartbuy Hot Chef (530 Ml, 1000 Ml, 1900 Ml) White Pack Of 3 Thermoware Casserole Set\u00a0\u00a0(530 Ml, 1000 Ml, 1900 Ml)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 80.01,
+            "final": 40.900999999999996
+          },
+          "rank": 7
+        },
+        {
+          "product_id": "d959b1d7-bee0-4425-b731-f6d0eadcc1d9",
+          "name": "Fadman Basic Complete Part Type-12 Soldering Iron Kit | Wire Cutter | Stand | Solder Wire | Tweezer | Soldering Flux | Soldering Bit | Tester| Desoldering Pump | Magnifying Glass | Electric Tape | 2In1 Screw Driver | Soldering Iron 25 W Simple\u00a0\u00a0(Flat Tip)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 79.95,
+            "final": 40.894999999999996
+          },
+          "rank": 8
+        },
+        {
+          "product_id": "3e993652-ce24-41eb-af10-1d06b9f3188c",
+          "name": "Daily Needs Shop Chargeable 60 Led High Bright Led Light For Home 6 Hrs Lantern Emergency Light\u00a0\u00a0(Green)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 79.61,
+            "final": 40.861
+          },
+          "rank": 9
+        },
+        {
+          "product_id": "26300fd9-9a88-4e7e-9e44-fb69666917c8",
+          "name": "Ismart Service Wireless Door/Window Sensor Smart Door Lock",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 79.84,
+            "final": 40.724000000000004
+          },
+          "rank": 10
+        }
+      ],
+      "bundle": {
+        "bundle_name": "Starter Kit",
+        "estimated_cost": 13264.0,
+        "readiness_score": 100.0,
+        "selected_products": [
+          {
+            "product_id": "9b0e3625-1b04-4825-8683-08fff6da5986",
+            "name": "Furnifry Wooden Wall Mounted Tv Stand/Tv Entertainment Unit/Tv Cabinet With Utility Shelves For Set-Top Box & Decorative Objects/Set-Top Box Stand/Ideal For Up To 42\"- Accessories Included Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Black And B",
+            "price": 2969.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "b7a75e34-6cc5-41cd-8bbc-80eb963c3b46",
+            "name": "@Home By Nilkamal Walton Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Classic Walnut, Knock Down)",
+            "price": 10116.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "1e756df5-f025-4eba-8cc0-15ad42f84f99",
+            "name": "Sparrow World Microfiber 600 Gsm Bath, Face, Hand, Sport, Beach, Hair Towel",
+            "price": 179.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          }
+        ],
+        "missing_items": [],
+        "savings": 0.0,
+        "explanation": "This bundle covers the essential products required for your mission while staying within your budget."
+      },
+      "analytics": {
+        "mission_name": "I need electronics for my home",
+        "bundle_name": "Starter Kit",
+        "readiness_score": 100.0,
+        "estimated_budget": 12000.0,
+        "estimated_cost": 13264.0,
+        "budget_remaining": 0.0,
+        "essential_items_found": 3,
+        "essential_items_total": 3,
+        "confidence_score": 70.91,
+        "inventory_health": "Excellent",
+        "top_categories": [
+          "home"
+        ],
+        "shopping_strategy": [
+          "Buy top recommendation first because it is the highest priority.",
+          "Secure your top-ranked essential products before looking at accessories."
+        ]
+      },
+      "summary": "These products were carefully selected to match your mission and budget constraints. They are highly rated and currently in stock. If any of these items become unavailable, we will automatically suggest the best alternatives for you.",
+      "shopping_tips": [
+        "Always double-check product dimensions before purchasing to ensure a perfect fit.",
+        "Review the warranty policy for more expensive items.",
+        "Compare delivery timelines to ensure the products arrive exactly when you need them."
+      ]
+    }
+  },
+  {
+    "mission": "I need skincare essentials",
+    "status": "SUCCESS",
+    "time": 2.415816068649292,
+    "checks": {
+      "intent_extraction": false,
+      "mission_mapping": false,
+      "bundle": true,
+      "analytics": true,
+      "recommendations": true
+    },
+    "response": {
+      "mission": {
+        "mission": "I need skincare essentials",
+        "budget": 0.0,
+        "keywords": [],
+        "categories": [],
+        "constraints": {}
+      },
+      "recommendations": [],
+      "bundle": {},
+      "analytics": {},
+      "summary": "This mission is currently unsupported. We do not have relevant products for this request.",
+      "shopping_tips": []
+    }
+  },
+  {
+    "mission": "I need cleaning essentials",
+    "status": "SUCCESS",
+    "time": 5.802388906478882,
+    "checks": {
+      "intent_extraction": false,
+      "mission_mapping": false,
+      "bundle": true,
+      "analytics": true,
+      "recommendations": true
+    },
+    "response": {
+      "mission": {
+        "mission": "I need cleaning essentials",
+        "budget": 12000.0,
+        "keywords": [
+          "moving",
+          "apartment",
+          "clean",
+          "home",
+          "room"
+        ],
+        "categories": [
+          "home"
+        ],
+        "constraints": {}
+      },
+      "recommendations": [
+        {
+          "product_id": "9b0e3625-1b04-4825-8683-08fff6da5986",
+          "name": "Furnifry Wooden Wall Mounted Tv Stand/Tv Entertainment Unit/Tv Cabinet With Utility Shelves For Set-Top Box & Decorative Objects/Set-Top Box Stand/Ideal For Up To 42\"- Accessories Included Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Black And B",
+          "scores": {
+            "essential": 0.0,
+            "mission": 18.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 79.92,
+            "final": 43.732
+          },
+          "rank": 1
+        },
+        {
+          "product_id": "b7a75e34-6cc5-41cd-8bbc-80eb963c3b46",
+          "name": "@Home By Nilkamal Walton Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Classic Walnut, Knock Down)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 12.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 67.2,
+            "quality": 80.56,
+            "final": 42.775999999999996
+          },
+          "rank": 2
+        },
+        {
+          "product_id": "1e756df5-f025-4eba-8cc0-15ad42f84f99",
+          "name": "Sparrow World Microfiber 600 Gsm Bath, Face, Hand, Sport, Beach, Hair Towel",
+          "scores": {
+            "essential": 0.0,
+            "mission": 12.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 79.87,
+            "final": 42.547000000000004
+          },
+          "rank": 3
+        },
+        {
+          "product_id": "adb6e0b5-8361-4418-b079-c07649189237",
+          "name": "Furniselan It'S A Rough Mango Wood Collection. Solid Wood Tv Unit Mango Wood Collection. Solid Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Brown, Diy(Do-It-Yourself))",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 75.2,
+            "quality": 80.1,
+            "final": 42.03
+          },
+          "rank": 4
+        },
+        {
+          "product_id": "44603ec6-814c-48fb-9849-fbe93e1d0387",
+          "name": "Milton Pack Of 3 Serve Casserole Set\u00a0\u00a0(450 Ml, 850 Ml, 1350 Ml)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 70.4,
+            "quality": 80.98,
+            "final": 41.638
+          },
+          "rank": 5
+        },
+        {
+          "product_id": "d3d8c53c-99d4-4b11-b723-bd204a1953c7",
+          "name": "Fresh Up Engineered Wood Tv Entertainment Unit Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Walnut Brown, Diy(Do-It-Yourself))",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 65.6,
+            "quality": 79.77,
+            "final": 41.037000000000006
+          },
+          "rank": 6
+        },
+        {
+          "product_id": "afa7c2dc-fa90-4b36-95ad-57cad3f4e6f8",
+          "name": "Flipkart Smartbuy Hot Chef (530 Ml, 1000 Ml, 1900 Ml) White Pack Of 3 Thermoware Casserole Set\u00a0\u00a0(530 Ml, 1000 Ml, 1900 Ml)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 80.01,
+            "final": 40.900999999999996
+          },
+          "rank": 7
+        },
+        {
+          "product_id": "d959b1d7-bee0-4425-b731-f6d0eadcc1d9",
+          "name": "Fadman Basic Complete Part Type-12 Soldering Iron Kit | Wire Cutter | Stand | Solder Wire | Tweezer | Soldering Flux | Soldering Bit | Tester| Desoldering Pump | Magnifying Glass | Electric Tape | 2In1 Screw Driver | Soldering Iron 25 W Simple\u00a0\u00a0(Flat Tip)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 79.95,
+            "final": 40.894999999999996
+          },
+          "rank": 8
+        },
+        {
+          "product_id": "3e993652-ce24-41eb-af10-1d06b9f3188c",
+          "name": "Daily Needs Shop Chargeable 60 Led High Bright Led Light For Home 6 Hrs Lantern Emergency Light\u00a0\u00a0(Green)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 64.0,
+            "quality": 79.61,
+            "final": 40.861
+          },
+          "rank": 9
+        },
+        {
+          "product_id": "26300fd9-9a88-4e7e-9e44-fb69666917c8",
+          "name": "Ismart Service Wireless Door/Window Sensor Smart Door Lock",
+          "scores": {
+            "essential": 0.0,
+            "mission": 6.0,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 79.84,
+            "final": 40.724000000000004
+          },
+          "rank": 10
+        }
+      ],
+      "bundle": {
+        "bundle_name": "Starter Kit",
+        "estimated_cost": 13264.0,
+        "readiness_score": 100.0,
+        "selected_products": [
+          {
+            "product_id": "9b0e3625-1b04-4825-8683-08fff6da5986",
+            "name": "Furnifry Wooden Wall Mounted Tv Stand/Tv Entertainment Unit/Tv Cabinet With Utility Shelves For Set-Top Box & Decorative Objects/Set-Top Box Stand/Ideal For Up To 42\"- Accessories Included Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Black And B",
+            "price": 2969.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "b7a75e34-6cc5-41cd-8bbc-80eb963c3b46",
+            "name": "@Home By Nilkamal Walton Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Classic Walnut, Knock Down)",
+            "price": 10116.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "1e756df5-f025-4eba-8cc0-15ad42f84f99",
+            "name": "Sparrow World Microfiber 600 Gsm Bath, Face, Hand, Sport, Beach, Hair Towel",
+            "price": 179.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          }
+        ],
+        "missing_items": [],
+        "savings": 0.0,
+        "explanation": "This bundle covers the essential products required for your mission while staying within your budget."
+      },
+      "analytics": {
+        "mission_name": "I need cleaning essentials",
+        "bundle_name": "Starter Kit",
+        "readiness_score": 100.0,
+        "estimated_budget": 12000.0,
+        "estimated_cost": 13264.0,
+        "budget_remaining": 0.0,
+        "essential_items_found": 3,
+        "essential_items_total": 3,
+        "confidence_score": 70.91,
+        "inventory_health": "Excellent",
+        "top_categories": [
+          "home"
+        ],
+        "shopping_strategy": [
+          "Buy top recommendation first because it is the highest priority.",
+          "Secure your top-ranked essential products before looking at accessories."
+        ]
+      },
+      "summary": "These products were carefully selected to match your mission and budget constraints. They are highly rated and currently in stock. If any of these items become unavailable, we will automatically suggest the best alternatives for you.",
+      "shopping_tips": [
+        "Always double-check product dimensions before purchasing to ensure a perfect fit.",
+        "Review the warranty policy for more expensive items.",
+        "Compare delivery timelines to ensure the products arrive exactly when you need them."
+      ]
+    }
+  },
+  {
+    "mission": "I need a birthday gift",
+    "status": "SUCCESS",
+    "time": 5.175189733505249,
+    "checks": {
+      "intent_extraction": false,
+      "mission_mapping": false,
+      "bundle": true,
+      "analytics": true,
+      "recommendations": true
+    },
+    "response": {
+      "mission": {
+        "mission": "I need a birthday gift",
+        "budget": 12000.0,
+        "keywords": [
+          "birthday",
+          "gift",
+          "need"
+        ],
+        "categories": [
+          "other",
+          "Other"
+        ],
+        "constraints": {}
+      },
+      "recommendations": [
+        {
+          "product_id": "3dc8f83f-0c90-4e1a-9e4d-ab261d7d06b4",
+          "name": "Axe Denim After Shave Lotion\u00a0\u00a0(100 Ml)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 9.999999999999998,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 70.4,
+            "quality": 87.78,
+            "final": 43.318
+          },
+          "rank": 1
+        },
+        {
+          "product_id": "7c27e8e2-4176-49c2-929f-812d46732203",
+          "name": "Carefree Xl Sanitary Pad\u00a0\u00a0(Pack Of 10)",
+          "scores": {
+            "essential": 0.0,
+            "mission": 9.999999999999998,
+            "budget": 100.0,
+            "inventory": 100.0,
+            "rating": 62.400000000000006,
+            "quality": 87.69,
+            "final": 42.509
+          },
+          "rank": 2
+        }
+      ],
+      "bundle": {
+        "bundle_name": "Starter Kit",
+        "estimated_cost": 279.0,
+        "readiness_score": 100.0,
+        "selected_products": [
+          {
+            "product_id": "3dc8f83f-0c90-4e1a-9e4d-ab261d7d06b4",
+            "name": "Axe Denim After Shave Lotion\u00a0\u00a0(100 Ml)",
+            "price": 184.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          },
+          {
+            "product_id": "7c27e8e2-4176-49c2-929f-812d46732203",
+            "name": "Carefree Xl Sanitary Pad\u00a0\u00a0(Pack Of 10)",
+            "price": 95.0,
+            "covered_items": [
+              "top recommendation"
+            ]
+          }
+        ],
+        "missing_items": [],
+        "savings": 0.0,
+        "explanation": "This bundle covers the essential products required for your mission while staying within your budget."
+      },
+      "analytics": {
+        "mission_name": "I need a birthday gift",
+        "bundle_name": "Starter Kit",
+        "readiness_score": 100.0,
+        "estimated_budget": 12000.0,
+        "estimated_cost": 279.0,
+        "budget_remaining": 11721.0,
+        "essential_items_found": 2,
+        "essential_items_total": 2,
+        "confidence_score": 72.83,
+        "inventory_health": "Excellent",
+        "top_categories": [
+          "other",
+          "Other"
+        ],
+        "shopping_strategy": [
+          "Buy top recommendation first because it is the highest priority.",
+          "Secure your top-ranked essential products before looking at accessories."
+        ]
+      },
+      "summary": "These products were carefully selected to match your mission and budget constraints. They are highly rated and currently in stock. If any of these items become unavailable, we will automatically suggest the best alternatives for you.",
+      "shopping_tips": [
+        "Always double-check product dimensions before purchasing to ensure a perfect fit.",
+        "Review the warranty policy for more expensive items.",
+        "Compare delivery timelines to ensure the products arrive exactly when you need them."
+      ]
+    }
+  }
+]
