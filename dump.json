@@ -1,0 +1,2364 @@
+{
+  "Overview": {
+    "success": true,
+    "message": "Dashboard loaded successfully.",
+    "data": {
+      "total_products": 2000,
+      "total_categories": 24,
+      "total_brands": 1050,
+      "total_missions": 35,
+      "average_rating": 4.31,
+      "average_quality_score": 89.14,
+      "inventory_health": {
+        "in_stock": 1625,
+        "low_stock": 288,
+        "out_of_stock": 87
+      },
+      "top_categories": [
+        {
+          "category": "Gaming",
+          "product_count": 100
+        },
+        {
+          "category": "Kitchen",
+          "product_count": 100
+        },
+        {
+          "category": "Photography",
+          "product_count": 100
+        },
+        {
+          "category": "Automotive",
+          "product_count": 100
+        },
+        {
+          "category": "Storage",
+          "product_count": 100
+        }
+      ],
+      "top_brands": [
+        {
+          "brand": "Hsatlastradefashion",
+          "product_count": 37
+        },
+        {
+          "brand": "Peter",
+          "product_count": 27
+        },
+        {
+          "brand": "Fastest Dth Connection",
+          "product_count": 24
+        },
+        {
+          "brand": "Sandisk",
+          "product_count": 22
+        },
+        {
+          "brand": "Tp-Link",
+          "product_count": 20
+        }
+      ],
+      "graph_nodes": 0,
+      "graph_relationships": 0
+    },
+    "metadata": {
+      "execution_time_ms": 3968.36,
+      "postgres_query_time_ms": 3850.19,
+      "neo4j_query_time_ms": 118.18
+    }
+  },
+  "Inventory": {
+    "success": true,
+    "message": "Inventory details fetched successfully.",
+    "data": {
+      "total_inventory": 372564,
+      "in_stock": 1625,
+      "low_stock": 288,
+      "out_of_stock": 87,
+      "inventory_by_category": [
+        {
+          "category": "Kitchen",
+          "stock_count": 21319,
+          "product_count": 100
+        },
+        {
+          "category": "Accessories",
+          "stock_count": 20778,
+          "product_count": 100
+        },
+        {
+          "category": "Storage",
+          "stock_count": 20291,
+          "product_count": 100
+        },
+        {
+          "category": "Cleaning",
+          "stock_count": 20144,
+          "product_count": 100
+        },
+        {
+          "category": "Audio",
+          "stock_count": 19904,
+          "product_count": 100
+        },
+        {
+          "category": "Baby Care",
+          "stock_count": 19577,
+          "product_count": 100
+        },
+        {
+          "category": "Automotive",
+          "stock_count": 19339,
+          "product_count": 100
+        },
+        {
+          "category": "Pet Care",
+          "stock_count": 18941,
+          "product_count": 100
+        },
+        {
+          "category": "Gaming",
+          "stock_count": 18924,
+          "product_count": 100
+        },
+        {
+          "category": "Computers",
+          "stock_count": 18699,
+          "product_count": 100
+        },
+        {
+          "category": "Bedroom",
+          "stock_count": 18257,
+          "product_count": 100
+        },
+        {
+          "category": "Health",
+          "stock_count": 18242,
+          "product_count": 100
+        },
+        {
+          "category": "Groceries",
+          "stock_count": 17993,
+          "product_count": 100
+        },
+        {
+          "category": "Furniture",
+          "stock_count": 17954,
+          "product_count": 100
+        },
+        {
+          "category": "Personal Care",
+          "stock_count": 16358,
+          "product_count": 100
+        },
+        {
+          "category": "Office",
+          "stock_count": 16259,
+          "product_count": 100
+        },
+        {
+          "category": "Photography",
+          "stock_count": 15945,
+          "product_count": 100
+        },
+        {
+          "category": "Fitness",
+          "stock_count": 15438,
+          "product_count": 100
+        },
+        {
+          "category": "Camping",
+          "stock_count": 11593,
+          "product_count": 50
+        },
+        {
+          "category": "Travel",
+          "stock_count": 9887,
+          "product_count": 50
+        },
+        {
+          "category": "Outdoor",
+          "stock_count": 8567,
+          "product_count": 50
+        },
+        {
+          "category": "Networking",
+          "stock_count": 8155,
+          "product_count": 50
+        }
+      ],
+      "inventory_by_brand": [
+        {
+          "brand": "Hsatlastradefashion",
+          "stock_count": 8153
+        },
+        {
+          "brand": "Peter",
+          "stock_count": 4476
+        },
+        {
+          "brand": "Fastest Dth Connection",
+          "stock_count": 3898
+        },
+        {
+          "brand": "Sandisk",
+          "stock_count": 3794
+        },
+        {
+          "brand": "Samtroh",
+          "stock_count": 2868
+        },
+        {
+          "brand": "Bangalorerefinery",
+          "stock_count": 2800
+        },
+        {
+          "brand": "Asianshoe",
+          "stock_count": 2752
+        },
+        {
+          "brand": "Tp-Link",
+          "stock_count": 2738
+        },
+        {
+          "brand": "Sony",
+          "stock_count": 2382
+        },
+        {
+          "brand": "Corseca",
+          "stock_count": 2312
+        }
+      ]
+    },
+    "metadata": {
+      "execution_time_ms": 2867.14,
+      "postgres_query_time_ms": 2867.14
+    }
+  },
+  "Analytics": {
+    "success": true,
+    "message": "Business analytics loaded successfully.",
+    "data": {
+      "products_per_category": [
+        {
+          "category": "Kitchen",
+          "product_count": 100
+        },
+        {
+          "category": "Gaming",
+          "product_count": 100
+        },
+        {
+          "category": "Health",
+          "product_count": 100
+        },
+        {
+          "category": "Computers",
+          "product_count": 100
+        },
+        {
+          "category": "Baby Care",
+          "product_count": 100
+        },
+        {
+          "category": "Cleaning",
+          "product_count": 100
+        },
+        {
+          "category": "Photography",
+          "product_count": 100
+        },
+        {
+          "category": "Automotive",
+          "product_count": 100
+        },
+        {
+          "category": "Storage",
+          "product_count": 100
+        },
+        {
+          "category": "Bedroom",
+          "product_count": 100
+        },
+        {
+          "category": "Audio",
+          "product_count": 100
+        },
+        {
+          "category": "Accessories",
+          "product_count": 100
+        },
+        {
+          "category": "Fitness",
+          "product_count": 100
+        },
+        {
+          "category": "Office",
+          "product_count": 100
+        },
+        {
+          "category": "Personal Care",
+          "product_count": 100
+        },
+        {
+          "category": "Furniture",
+          "product_count": 100
+        },
+        {
+          "category": "Pet Care",
+          "product_count": 100
+        },
+        {
+          "category": "Groceries",
+          "product_count": 100
+        },
+        {
+          "category": "Networking",
+          "product_count": 50
+        },
+        {
+          "category": "Camping",
+          "product_count": 50
+        },
+        {
+          "category": "Travel",
+          "product_count": 50
+        },
+        {
+          "category": "Outdoor",
+          "product_count": 50
+        }
+      ],
+      "inventory_distribution": [
+        {
+          "status": "IN_STOCK",
+          "count": 1625,
+          "total_stock": 370985
+        },
+        {
+          "status": "LOW_STOCK",
+          "count": 288,
+          "total_stock": 1579
+        },
+        {
+          "status": "OUT_OF_STOCK",
+          "count": 87,
+          "total_stock": 0
+        }
+      ],
+      "top_brands": [
+        {
+          "brand": "Hsatlastradefashion",
+          "product_count": 37,
+          "avg_rating": 4.34,
+          "total_reviews": 16363
+        },
+        {
+          "brand": "Peter",
+          "product_count": 27,
+          "avg_rating": 4.1,
+          "total_reviews": 11985
+        },
+        {
+          "brand": "Sandisk",
+          "product_count": 22,
+          "avg_rating": 4.3,
+          "total_reviews": 9248
+        },
+        {
+          "brand": "Fastest Dth Connection",
+          "product_count": 24,
+          "avg_rating": 3.99,
+          "total_reviews": 9145
+        },
+        {
+          "brand": "Tp-Link",
+          "product_count": 20,
+          "avg_rating": 4.33,
+          "total_reviews": 8622
+        },
+        {
+          "brand": "Asianshoe",
+          "product_count": 19,
+          "avg_rating": 4.1,
+          "total_reviews": 7031
+        },
+        {
+          "brand": "Sony",
+          "product_count": 12,
+          "avg_rating": 4.67,
+          "total_reviews": 6060
+        },
+        {
+          "brand": "Wizrob Fashion",
+          "product_count": 12,
+          "avg_rating": 4.43,
+          "total_reviews": 6018
+        },
+        {
+          "brand": "Mmtcpamp",
+          "product_count": 12,
+          "avg_rating": 4.69,
+          "total_reviews": 5509
+        },
+        {
+          "brand": "Jdpnovelty",
+          "product_count": 11,
+          "avg_rating": 3.6,
+          "total_reviews": 5090
+        }
+      ],
+      "top_categories": [
+        {
+          "category": "Gaming",
+          "product_count": 100,
+          "avg_price": 21790.65
+        },
+        {
+          "category": "Kitchen",
+          "product_count": 100,
+          "avg_price": 516.81
+        },
+        {
+          "category": "Photography",
+          "product_count": 100,
+          "avg_price": 22769.91
+        },
+        {
+          "category": "Automotive",
+          "product_count": 100,
+          "avg_price": 965.06
+        },
+        {
+          "category": "Storage",
+          "product_count": 100,
+          "avg_price": 1258.66
+        },
+        {
+          "category": "Bedroom",
+          "product_count": 100,
+          "avg_price": 2852.02
+        },
+        {
+          "category": "Audio",
+          "product_count": 100,
+          "avg_price": 1286.53
+        },
+        {
+          "category": "Accessories",
+          "product_count": 100,
+          "avg_price": 12202.03
+        },
+        {
+          "category": "Fitness",
+          "product_count": 100,
+          "avg_price": 1623.76
+        },
+        {
+          "category": "Office",
+          "product_count": 100,
+          "avg_price": 541.39
+        }
+      ],
+      "average_ratings": [
+        {
+          "category": "Groceries",
+          "avg_rating": 4.75
+        },
+        {
+          "category": "Cleaning",
+          "avg_rating": 4.66
+        },
+        {
+          "category": "Personal Care",
+          "avg_rating": 4.55
+        },
+        {
+          "category": "Accessories",
+          "avg_rating": 4.51
+        },
+        {
+          "category": "Health",
+          "avg_rating": 4.48
+        },
+        {
+          "category": "Baby Care",
+          "avg_rating": 4.45
+        },
+        {
+          "category": "Travel",
+          "avg_rating": 4.39
+        },
+        {
+          "category": "Furniture",
+          "avg_rating": 4.32
+        },
+        {
+          "category": "Networking",
+          "avg_rating": 4.3
+        },
+        {
+          "category": "Office",
+          "avg_rating": 4.27
+        },
+        {
+          "category": "Photography",
+          "avg_rating": 4.27
+        },
+        {
+          "category": "Bedroom",
+          "avg_rating": 4.27
+        },
+        {
+          "category": "Fitness",
+          "avg_rating": 4.26
+        },
+        {
+          "category": "Kitchen",
+          "avg_rating": 4.18
+        },
+        {
+          "category": "Outdoor",
+          "avg_rating": 4.16
+        },
+        {
+          "category": "Automotive",
+          "avg_rating": 4.16
+        },
+        {
+          "category": "Audio",
+          "avg_rating": 4.15
+        },
+        {
+          "category": "Camping",
+          "avg_rating": 4.13
+        },
+        {
+          "category": "Storage",
+          "avg_rating": 4.12
+        },
+        {
+          "category": "Gaming",
+          "avg_rating": 4.11
+        },
+        {
+          "category": "Pet Care",
+          "avg_rating": 4.09
+        },
+        {
+          "category": "Computers",
+          "avg_rating": 4.07
+        }
+      ],
+      "average_quality": [
+        {
+          "category": "Groceries",
+          "avg_quality": 94.3
+        },
+        {
+          "category": "Accessories",
+          "avg_quality": 94.28
+        },
+        {
+          "category": "Baby Care",
+          "avg_quality": 93.38
+        },
+        {
+          "category": "Travel",
+          "avg_quality": 93.17
+        },
+        {
+          "category": "Fitness",
+          "avg_quality": 93.12
+        },
+        {
+          "category": "Kitchen",
+          "avg_quality": 92.53
+        },
+        {
+          "category": "Automotive",
+          "avg_quality": 92.21
+        },
+        {
+          "category": "Pet Care",
+          "avg_quality": 92.0
+        },
+        {
+          "category": "Computers",
+          "avg_quality": 91.13
+        },
+        {
+          "category": "Outdoor",
+          "avg_quality": 89.56
+        },
+        {
+          "category": "Storage",
+          "avg_quality": 89.19
+        },
+        {
+          "category": "Audio",
+          "avg_quality": 88.94
+        },
+        {
+          "category": "Furniture",
+          "avg_quality": 87.75
+        },
+        {
+          "category": "Camping",
+          "avg_quality": 87.7
+        },
+        {
+          "category": "Personal Care",
+          "avg_quality": 87.35
+        },
+        {
+          "category": "Office",
+          "avg_quality": 86.66
+        },
+        {
+          "category": "Cleaning",
+          "avg_quality": 85.85
+        },
+        {
+          "category": "Networking",
+          "avg_quality": 84.61
+        },
+        {
+          "category": "Gaming",
+          "avg_quality": 84.4
+        },
+        {
+          "category": "Health",
+          "avg_quality": 84.12
+        },
+        {
+          "category": "Photography",
+          "avg_quality": 84.08
+        },
+        {
+          "category": "Bedroom",
+          "avg_quality": 84.0
+        }
+      ],
+      "mission_distribution": [
+        {
+          "mission_name": "Hostel Setup",
+          "category_count": 5,
+          "avg_budget": 2533.0
+        },
+        {
+          "mission_name": "New Home Setup",
+          "category_count": 5,
+          "avg_budget": 2305.0
+        },
+        {
+          "mission_name": "Gym Setup",
+          "category_count": 4,
+          "avg_budget": 16923.0
+        },
+        {
+          "mission_name": "Baby Essentials",
+          "category_count": 4,
+          "avg_budget": 1451.0
+        },
+        {
+          "mission_name": "Gaming Setup",
+          "category_count": 4,
+          "avg_budget": 32724.0
+        },
+        {
+          "mission_name": "Movie Night",
+          "category_count": 4,
+          "avg_budget": 4995.0
+        },
+        {
+          "mission_name": "College Starter Kit",
+          "category_count": 4,
+          "avg_budget": 2382.0
+        },
+        {
+          "mission_name": "Birthday Party",
+          "category_count": 4,
+          "avg_budget": 22133.0
+        },
+        {
+          "mission_name": "Festival Shopping",
+          "category_count": 4,
+          "avg_budget": 2540.0
+        },
+        {
+          "mission_name": "Travel Essentials",
+          "category_count": 4,
+          "avg_budget": 7053.0
+        },
+        {
+          "mission_name": "Road Trip",
+          "category_count": 4,
+          "avg_budget": 3137.0
+        },
+        {
+          "mission_name": "Kitchen Setup",
+          "category_count": 4,
+          "avg_budget": 1624.0
+        },
+        {
+          "mission_name": "Weekend Camping",
+          "category_count": 4,
+          "avg_budget": 12205.0
+        },
+        {
+          "mission_name": "Office Setup",
+          "category_count": 4,
+          "avg_budget": 10053.0
+        },
+        {
+          "mission_name": "Emergency Kit",
+          "category_count": 4,
+          "avg_budget": 3515.0
+        },
+        {
+          "mission_name": "Work From Home",
+          "category_count": 4,
+          "avg_budget": 25780.0
+        },
+        {
+          "mission_name": "Coffee Corner",
+          "category_count": 3,
+          "avg_budget": 3110.0
+        },
+        {
+          "mission_name": "Backyard Gardening",
+          "category_count": 3,
+          "avg_budget": 1029.0
+        },
+        {
+          "mission_name": "Gamer Bedroom",
+          "category_count": 3,
+          "avg_budget": 761.0
+        },
+        {
+          "mission_name": "Daily Essentials",
+          "category_count": 3,
+          "avg_budget": 1816.0
+        },
+        {
+          "mission_name": "Audio Upgrade",
+          "category_count": 3,
+          "avg_budget": 11857.0
+        },
+        {
+          "mission_name": "Car Care Kit",
+          "category_count": 3,
+          "avg_budget": 903.0
+        },
+        {
+          "mission_name": "Photography Kit",
+          "category_count": 3,
+          "avg_budget": 164927.0
+        },
+        {
+          "mission_name": "PC Upgrade",
+          "category_count": 3,
+          "avg_budget": 17729.0
+        },
+        {
+          "mission_name": "Outdoor BBQ",
+          "category_count": 3,
+          "avg_budget": 1716.0
+        },
+        {
+          "mission_name": "Dog Starter Pack",
+          "category_count": 3,
+          "avg_budget": 1914.0
+        },
+        {
+          "mission_name": "Smart Home",
+          "category_count": 3,
+          "avg_budget": 111860.0
+        },
+        {
+          "mission_name": "Cat Starter Pack",
+          "category_count": 3,
+          "avg_budget": 4120.0
+        },
+        {
+          "mission_name": "Newborn Welcome Kit",
+          "category_count": 3,
+          "avg_budget": 2346.0
+        },
+        {
+          "mission_name": "Beauty Routine",
+          "category_count": 3,
+          "avg_budget": 2513.0
+        },
+        {
+          "mission_name": "Home Library",
+          "category_count": 3,
+          "avg_budget": 6807.0
+        },
+        {
+          "mission_name": "Cleaning Supplies",
+          "category_count": 3,
+          "avg_budget": 613.0
+        },
+        {
+          "mission_name": "Student Dorm Desk",
+          "category_count": 3,
+          "avg_budget": 77269.0
+        },
+        {
+          "mission_name": "First Aid Box",
+          "category_count": 3,
+          "avg_budget": 1530.0
+        },
+        {
+          "mission_name": "Pet Starter Kit",
+          "category_count": 3,
+          "avg_budget": 1850.0
+        }
+      ]
+    },
+    "metadata": {
+      "execution_time_ms": 6492.01,
+      "postgres_query_time_ms": 6492.01,
+      "neo4j_query_time_ms": 0.0
+    }
+  },
+  "Products": {
+    "success": true,
+    "message": "Products catalog fetched successfully.",
+    "data": [
+      {
+        "id": "2e75ad94-5f04-5c54-b490-42ab7fb852a8",
+        "name": "CRADIAC CHARLIE 27.5 T Mountain/Hardtail Cycle (21 Gear, Red, Black)",
+        "brand": "Cradiac",
+        "price": 16419.0,
+        "rating": 4.8,
+        "review_count": 701,
+        "quality_score": 99.4,
+        "image_url": "https://rukminim1.flixcart.com/image/612/612/xif0q/cycle/0/w/8/alpha-charlie-27-5-17-5-cradiac-20-21-gear-original-imagjygjanswhshw.jpeg?q=70",
+        "product_url": "https://www.flipkart.com/product/p/2e75ad94-5f04-5c54-b490-42ab7fb852a8",
+        "category": "Fitness",
+        "stock_count": 414,
+        "inventory_status": "IN_STOCK"
+      }
+    ],
+    "metadata": {
+      "page": 1,
+      "limit": 1,
+      "total_count": 2000,
+      "total_pages": 2000,
+      "execution_time_ms": 1944.02,
+      "postgres_query_time_ms": 1944.02
+    }
+  },
+  "Bundles": {
+    "success": true,
+    "message": "Bundle intelligence loaded successfully.",
+    "data": [
+      {
+        "bundle_name": "Birthday Gift Box",
+        "products": [],
+        "coverage": 0.0,
+        "readiness": 0.7,
+        "estimated_cost": 0.0
+      },
+      {
+        "bundle_name": "Dorm Starter Kit",
+        "products": [],
+        "coverage": 0.0,
+        "readiness": 0.7,
+        "estimated_cost": 0.0
+      },
+      {
+        "bundle_name": "Snack & Watch",
+        "products": [],
+        "coverage": 0.0,
+        "readiness": 0.7,
+        "estimated_cost": 0.0
+      },
+      {
+        "bundle_name": "Sunday Meal Prep",
+        "products": [],
+        "coverage": 0.0,
+        "readiness": 0.7,
+        "estimated_cost": 0.0
+      },
+      {
+        "bundle_name": "Ultimate Fitness Pack",
+        "products": [],
+        "coverage": 0.0,
+        "readiness": 0.7,
+        "estimated_cost": 0.0
+      },
+      {
+        "bundle_name": "WFH Essentials",
+        "products": [],
+        "coverage": 0.0,
+        "readiness": 0.7,
+        "estimated_cost": 0.0
+      },
+      {
+        "bundle_name": "Weekend Getaway",
+        "products": [],
+        "coverage": 0.0,
+        "readiness": 0.7,
+        "estimated_cost": 0.0
+      }
+    ],
+    "metadata": {
+      "execution_time_ms": 922.67,
+      "postgres_query_time_ms": 921.66,
+      "neo4j_query_time_ms": 0.0
+    }
+  },
+  "Missions": {
+    "success": true,
+    "message": "Missions intelligence loaded successfully.",
+    "data": [
+      {
+        "mission_id": "bbf7d539-812f-5e1f-a977-99a4fb97b347",
+        "mission_name": "Hostel Setup",
+        "raw_text": "Find products for Hostel Setup",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Hostel Setup.",
+        "budget_estimate": 2533.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.540376+00:00",
+        "supported_categories": [
+          "Bedroom",
+          "Groceries",
+          "Personal Care",
+          "Cleaning",
+          "Storage"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.67,
+        "priority": "HIGH",
+        "essential_products": [
+          "Benq 24 Inch Full Hd Led Backlit Tn Panel Height Adjustment, 3D, Swivel Adjustment, Flicker-Free Gaming Monitor (Xl2411P)\u00a0\u00a0(Response Time: 1 Ms, 144 Hz Refresh Rate)",
+          "Fitshot Flair 1.43 Super Bright Display Women'S Smartatch With Uv Sensors Smartwatch\u00a0\u00a0(Green Strap, Regular)",
+          "Mi 10000 Mah Power Bank (22.5 W, Fast Charging)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Jeteck Tripod Stand 7 Ft For Live Stream-Led Ring Light With Phone Holder Dimmable For Tik-Tok, Mx Taka Tak, Josh, Moj, Mitron, Vigo, Videos, Instagram Reels, Likee Tripod Stand Ring Flash Tripod Kit\u00a0\u00a0(Multicolor, Supports Up To 2000 G)",
+          "Kelo Suitcase Weighing Scale- 50Kg Portable Hanging Luggage Weight Machine Weighing Scale,50 Kg Weighing Scale With Big Size Electric Kata With Metal Hook, Portable Digital Luggage Scale,Portable Digital Luggage Scale With Metal Hook,Hanging Scale 50Kg Weighing Scale - With Batteries Lu/25/Kk Luggage Weighing Scale\u00a0\u00a0(Black)",
+          "Portronics Usb Type C Cable 3 A 1 M Por-656 Konnect Core\u00a0\u00a0(Compatible With Type - C, Black, One Cable)",
+          "Philips 20000 Mah Power Bank (Fast Charging)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Nikon Af-S Nikkor 50Mm F/1.8G   Lens\u00a0\u00a0(Black, 90 Mm)",
+          "Urja Smart Automation L&G A6 Smart Door Lock",
+          "Sleepx Dual Medium Soft & Hard 6 Inch King High Density (Hd) Foam Mattress\u00a0\u00a0(L X W: 72 Inch X 70 Inch)",
+          "Flipkart Smartbuy Wooden Spoon Set Kitchen Cooking Spatula Non Stick Serving Set Of 6 Brown Kitchen Tool Set\u00a0\u00a0(Brown, Spatula, Ladle, Skimmer)",
+          "Fillyrun Premium 4*1 High Protein Rich Fish Food For Wast Growth Fish 250 Kg Dry New Born, Adult, Senior, Young Fish Food",
+          "Nilkamal Travelite 1 Inch Single Cotton Mattress\u00a0\u00a0(L X W: 72 Inch X 36 Inch)",
+          "Bright Bharat Uplight Wall Lamp With Bulb"
+        ],
+        "optional_products": [
+          "Samyang 85Mm T1.5 Vdslr Mk2 For Canon  Lens\u00a0\u00a0(Black, 85 Mm)",
+          "Boat Usb Type C Cable 3 A 1.5 M Deuce Usb 330 2-In-1 Micro And With 3A Fast Charge,480Mbps\u00a0\u00a0(Compatible With Mobile, Tablet, Speaker, Power Bank, Martian Red)",
+          "Mi 3I 10000 Mah Power Bank (Fast Charging, 18W)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Boat Storm Call 1.69 Inch Hd Display With Bluetooth Calling And 550 Nits Brightness Smartwatch\u00a0\u00a0(Blue Strap, Free Size)",
+          "Portronics Usb Type C Cable 1.2 M Por-1081 Konnect L\u00a0\u00a0(Compatible With All Phones With Type C Port, Grey, One Cable)",
+          "Callmate L-1 Portable & Flexible Mini Tripod | With 360 Degree Ball Head | For Smart Phones | Compact Cameras | Gopro | Tripod\u00a0\u00a0(Black, Supports Up To 3000 G)",
+          "Dell Inspiron Core I5 11Th Gen - (8 Gb/512 Gb Ssd/Windows 11 Home/4 Gb Graphics/Nvidia Geforce Rtx 3050) G15-5511 Gaming Laptop\u00a0\u00a0(15.6 Inch, Specter Green With Speckles, 2.65 Kg, With Ms Office)",
+          "Gionee Ufit 6 Bluetooth Calling Metallic Frame Smartwatch\u00a0\u00a0(Matte Black Strap, Free Size)",
+          "Mifkrt Micro Usb Cable 1 M Vivo Charging Cable For All Vivo/ Phones And Android Phones, Only Cable,\u00a0\u00a0(Compatible With All Mobile Vivo, Oppo, Samsung, Gionee And Mi, Vivo Phones, White, One Cable)",
+          "Ambrane 20000 Mah Power Bank (22.5 W, Fast Charging)\u00a0\u00a0(Green, Lithium Polymer)",
+          "Mi 3I 20000 Mah Power Bank (Fast Charging, 18W)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Pozub Top Selling Pzbl03 Selfie Stick Tripod With Fill Light +Dustproof Bag Wireless Bluetooth Detachable Remote, 360\u00b0Rotation, Selfie Stick And Stand R1S With Flash Light And Remote Control Selfie Stick Extendable Stick Mini Tripod With Detachable Remote For Smart Selfie Phone Holder Camera Flash Brackets Best Use For Make Videos Compatible With Mobiles Video Stand In Gimbal Stabilizer, |In Mobile Holder For Hand| Stand For Online Classes Selfie Sticks & Monopods Tripod, Monopod, Monopod Kit, Tripod Ball Head, Tripod Bracket, Tripod Clamp, Tripod Kit\u00a0\u00a0(Black, Supports Up To 700 G)",
+          "Ibda Fingerprint Keyless Smart Biometric ( Pack Of 02 ) Padlocks Smart Door Lock",
+          "Rudra Creations Metal Desk Chair\u00a0\u00a0(Finish Color - Blue, Diy(Do-It-Yourself))",
+          "Sleepycat Original Ortho 3- Layered Medium Firm Memory 6 Inch King High Density (Hd) Foam Mattress\u00a0\u00a0(L X W: 78 Inch X 72 Inch)",
+          "Taiyo Gold Toyko Turtle Food 1 Kg Chicken 1 Kg Dry Adult, New Born, Young, Senior Turtle Food"
+        ]
+      },
+      {
+        "mission_id": "3c2402fc-5902-5a87-a8f8-23915e8290d1",
+        "mission_name": "New Home Setup",
+        "raw_text": "Find products for New Home Setup",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for New Home Setup.",
+        "budget_estimate": 2305.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.540376+00:00",
+        "supported_categories": [
+          "Bedroom",
+          "Kitchen",
+          "Furniture",
+          "Storage",
+          "Cleaning"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.67,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "24d30189-aec6-5424-9b24-87a7c386e2c6",
+        "mission_name": "Work From Home",
+        "raw_text": "Find products for Work From Home",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Work From Home.",
+        "budget_estimate": 25780.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.541376+00:00",
+        "supported_categories": [
+          "Computers",
+          "Accessories",
+          "Furniture",
+          "Office"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "HIGH",
+        "essential_products": [
+          "Fitshot Flair 1.43 Super Bright Display Women'S Smartatch With Uv Sensors Smartwatch\u00a0\u00a0(Green Strap, Regular)",
+          "Boat Storm Call 1.69 Inch Hd Display With Bluetooth Calling And 550 Nits Brightness Smartwatch\u00a0\u00a0(Blue Strap, Free Size)",
+          "Ambrane 20000 Mah Power Bank (22.5 W, Fast Charging)\u00a0\u00a0(Green, Lithium Polymer)",
+          "Mi 3I 20000 Mah Power Bank (Fast Charging, 18W)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Philips 20000 Mah Power Bank (Fast Charging)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Nikon Af-S Nikkor 50Mm F/1.8G   Lens\u00a0\u00a0(Black, 90 Mm)",
+          "Pozub Top Selling Pzbl03 Selfie Stick Tripod With Fill Light +Dustproof Bag Wireless Bluetooth Detachable Remote, 360\u00b0Rotation, Selfie Stick And Stand R1S With Flash Light And Remote Control Selfie Stick Extendable Stick Mini Tripod With Detachable Remote For Smart Selfie Phone Holder Camera Flash Brackets Best Use For Make Videos Compatible With Mobiles Video Stand In Gimbal Stabilizer, |In Mobile Holder For Hand| Stand For Online Classes Selfie Sticks & Monopods Tripod, Monopod, Monopod Kit, Tripod Ball Head, Tripod Bracket, Tripod Clamp, Tripod Kit\u00a0\u00a0(Black, Supports Up To 700 G)",
+          "Ibda Fingerprint Keyless Smart Biometric ( Pack Of 02 ) Padlocks Smart Door Lock",
+          "Redwud Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - White, Diy(Do-It-Yourself))",
+          "Sleepycat Original Ortho 3- Layered Medium Firm Memory 6 Inch King High Density (Hd) Foam Mattress\u00a0\u00a0(L X W: 78 Inch X 72 Inch)",
+          "Nilkamal Travelite 1 Inch Single Cotton Mattress\u00a0\u00a0(L X W: 72 Inch X 36 Inch)",
+          "Flipkart Supermart Home Essentials Toilet Paper Roll\u00a0\u00a0(Buy 1 Get 1 Free)\u00a0\u00a0(3 Ply, 200 Sheets)"
+        ],
+        "optional_products": [
+          "Benq 24 Inch Full Hd Led Backlit Tn Panel Height Adjustment, 3D, Swivel Adjustment, Flicker-Free Gaming Monitor (Xl2411P)\u00a0\u00a0(Response Time: 1 Ms, 144 Hz Refresh Rate)",
+          "Hp Laserjet M1005 Mfp Multi-Function Monochrome Laser Printer (Black Page Cost: 3 Rs.)\u00a0\u00a0(White, Black, Toner Cartridge)",
+          "Boat Usb Type C Cable 3 A 1.5 M Deuce Usb 330 2-In-1 Micro And With 3A Fast Charge,480Mbps\u00a0\u00a0(Compatible With Mobile, Tablet, Speaker, Power Bank, Martian Red)",
+          "Mi 3I 10000 Mah Power Bank (Fast Charging, 18W)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Callmate L-1 Portable & Flexible Mini Tripod | With 360 Degree Ball Head | For Smart Phones | Compact Cameras | Gopro | Tripod\u00a0\u00a0(Black, Supports Up To 3000 G)",
+          "Dell Inspiron Core I5 11Th Gen - (8 Gb/512 Gb Ssd/Windows 11 Home/4 Gb Graphics/Nvidia Geforce Rtx 3050) G15-5511 Gaming Laptop\u00a0\u00a0(15.6 Inch, Specter Green With Speckles, 2.65 Kg, With Ms Office)",
+          "Ubon 10000 Mah Power Bank (12 W, Fast Charging)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Jeteck Tripod Stand 7 Ft For Live Stream-Led Ring Light With Phone Holder Dimmable For Tik-Tok, Mx Taka Tak, Josh, Moj, Mitron, Vigo, Videos, Instagram Reels, Likee Tripod Stand Ring Flash Tripod Kit\u00a0\u00a0(Multicolor, Supports Up To 2000 G)",
+          "Kelo Suitcase Weighing Scale- 50Kg Portable Hanging Luggage Weight Machine Weighing Scale,50 Kg Weighing Scale With Big Size Electric Kata With Metal Hook, Portable Digital Luggage Scale,Portable Digital Luggage Scale With Metal Hook,Hanging Scale 50Kg Weighing Scale - With Batteries Lu/25/Kk Luggage Weighing Scale\u00a0\u00a0(Black)",
+          "Portronics Usb Type C Cable 3 A 1 M Por-656 Konnect Core\u00a0\u00a0(Compatible With Type - C, Black, One Cable)",
+          "Urja Smart Automation L&G A6 Smart Door Lock",
+          "Sleepx Dual Medium Soft & Hard 6 Inch King High Density (Hd) Foam Mattress\u00a0\u00a0(L X W: 72 Inch X 70 Inch)",
+          "Rudra Creations Metal Desk Chair\u00a0\u00a0(Finish Color - Blue, Diy(Do-It-Yourself))",
+          "Flipkart Smartbuy Wooden Spoon Set Kitchen Cooking Spatula Non Stick Serving Set Of 6 Brown Kitchen Tool Set\u00a0\u00a0(Brown, Spatula, Ladle, Skimmer)",
+          "Bright Bharat Uplight Wall Lamp With Bulb",
+          "Dab N Klean Swachh Kichen Towel\u00a0\u00a0(Buy 1 Get 1 (Dab N Klean Kitchen Towel) Free)\u00a0\u00a0(2 Ply, 90 Sheets)",
+          "Flipkart Supermart Home Essentials 1 Ply White Napkins\u00a0\u00a0(Buy 1 Get 1 Free)\u00a0\u00a0(100 Sheets)",
+          "Dab N Klean Toilet Paper Roll\u00a0\u00a0(Buy 1 Get 1 (Dab N Klean Toilet Rolls) Free)\u00a0\u00a0(3 Ply, 300 Sheets)",
+          "Flipkart Supermart Kitchen Essentials Kitchen Towel\u00a0\u00a0(Buy 1 Get 1 Free)\u00a0\u00a0(2 Ply, 60 Sheets)"
+        ]
+      },
+      {
+        "mission_id": "986c1576-2491-5842-85f5-307b0afc25d0",
+        "mission_name": "Gaming Setup",
+        "raw_text": "Find products for Gaming Setup",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Gaming Setup.",
+        "budget_estimate": 32724.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.541376+00:00",
+        "supported_categories": [
+          "Gaming",
+          "Accessories",
+          "Audio",
+          "Furniture"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "4c0ccf0e-3069-5528-b7fb-85c4188c6c4c",
+        "mission_name": "Travel Essentials",
+        "raw_text": "Find products for Travel Essentials",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Travel Essentials.",
+        "budget_estimate": 7053.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.541376+00:00",
+        "supported_categories": [
+          "Travel",
+          "Personal Care",
+          "Health",
+          "Accessories"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "HIGH",
+        "essential_products": [
+          "Everyuth Naturals Brightening Lemon And Cherry Face Wash\u00a0\u00a0(150 G)",
+          "Indulekha Bhringa Hair Oil\u00a0\u00a0(100 Ml)",
+          "Bella Vita Organic Impact Eau De Cologne Perfume For Man With Notes Of Orange,Nutmeg,Woody Cedar Eau De Toilette  -  100 Ml\u00a0\u00a0(For Men)",
+          "Spruce Shave Club Perfume Set For Men (Pack Of 4) | Long Lasting Perfume For Men-Best Gift For Men Eau De Parfum  -  32 Ml\u00a0\u00a0(For Men)",
+          "Skinn By Titan Raw - Single Pack Eau De Parfum  -  20 Ml\u00a0\u00a0(For Men)",
+          "Dumpfit Men, Women, Unisex Shapewear",
+          "Nike 5Th Element Deodorant Spray - For Women\u00a0\u00a0(200 Ml)",
+          "Pantene Lively Clean Shampoo\u00a0\u00a0(650 Ml)",
+          "Set Wet Chill Avatar Deodorant Spray - For Men\u00a0\u00a0(150 Ml)",
+          "Park Avenue Cool Blue Soap\u00a0\u00a0(6 X 125 G)",
+          "Set Wet Studio X Impact Perfume - 49 Ml\u00a0\u00a0(For Men)",
+          "Tresemme Climate Protection Shampoo\u00a0\u00a0(580 Ml)",
+          "Himalaya Khus Khus Baby Powder\u00a0\u00a0(100 G)",
+          "L'Oreal Paris Excellence Cream Hair Color\u00a0\u00a0(Deep Plum 416)",
+          "Horlicks Chocolate Delight Flavor\u00a0\u00a0(200G Horlicks Chocolate Delight Jar Free)\u00a0\u00a0(1 Kg)",
+          "Rasna Native Haat Honey Vita Chocolate Flavour\u00a0\u00a0(500 G)",
+          "Maiyas Instant Mix Badam Milk\u00a0\u00a0(500 G)",
+          "Head & Shoulders Anti-Hairfall Shampoo\u00a0\u00a0(180 Ml)"
+        ],
+        "optional_products": [
+          "Himalaya Fairness Kesar Face Wash\u00a0\u00a0(150 Ml)",
+          "Beardo Whisky Smoke Edp 100 Ml Eau De Parfum  -  100 Ml\u00a0\u00a0(For Men)",
+          "Perfumers Club Complete Fragrance Gift Set For Men | 7X8Ml Eau De Parfum | Refill For Lightr| Eau De Parfum  -  56 Ml\u00a0\u00a0(For Men)",
+          "Philips Mg3721/77 Pack Of 1 Grooming Kit 60 Min  Runtime 7 Length Settings\u00a0\u00a0(Black)",
+          "Nova Ng 1153 Digital Usb Trimmer 160 Mins  Runtime 20 Length Settings\u00a0\u00a0(Black)",
+          "Dabur Gulabari Premium Rose Water Women\u00a0\u00a0(250 Ml)",
+          "Accessoreez Kemei Km-203B Professional Electric Hair Clipper Trimmer Shaver Razor Hair Scissors Hair Cutting Quiet Used For Man And Baby Grooming Kit 60 Min  Runtime 4 Length Settings\u00a0\u00a0(White)",
+          "Avaeta Etnic Wear Embellished & Embroideried Floral Print Sherwani",
+          "Celwark Flawless Hair Trimmer For Hair Removing Professionally Beauty Touch Grooming Kit 40 Min  Runtime 6 Length Settings\u00a0\u00a0(Multicolor)",
+          "Dove Hair Fall Rescue Conditioner\u00a0\u00a0(180 Ml)",
+          "Set Wet Studio X Brightening Face Wash\u00a0\u00a0(100 Ml)",
+          "Clinic Plus Strong & Long Health Shampoo\u00a0\u00a0(340 Ml)",
+          "Tresemme Smooth & Shine Shampoo\u00a0\u00a0(185 Ml)",
+          "Set Wet Funky Avatar Perfume Body Spray - For Men\u00a0\u00a0(120 Ml)",
+          "Complan Creamy Classic\u00a0\u00a0(500 G)",
+          "Nestle Nangrow Creamy Vanilla Flavour\u00a0\u00a0(400 G)",
+          "Pediasure Vanilla Delight Health Drink\u00a0\u00a0(Rs 70 Savings Pack)\u00a0\u00a0(750 G)",
+          "Aachi Badam Drink Mix\u00a0\u00a0(Buy 1 Get 1(200G Each) Free)\u00a0\u00a0(200 G)",
+          "Boost Health, Energy & Sports Nutrition Drink\u00a0\u00a0(750 G)",
+          "Colgate Kids Barbie Toothpaste\u00a0\u00a0(2 Minute Timer Free)\u00a0\u00a0(80 G)",
+          "Meemee Fluoride-Free Strawberry Flavor Toothpaste\u00a0\u00a0(140 G, Pack Of 2)",
+          "Colgate Kids Spiderman Toothpaste\u00a0\u00a0(80 G)",
+          "Pepsodent Expert Protection Whitening Toothpaste\u00a0\u00a0(140 G)",
+          "Closeup Red Hot Mouthwash - Clove Oil\u00a0\u00a0(250 Ml)",
+          "Dove Gentle Exfoliating Nourishing Body Wash\u00a0\u00a0(190 Ml)",
+          "Ponds Age Miracle Wrinkle Corrector Day Cream Spf 18 Pa++\u00a0\u00a0(10 G)",
+          "Vaseline Healthy White Complete 10 Body Lotion\u00a0\u00a0(400 Ml)",
+          "Johnson'S Milk Plus Rice Cream\u00a0\u00a0(100 G)"
+        ]
+      },
+      {
+        "mission_id": "ab685a9d-a8fa-5906-85a0-69262b3bf88f",
+        "mission_name": "Baby Essentials",
+        "raw_text": "Find products for Baby Essentials",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Baby Essentials.",
+        "budget_estimate": 1451.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.541376+00:00",
+        "supported_categories": [
+          "Baby Care",
+          "Groceries",
+          "Personal Care",
+          "Bedroom"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "c7aaf7a4-61da-5456-9d09-77d3abc4d291",
+        "mission_name": "Pet Starter Kit",
+        "raw_text": "Find products for Pet Starter Kit",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Pet Starter Kit.",
+        "budget_estimate": 1850.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.542374+00:00",
+        "supported_categories": [
+          "Pet Care",
+          "Groceries",
+          "Cleaning"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "7a69f0a1-89cf-5101-a0a6-37ea133c3ef6",
+        "mission_name": "Photography Kit",
+        "raw_text": "Find products for Photography Kit",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Photography Kit.",
+        "budget_estimate": 164927.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.542374+00:00",
+        "supported_categories": [
+          "Photography",
+          "Accessories",
+          "Storage"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "36f5e914-96a7-5789-9be7-3ea13cf61d1b",
+        "mission_name": "Kitchen Setup",
+        "raw_text": "Find products for Kitchen Setup",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Kitchen Setup.",
+        "budget_estimate": 1624.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.542374+00:00",
+        "supported_categories": [
+          "Kitchen",
+          "Storage",
+          "Cleaning",
+          "Groceries"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "b3421d32-50ce-50e9-8e4f-fe309fed5b82",
+        "mission_name": "Office Setup",
+        "raw_text": "Find products for Office Setup",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Office Setup.",
+        "budget_estimate": 10053.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.543391+00:00",
+        "supported_categories": [
+          "Office",
+          "Computers",
+          "Furniture",
+          "Accessories"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "f2408d29-d059-5f14-8d7d-1806a860a9b1",
+        "mission_name": "Cleaning Supplies",
+        "raw_text": "Find products for Cleaning Supplies",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Cleaning Supplies.",
+        "budget_estimate": 613.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.543391+00:00",
+        "supported_categories": [
+          "Cleaning",
+          "Health",
+          "Groceries"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "a9271378-43e5-5d1c-b18b-87e2527beab8",
+        "mission_name": "Festival Shopping",
+        "raw_text": "Find products for Festival Shopping",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Festival Shopping.",
+        "budget_estimate": 2540.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.543391+00:00",
+        "supported_categories": [
+          "Groceries",
+          "Personal Care",
+          "Furniture",
+          "Accessories"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "dee445b0-f156-53c7-a7a6-addb2b2637c0",
+        "mission_name": "Birthday Party",
+        "raw_text": "Find products for Birthday Party",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Birthday Party.",
+        "budget_estimate": 22133.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.543391+00:00",
+        "supported_categories": [
+          "Groceries",
+          "Gaming",
+          "Accessories",
+          "Audio"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "acf6a9f8-b6f1-5392-8c5b-39a0ddce85ca",
+        "mission_name": "Movie Night",
+        "raw_text": "Find products for Movie Night",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Movie Night.",
+        "budget_estimate": 4995.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.544388+00:00",
+        "supported_categories": [
+          "Groceries",
+          "Audio",
+          "Furniture",
+          "Accessories"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "HIGH",
+        "essential_products": [
+          "Hp Laserjet M1005 Mfp Multi-Function Monochrome Laser Printer (Black Page Cost: 3 Rs.)\u00a0\u00a0(White, Black, Toner Cartridge)",
+          "Fitshot Flair 1.43 Super Bright Display Women'S Smartatch With Uv Sensors Smartwatch\u00a0\u00a0(Green Strap, Regular)",
+          "Boat Usb Type C Cable 3 A 1.5 M Deuce Usb 330 2-In-1 Micro And With 3A Fast Charge,480Mbps\u00a0\u00a0(Compatible With Mobile, Tablet, Speaker, Power Bank, Martian Red)",
+          "Mi 3I 10000 Mah Power Bank (Fast Charging, 18W)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Boat Storm Call 1.69 Inch Hd Display With Bluetooth Calling And 550 Nits Brightness Smartwatch\u00a0\u00a0(Blue Strap, Free Size)",
+          "Mi 10000 Mah Power Bank (22.5 W, Fast Charging)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Boat Micro Usb Cable 2.4 A 1.5 M Micro Usb 500 Black 1.5M\u00a0\u00a0(Compatible With All Micro Usb Supported Devices, Black, One Cable)",
+          "Gionee Ufit 6 Bluetooth Calling Metallic Frame Smartwatch\u00a0\u00a0(Matte Black Strap, Free Size)",
+          "Jeteck Tripod Stand 7 Ft For Live Stream-Led Ring Light With Phone Holder Dimmable For Tik-Tok, Mx Taka Tak, Josh, Moj, Mitron, Vigo, Videos, Instagram Reels, Likee Tripod Stand Ring Flash Tripod Kit\u00a0\u00a0(Multicolor, Supports Up To 2000 G)",
+          "Philips 20000 Mah Power Bank (Fast Charging)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Vagalleryking Pendant Wall Lamp Without Bulb\u00a0\u00a0(Pack Of 2)",
+          "Redwud Engineered Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - White, Diy(Do-It-Yourself))",
+          "Sleepycat Original Ortho 3- Layered Medium Firm Memory 6 Inch King High Density (Hd) Foam Mattress\u00a0\u00a0(L X W: 78 Inch X 72 Inch)",
+          "Pedigree Puppy Milk, Chicken 3 Kg Dry Dog Food",
+          "Kohinoor Amritsari Tandoori Chicken Masala\u00a0\u00a0(15 G)",
+          "Nestle Munch Nuts Bars\u00a0\u00a0(10% Extra In Pack)\u00a0\u00a0(264 G)",
+          "Milkybar Moosha Wheat Cocoa Crispies- 45G Bars\u00a0\u00a0(45 G)",
+          "Orbit Sugar Free Spearmint Chewing Gum\u00a0\u00a0(22 G)",
+          "Nestle Cerelac Rice Cereal\u00a0\u00a0(300 G, 6+ Months)"
+        ],
+        "optional_products": [
+          "Samyang 85Mm T1.5 Vdslr Mk2 For Canon  Lens\u00a0\u00a0(Black, 85 Mm)",
+          "Vyog 10Kg Counter Weight Machine With Stainless Steel Top For Shop, Home Weighing Scale\u00a0\u00a0(Blue)",
+          "Stripling Best Price Universal Wired Handheld Photography Video Recording Youtube Caputure Tripod, Tripod Kit, Monopod Kit\u00a0\u00a0(Black, Supports Up To 600 G)",
+          "Portronics Usb Type C Cable 3 A 1 M Por-656 Konnect Core\u00a0\u00a0(Compatible With Type - C, Black, One Cable)",
+          "Mi 3I 20000 Mah Power Bank (Fast Charging, 18W)\u00a0\u00a0(Black, Lithium Polymer)",
+          "Nikon Af-S Nikkor 50Mm F/1.8G   Lens\u00a0\u00a0(Black, 90 Mm)",
+          "Ibda Fingerprint Keyless Smart Biometric ( Pack Of 02 ) Padlocks Smart Door Lock",
+          "Krishna Art Sheesham Wood Standard Tv Entertainment Unit Multipurpose Storage Cabinet Solid Wood Tv Entertainment Unit\u00a0\u00a0(Finish Color - Honey, Diy(Do-It-Yourself))",
+          "Sleepx Dual Medium Soft & Hard 6 Inch King High Density (Hd) Foam Mattress\u00a0\u00a0(L X W: 72 Inch X 70 Inch)",
+          "4Square 4S Advance Security Lock Touch Security Touch Siren Alarm Lock Safety Lock Smart Door Lock",
+          "Rudra Creations Metal Desk Chair\u00a0\u00a0(Finish Color - Blue, Diy(Do-It-Yourself))",
+          "Limetro Steel Pack Of 50 Stainless Steel Heavy Quality Made In India Mirror Finish Set Of 50 (6 Dinner Plates, 6 Big, 6 Small Halva Plates, 6 Big, 6 Small Bowl/Wati, 6 Glasses, 6 Spoons, 6 Forks, 2 Serving Spoons) Dinner Set\u00a0\u00a0(Steel)",
+          "Fillyrun Premium 4*1 High Protein Rich Fish Food For Wast Growth Fish 250 Kg Dry New Born, Adult, Senior, Young Fish Food",
+          "Nilkamal Travelite 1 Inch Single Cotton Mattress\u00a0\u00a0(L X W: 72 Inch X 36 Inch)",
+          "Taiyo Gold Toyko Turtle Food 1 Kg Chicken 1 Kg Dry Adult, New Born, Young, Senior Turtle Food",
+          "Bright Bharat Uplight Wall Lamp With Bulb",
+          "Flipkart Supermart Select Turmeric (Haldi Sticks)\u00a0\u00a0(100 G)",
+          "Pedigree Gravy Chicken Chunks For Puppy Chicken 1.2 Kg Wet Dog Food\u00a0\u00a0(Pack Of 15)",
+          "Galaxy Smooth Milk Bars\u00a0\u00a0(36 G)",
+          "Pedigree Senior Rice, Chicken 3 Kg Dry Dog Food",
+          "Nestle Nan Excella Pro Infant Formula Powder (Stage 1)\u00a0\u00a0(400 G, Upto 6 Months)",
+          "Nestle Cerelac Wheat Apple Carrot Cereal\u00a0\u00a0(300 G, 6+ Months)",
+          "Whiskas Adult (+1 Year) Fish Cat Treat\u00a0\u00a0(480 G)"
+        ]
+      },
+      {
+        "mission_id": "22926d1a-8312-59ba-98eb-19b6b185f129",
+        "mission_name": "Emergency Kit",
+        "raw_text": "Find products for Emergency Kit",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Emergency Kit.",
+        "budget_estimate": 3515.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.544388+00:00",
+        "supported_categories": [
+          "Health",
+          "Camping",
+          "Groceries",
+          "Accessories"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "cd2e917d-e2b9-5c3c-9547-8b6eefea364e",
+        "mission_name": "Gym Setup",
+        "raw_text": "Find products for Gym Setup",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Gym Setup.",
+        "budget_estimate": 16923.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.544388+00:00",
+        "supported_categories": [
+          "Fitness",
+          "Accessories",
+          "Audio",
+          "Personal Care"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "91d55953-4918-5bb1-aab8-46bea3c349e2",
+        "mission_name": "College Starter Kit",
+        "raw_text": "Find products for College Starter Kit",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for College Starter Kit.",
+        "budget_estimate": 2382.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.544388+00:00",
+        "supported_categories": [
+          "Office",
+          "Computers",
+          "Travel",
+          "Accessories"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "cb9a9732-6737-51e6-8a9d-6003d967ce5d",
+        "mission_name": "Road Trip",
+        "raw_text": "Find products for Road Trip",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Road Trip.",
+        "budget_estimate": 3137.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.545387+00:00",
+        "supported_categories": [
+          "Automotive",
+          "Travel",
+          "Groceries",
+          "Accessories"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "a6404f8a-a93b-5baa-9366-e5e8db97d704",
+        "mission_name": "Daily Essentials",
+        "raw_text": "Find products for Daily Essentials",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Daily Essentials.",
+        "budget_estimate": 1816.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.545387+00:00",
+        "supported_categories": [
+          "Groceries",
+          "Personal Care",
+          "Cleaning"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "9cfba6db-8dbc-56ef-b22d-36b4af252d49",
+        "mission_name": "Outdoor BBQ",
+        "raw_text": "Find products for Outdoor BBQ",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Outdoor BBQ.",
+        "budget_estimate": 1716.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.545387+00:00",
+        "supported_categories": [
+          "Outdoor",
+          "Kitchen",
+          "Groceries"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "2173d79a-270a-5401-9474-881f2d0e2cb4",
+        "mission_name": "Smart Home",
+        "raw_text": "Find products for Smart Home",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Smart Home.",
+        "budget_estimate": 111860.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.545387+00:00",
+        "supported_categories": [
+          "Networking",
+          "Accessories",
+          "Computers"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "9babb1e4-396d-5e16-91b1-c91b06e25f1f",
+        "mission_name": "Coffee Corner",
+        "raw_text": "Find products for Coffee Corner",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Coffee Corner.",
+        "budget_estimate": 3110.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.546373+00:00",
+        "supported_categories": [
+          "Kitchen",
+          "Groceries",
+          "Furniture"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "a7888e50-fe6b-580b-8908-892eb3bb67de",
+        "mission_name": "Home Library",
+        "raw_text": "Find products for Home Library",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Home Library.",
+        "budget_estimate": 6807.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.546373+00:00",
+        "supported_categories": [
+          "Furniture",
+          "Office",
+          "Accessories"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "0563c597-f61b-5e0d-a20a-023f950bd6dc",
+        "mission_name": "Backyard Gardening",
+        "raw_text": "Find products for Backyard Gardening",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Backyard Gardening.",
+        "budget_estimate": 1029.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.546373+00:00",
+        "supported_categories": [
+          "Outdoor",
+          "Groceries",
+          "Storage"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "3af35da2-3f21-52d9-8372-4c6d722f50e7",
+        "mission_name": "Weekend Camping",
+        "raw_text": "Find products for Weekend Camping",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Weekend Camping.",
+        "budget_estimate": 12205.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.547376+00:00",
+        "supported_categories": [
+          "Camping",
+          "Travel",
+          "Outdoor",
+          "Health"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.33,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "0d57b7de-c2ad-508f-9041-871d7ddc151b",
+        "mission_name": "First Aid Box",
+        "raw_text": "Find products for First Aid Box",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for First Aid Box.",
+        "budget_estimate": 1530.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.547376+00:00",
+        "supported_categories": [
+          "Health",
+          "Personal Care",
+          "Groceries"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "87cc3363-a7c8-54ee-9d0a-b3a54ab68b2b",
+        "mission_name": "Car Care Kit",
+        "raw_text": "Find products for Car Care Kit",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Car Care Kit.",
+        "budget_estimate": 903.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.547376+00:00",
+        "supported_categories": [
+          "Automotive",
+          "Cleaning",
+          "Accessories"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "db98b072-4c70-5e3c-b441-6ab6d03f8294",
+        "mission_name": "Beauty Routine",
+        "raw_text": "Find products for Beauty Routine",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Beauty Routine.",
+        "budget_estimate": 2513.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.547376+00:00",
+        "supported_categories": [
+          "Personal Care",
+          "Health",
+          "Accessories"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "ac355e5a-db10-582e-b428-90474012d327",
+        "mission_name": "Audio Upgrade",
+        "raw_text": "Find products for Audio Upgrade",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Audio Upgrade.",
+        "budget_estimate": 11857.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.548388+00:00",
+        "supported_categories": [
+          "Audio",
+          "Accessories",
+          "Gaming"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "8ae318fa-b525-551e-b052-3ea8f4b746ed",
+        "mission_name": "PC Upgrade",
+        "raw_text": "Find products for PC Upgrade",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for PC Upgrade.",
+        "budget_estimate": 17729.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.548388+00:00",
+        "supported_categories": [
+          "Computers",
+          "Accessories",
+          "Gaming"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "f0456953-476f-5f63-b1e4-0b219bad4a26",
+        "mission_name": "Cat Starter Pack",
+        "raw_text": "Find products for Cat Starter Pack",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Cat Starter Pack.",
+        "budget_estimate": 4120.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.548388+00:00",
+        "supported_categories": [
+          "Pet Care",
+          "Groceries",
+          "Cleaning"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "92fb1cb7-c59a-57b4-8146-195b906a33f0",
+        "mission_name": "Dog Starter Pack",
+        "raw_text": "Find products for Dog Starter Pack",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Dog Starter Pack.",
+        "budget_estimate": 1914.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.548388+00:00",
+        "supported_categories": [
+          "Pet Care",
+          "Groceries",
+          "Cleaning"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "86d5723e-c535-5fb0-bb87-079c0cba6035",
+        "mission_name": "Newborn Welcome Kit",
+        "raw_text": "Find products for Newborn Welcome Kit",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Newborn Welcome Kit.",
+        "budget_estimate": 2346.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.549388+00:00",
+        "supported_categories": [
+          "Baby Care",
+          "Bedroom",
+          "Personal Care"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "c4573a8d-510f-5cea-9bd7-e8509f4efe4d",
+        "mission_name": "Gamer Bedroom",
+        "raw_text": "Find products for Gamer Bedroom",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Gamer Bedroom.",
+        "budget_estimate": 761.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.549388+00:00",
+        "supported_categories": [
+          "Gaming",
+          "Bedroom",
+          "Furniture"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      },
+      {
+        "mission_id": "c4324735-0729-588c-aea1-01f95c487e32",
+        "mission_name": "Student Dorm Desk",
+        "raw_text": "Find products for Student Dorm Desk",
+        "decomposed_summary": "This lifestyle mission satisfies shopping requests for Student Dorm Desk.",
+        "budget_estimate": 77269.0,
+        "status": "COMPLETED",
+        "created_at": "2026-07-11T04:33:56.549388+00:00",
+        "supported_categories": [
+          "Office",
+          "Accessories",
+          "Furniture"
+        ],
+        "candidate_products_count": 0,
+        "coverage": 1.0,
+        "priority": "NORMAL",
+        "essential_products": [],
+        "optional_products": []
+      }
+    ],
+    "metadata": {
+      "execution_time_ms": 2048.57,
+      "postgres_query_time_ms": 1935.53,
+      "neo4j_query_time_ms": 112.53
+    }
+  },
+  "Events": {
+    "success": true,
+    "message": "Recent live events loaded successfully.",
+    "data": [
+      {
+        "event_id": "462e0969-599f-442e-b1b8-a987f83e32ce",
+        "product_id": "44ed3ada-75a5-5d0e-af26-a7209c58a5a5",
+        "product_name": "METRONAUT Full Rim Wayfarer Frame For Men (52 mm)",
+        "brand": "Metronaut\u00a0Full",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 3
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "a2d86cdd-0bb8-45b8-9909-058f0a9decbc",
+        "product_id": "fd902e10-8f57-5e38-877e-d2cd0c4e83de",
+        "product_name": "MMTC-PAMP India Pvt Ltd Queen 24 (9999) K 8 g Yellow Gold Coin",
+        "brand": "Mmtcpamp",
+        "event_type": "OUT_OF_STOCK",
+        "event_value": {
+          "expected_restock_date": "2026-07-20"
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "52f2319e-cb14-4f65-94b5-ee124eebbee8",
+        "product_id": "eb4df9d5-3865-5841-851c-64c64761d9b6",
+        "product_name": "KridayKraft Golden Finish Jumping Horse Metal Statue for Wealth,Income and Bright Future & Table Top Figurine for Living Room,Office,Bedroom,Decorative,Feng Shui & Vanstu,Animal Showpiece Figurines... Decorative Showpiece - 12 cm (Metal, Gold)",
+        "brand": "Kridaykraft By Prince",
+        "event_type": "TRENDING",
+        "event_value": {
+          "weekly_views": 953
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "b13dc2c6-65bd-4ea2-a306-7b3d88363fa7",
+        "product_id": "ff503f95-f37f-5434-9cae-e11ac49ede1c",
+        "product_name": "Gillette Moisturizing Pre Shave Gel (60 g)",
+        "brand": "Gillette",
+        "event_type": "NEW_REVIEW",
+        "event_value": {
+          "rating_given": 5,
+          "review_snippet": "Absolutely wonderful! Fits description perfectly."
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "97ed173b-f342-4c3d-907d-c83f1aaec39d",
+        "product_id": "0b7d2dab-af9f-5b59-8b0b-8a0c552d20c3",
+        "product_name": "DOCTOR SPECIAL Ortho-Care Diabetic Orthopaedic Comfort Dr Slippers For Women's and Girl's Flip Flops (Olive 4)",
+        "brand": "Doctorspecial",
+        "event_type": "PRICE_DROP",
+        "event_value": {
+          "new_price": 260.0,
+          "old_price": 299.0
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "6d3a878d-0dad-4eb6-aae7-198f8956978e",
+        "product_id": "81f26908-7ca0-592d-8dd0-5ba0f3d394a0",
+        "product_name": "MANIAC Colorblock Men Co-ords Track Suit",
+        "brand": "Maniaclife",
+        "event_type": "NEW_REVIEW",
+        "event_value": {
+          "rating_given": 5,
+          "review_snippet": "Absolutely wonderful! Fits description perfectly."
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "8c0f3d8e-70ea-4712-bd44-022ed3f60b5b",
+        "product_id": "60677cec-b06d-5c6b-8e22-f26d6be81a73",
+        "product_name": "Admyra Full Rim Square Frame For Men (55 mm)",
+        "brand": "Cfsvision",
+        "event_type": "TRENDING",
+        "event_value": {
+          "weekly_views": 959
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "51111714-c5e7-4041-82c6-a3cdfca3e3b8",
+        "product_id": "3470a4b2-ed9a-551c-8e1d-8da324cf8e53",
+        "product_name": "Irayz Full Rim Oval Anti Glare Computer Glass For Women (48 mm)",
+        "brand": "Irayz\u00a0Full",
+        "event_type": "TRENDING",
+        "event_value": {
+          "weekly_views": 1020
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "3a6bb2e9-826e-43e6-b591-2792a17ce5b8",
+        "product_id": "365be9ce-a7d5-5508-887b-013d095be2d0",
+        "product_name": "boAt Micro USB Cable 2.4 A 1.5 m Micro USB 500 Black 1.5m (Compatible with All Micro USB Supported Devices, Black, One Cable)",
+        "brand": "Boat",
+        "event_type": "PRICE_DROP",
+        "event_value": {
+          "new_price": 199.0,
+          "old_price": 228.85
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "1554a7db-c5bc-4537-9a63-4a29c51d2568",
+        "product_id": "3472e4b6-61a2-56ea-b78e-a15001783275",
+        "product_name": "Head & Shoulders Silky Black Shampoo (180 ml)",
+        "brand": "Head & Shoulders",
+        "event_type": "OUT_OF_STOCK",
+        "event_value": {
+          "expected_restock_date": "2026-07-20"
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "3aaa137d-b818-4de3-ad30-2c87e0c748c1",
+        "product_id": "4223467b-5a95-536b-a487-7cbdbf1b782e",
+        "product_name": "Remino Imported Tds Meter Water Quality Tester Purity Filter TDS Meter Tester For Household Drinking Water, Swimming Pools, Aquariums, Hydroponics and more Digital TDS Meter",
+        "brand": "Nubs",
+        "event_type": "NEW_REVIEW",
+        "event_value": {
+          "rating_given": 5,
+          "review_snippet": "Absolutely wonderful! Fits description perfectly."
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "faca4513-dd4e-4441-996f-560fcfdce363",
+        "product_id": "ec261fa9-18cc-5938-b9ac-62efe1403eab",
+        "product_name": "PETER ENGLAND Men Single Breasted Solid Suit",
+        "brand": "Peter",
+        "event_type": "NEW_REVIEW",
+        "event_value": {
+          "rating_given": 5,
+          "review_snippet": "Absolutely wonderful! Fits description perfectly."
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "721abb35-182a-4a35-91a8-c0ca4c5105ef",
+        "product_id": "f7e0e1ab-0b88-5071-acbf-d6fbac45be52",
+        "product_name": "MMTC-PAMP India Pvt Ltd S 9999 20 g Silver Bar",
+        "brand": "Mmtcpamp",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 1
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "2d25580c-60b2-4c25-a077-09cf598105ca",
+        "product_id": "5d023e0c-615b-5d96-a1a1-240ae65ab6a3",
+        "product_name": "TINY BINY Baby Boys Casual T-shirt Shorts (Light Green)",
+        "brand": "Vinteccollection",
+        "event_type": "TRENDING",
+        "event_value": {
+          "weekly_views": 1150
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "78522fab-e7e2-4970-aecc-90b661a4d97b",
+        "product_id": "f605eaac-148c-543b-9406-c8baa7884702",
+        "product_name": "Mountain Colour Men Cargos",
+        "brand": "Mountaincolours",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 4
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "658101ef-1af2-4e45-89dc-f0ead1db8dab",
+        "product_id": "884ef0a6-89c7-5694-a78c-c51b53c53e0a",
+        "product_name": "Aachi Badam Drink Mix (Buy 1 Get 1(200g Each) Free) (200 g)",
+        "brand": "Aachi",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 1
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "5277221a-16b0-4796-adcb-929b94eac93b",
+        "product_id": "ac83bd56-40cf-5910-a99f-1d83941218a4",
+        "product_name": "FEROC Lace Football Shoes For Boys & Girls (Black)",
+        "brand": "Ferocinternational",
+        "event_type": "TRENDING",
+        "event_value": {
+          "weekly_views": 185
+        },
+        "triggered_at": "2026-07-11T04:33:56.484752+00:00"
+      },
+      {
+        "event_id": "04297d07-5ed2-42bd-9ee8-78d63c854f48",
+        "product_id": "771257cf-6928-5738-94a1-f13c75d40439",
+        "product_name": "Bambino Gulab Jamun Mix 175 g (Combo Pack 1 1 Free, 180 g each)",
+        "brand": "Bambino",
+        "event_type": "TRENDING",
+        "event_value": {
+          "weekly_views": 686
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "d9562ba9-737b-4796-af32-d7055a7a2ae7",
+        "product_id": "558d0219-2e93-55ff-be12-f4eb98c0ab12",
+        "product_name": "TWINS TWINS Wall Hanging Fish Bowl II Wall Mounted Plant Pot for Fish & Plant Wall Decor Round Ends Aquarium Tank (1 L)",
+        "brand": "Twins",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 4
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "5da7fc09-486d-4b38-a644-4c4c025be39c",
+        "product_id": "e88347b1-714e-5c65-9b81-4be613a1fbbe",
+        "product_name": "KOMOPT Flip Flops (Silver 3)",
+        "brand": "Komoptt",
+        "event_type": "NEW_REVIEW",
+        "event_value": {
+          "rating_given": 5,
+          "review_snippet": "Absolutely wonderful! Fits description perfectly."
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "49267451-b348-42ef-846f-f598938d10f6",
+        "product_id": "c46ce18d-b52a-57e7-a230-c3f3b13263c5",
+        "product_name": "Gizmore USB Type C Cable 4 A 1 m Giz WDC151 (Compatible with Mobile, Tablet, Computer, White, Red, One Cable)",
+        "brand": "Gizmore",
+        "event_type": "OUT_OF_STOCK",
+        "event_value": {
+          "expected_restock_date": "2026-07-20"
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "d2306f2d-b2c8-4496-ba23-4427c7d31fb9",
+        "product_id": "ea12529c-eb8c-53ab-9dbe-777714498b4e",
+        "product_name": "TOPLUCK Colorblock Men Track Suit",
+        "brand": "Topluckfashion",
+        "event_type": "PRICE_DROP",
+        "event_value": {
+          "new_price": 2499.0,
+          "old_price": 2873.85
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "21ee4287-9a5c-4850-b626-cbaf228270f5",
+        "product_id": "025a0ced-cced-5417-a34d-84c94e0b8e99",
+        "product_name": "Irayz Full Rim Oval Anti Glare Frame For Men (48 mm)",
+        "brand": "Irayz\u00a0Full",
+        "event_type": "PRICE_DROP",
+        "event_value": {
+          "new_price": 299.0,
+          "old_price": 343.85
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "6ff6056d-03a7-4822-b362-85a9ba7ba305",
+        "product_id": "c86dd785-4ae7-5224-86c7-99a1596aa8e3",
+        "product_name": "Muffy Solid Men Track Suit",
+        "brand": "Muffy",
+        "event_type": "NEW_REVIEW",
+        "event_value": {
+          "rating_given": 5,
+          "review_snippet": "Absolutely wonderful! Fits description perfectly."
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "9c0455cc-6d0d-4dd7-aaa7-8eef7853bab6",
+        "product_id": "155238b3-2641-52f8-b9c9-50a5837ccaa5",
+        "product_name": "Hammonds Flycatcher Men Green Genuine Leather RFID Wallet - Mini (12 Card Slots)",
+        "brand": "Hammondsflycatcher",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 3
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "47744cc9-4cda-45b7-9a27-9dfe1bbd571d",
+        "product_id": "1180eca3-7213-5d79-a445-1709a18c1ffc",
+        "product_name": "FOSSIL BQ1564 Modern Sophisticate Analog Watch - For Women",
+        "brand": "Fossil\u00a0Bq1564",
+        "event_type": "NEW_REVIEW",
+        "event_value": {
+          "rating_given": 5,
+          "review_snippet": "Absolutely wonderful! Fits description perfectly."
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "04c8c63e-3c56-410c-9f51-b61fd5ea9ce0",
+        "product_id": "48d52229-aa62-5e2a-8b3f-3a4af389655a",
+        "product_name": "APPLE iPad (9th Gen) 64 GB ROM 10.2 inch with Wi-Fi Only (Silver)",
+        "brand": "Apple",
+        "event_type": "OUT_OF_STOCK",
+        "event_value": {
+          "expected_restock_date": "2026-07-20"
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "812f688b-658d-426f-bd70-6f9466701e32",
+        "product_id": "cca8da8c-2347-5a41-aa87-5fca6751e559",
+        "product_name": "Sheetal Associates Women Fit and Flare Yellow Dress",
+        "brand": "Sheetalassociates",
+        "event_type": "TRENDING",
+        "event_value": {
+          "weekly_views": 495
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "b928fd00-0727-42e2-ac35-9920c6737c7c",
+        "product_id": "2f378568-3022-5d66-bab2-6fd7e738314d",
+        "product_name": "Pril Dish Cleaning Gel (Tamarind, 750 ml)",
+        "brand": "Pril",
+        "event_type": "TRENDING",
+        "event_value": {
+          "weekly_views": 347
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "4744c63c-5d22-49ec-944c-253249f2ce26",
+        "product_id": "63a244d9-9d29-57b8-aa08-a6b6fd3da577",
+        "product_name": "haus & kinder 186 TC Cotton King Floral Flat Bedsheet (Pack of 1, Multicolor)",
+        "brand": "Haus",
+        "event_type": "TRENDING",
+        "event_value": {
+          "weekly_views": 1067
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "5ea71119-c49b-4c66-a020-1e07908fc793",
+        "product_id": "8330327e-f4eb-514b-af8c-a0a92b86166e",
+        "product_name": "Eazy Trendz Pack of 2 Women Striped Silver, Dark Blue Track Pants",
+        "brand": "Eazy Trendz",
+        "event_type": "PRICE_DROP",
+        "event_value": {
+          "new_price": 499.0,
+          "old_price": 573.85
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "a8f01c29-47a7-4a2b-935a-659147596fb9",
+        "product_id": "a147be9a-3caa-5115-a681-ee5fc945b427",
+        "product_name": "Fashion Dream Girls Full Sleeve Printed Hooded Sweatshirt",
+        "brand": "Fashiondream",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 1
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "eaed2b44-07c9-4ab5-86c0-28144126fa48",
+        "product_id": "7c114797-880c-5bb4-9d3d-d971813a1cb8",
+        "product_name": "SOUNDRYAFABRIC Men Top and Pant Cotton Blend",
+        "brand": "Saundaryafabrics",
+        "event_type": "PRICE_DROP",
+        "event_value": {
+          "new_price": 899.0,
+          "old_price": 1033.85
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "080304d0-ccc2-4a5c-8990-22896025b52b",
+        "product_id": "fe4c0f53-c5a4-5028-a8b5-6e26702e7bd6",
+        "product_name": "Om Bhakti Tablets - Camphor",
+        "brand": "Om Bhakti",
+        "event_type": "OUT_OF_STOCK",
+        "event_value": {
+          "expected_restock_date": "2026-07-20"
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "64476a96-56f4-4da4-bb87-56ce84c8b376",
+        "product_id": "41701c84-ca18-5bf9-b6bc-1c2cf7127e14",
+        "product_name": "nambardar Avengers MARVEL Infinity War Thor HAMMER Keyring Key Chain Key Chain",
+        "brand": "Nambardar",
+        "event_type": "NEW_REVIEW",
+        "event_value": {
+          "rating_given": 5,
+          "review_snippet": "Absolutely wonderful! Fits description perfectly."
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "e5498cb0-3f9e-48f9-8d17-b562dc4c8e56",
+        "product_id": "ee987432-1800-5412-8d1d-523edbbc25cb",
+        "product_name": "zevbisa Baby Boys Casual Sweatshirt Trouser (White)",
+        "brand": "Arcetico",
+        "event_type": "OUT_OF_STOCK",
+        "event_value": {
+          "expected_restock_date": "2026-07-20"
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "a70806f3-98e4-449e-8773-be7ead96bb41",
+        "product_id": "a88bab52-c98b-52ae-b37d-31b9a3c30d65",
+        "product_name": "Titan NP1771SL01 Analog Watch - For Men",
+        "brand": "Titan\u00a0Np1771Sl01",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 1
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "cd3a55d5-dc57-4a64-bc06-e69cc8a6aaf7",
+        "product_id": "7de306fe-eede-5568-96c5-b3835352d929",
+        "product_name": "Lenskart Blu Full Rim Rectangle Anti Glare & Blue Cut Computer Glass For Men (54 mm)",
+        "brand": "Lenskart",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 2
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "d78bda60-a7f6-48d5-b596-2b44349fc89f",
+        "product_id": "c8ba190d-f889-5da7-a17c-7975517be8a6",
+        "product_name": "ELV Aluminum Adjustable Foldable Stand for All Smartphones and tablet Mobile Holder",
+        "brand": "Ismarttechnology",
+        "event_type": "OUT_OF_STOCK",
+        "event_value": {
+          "expected_restock_date": "2026-07-20"
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "56d9ad9e-8ca9-49c9-954e-f9f59ac055fd",
+        "product_id": "76c63c2b-1d5d-514a-93bc-269d173b44a9",
+        "product_name": "HPS Sports Solid Men Track Suit",
+        "brand": "Hivecollection",
+        "event_type": "TRENDING",
+        "event_value": {
+          "weekly_views": 219
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "49942e62-f142-4386-a8fb-e170b940a37e",
+        "product_id": "5bdb62e7-c776-52c9-9e2e-777736895b2b",
+        "product_name": "Airtel Digital TV HD Set Top Box With 1 month Tamil Basic FTA Pack ( Only For South India ) + Free Standard Installation",
+        "brand": "Fastest Dth Connection",
+        "event_type": "NEW_REVIEW",
+        "event_value": {
+          "rating_given": 5,
+          "review_snippet": "Absolutely wonderful! Fits description perfectly."
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "0408cfba-f59a-47d7-bc52-471e6b90df0e",
+        "product_id": "7845a373-cd60-5b92-9dd0-3910346219f4",
+        "product_name": "haus & kinder Cotton 500 GSM Bath Towel Set (Pack of 6)",
+        "brand": "Haus",
+        "event_type": "PRICE_DROP",
+        "event_value": {
+          "new_price": 1385.0,
+          "old_price": 1592.75
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "9cac62e4-98c9-4d4b-83d2-a3a25e076ffc",
+        "product_id": "baa8405e-345d-5e7f-82c8-38427b0ec8e3",
+        "product_name": "Grabit 75203 GB-IN-10_0.1 MP4 PLAYER WITH 10000 GAMES INCLUDED 8 with VINTAGE GAMES MARIO ,CONTRA ,TEKKEN 3 AND ALL OTHER ACTION RACING SHOOTING ARCADE PUZZLE CAR RACING SPORTS (Black)",
+        "brand": "Grabit",
+        "event_type": "NEW_REVIEW",
+        "event_value": {
+          "rating_given": 5,
+          "review_snippet": "Absolutely wonderful! Fits description perfectly."
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "9fcc7e6e-d553-421b-8f96-b1de2d4cef4c",
+        "product_id": "5bb9ec6b-c7b6-586e-b791-df809e4f6bfe",
+        "product_name": "konvio neer TDS Meter and Digital pH meter, COMBO Pack of Water Test Kit, Portable TDS Meter and Digital pH Meter",
+        "brand": "Konvio",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 4
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "2f6728f7-92ea-4c65-89c1-275921ec4b64",
+        "product_id": "e5ce2ac4-b931-58c2-9689-d10be04c359e",
+        "product_name": "Finis Positive Drive Fin (S, 5)",
+        "brand": "Finis",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 1
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "d5c71716-8a6a-477f-899b-14e8a88b0f92",
+        "product_id": "ea22fb0a-1446-58c6-9957-c481002cae4f",
+        "product_name": "FEEL TRACK Pack of 2 Printed Men Dark Blue, Blue Bermuda Shorts",
+        "brand": "Gg Garments",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 3
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "5f1dea7f-44bf-46d3-90b7-6159bfcd7acb",
+        "product_id": "159c43df-cc84-5110-9296-749c8e2c5c76",
+        "product_name": "Ambrane Glares S (Smart Glasses, Black)",
+        "brand": "Ambrane",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 1
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "1252eea4-2cd9-4f9d-adc8-c8efcd007f97",
+        "product_id": "ca9e892f-d62f-550b-9a44-87ee8d6ee30c",
+        "product_name": "mollismoons XXXL Chair Bean Bag Cover (Without Beans) (Pink)",
+        "brand": "Uandidesigns",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 4
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "23a28b84-aff0-4aaf-aa4c-9257bf682d3b",
+        "product_id": "108b6ae9-b0da-5a69-a0e5-8e90933f02e6",
+        "product_name": "iBAss Micro USB Cable 3.4 A 1 m OEM MICRO USB CABLE for 2,2Pro,C1,C2,C3,C7,C11,C12,C15, Y69,Y66,V5,V5S,V9,A83,A3,A3s,A5s (Compatible with mobile phones with micro usb port, White, Yellow, One Cable)",
+        "brand": "Ibass",
+        "event_type": "PRICE_DROP",
+        "event_value": {
+          "new_price": 184.0,
+          "old_price": 211.6
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      },
+      {
+        "event_id": "da37318d-a532-4ce7-bc56-609fc6d114ce",
+        "product_id": "a2593b15-c09e-5794-af77-97ed69838bd1",
+        "product_name": "TP-Link Deco X20(3-Pack) 1800 Mbps Whole Home Wi-Fi 6 System Mesh Router (White, Dual Band)",
+        "brand": "Tp-Link",
+        "event_type": "LOW_STOCK",
+        "event_value": {
+          "remaining": 2
+        },
+        "triggered_at": "2026-07-11T04:33:56.483739+00:00"
+      }
+    ],
+    "metadata": {
+      "execution_time_ms": 918.8,
+      "postgres_query_time_ms": 918.8,
+      "neo4j_query_time_ms": 0.0
+    }
+  },
+  "Network": {
+    "success": true,
+    "message": "Graph network statistics loaded successfully.",
+    "data": {
+      "node_count": 0,
+      "relationship_count": 0,
+      "node_labels": [],
+      "relationship_types": [],
+      "products_count": 0,
+      "brands_count": 0,
+      "categories_count": 0,
+      "missions_count": 0
+    },
+    "metadata": {
+      "execution_time_ms": 111.0,
+      "postgres_query_time_ms": 0.0,
+      "neo4j_query_time_ms": 111.0
+    }
+  }
+}
